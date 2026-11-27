@@ -1,0 +1,53 @@
+element_id	ability	category	subcategory	facet	note
+1.A.1.a.1	Oral Comprehension	cognitive	Verbal Abilities	PA	
+1.A.1.a.2	Written Comprehension	cognitive	Verbal Abilities	PA	
+1.A.1.a.3	Oral Expression	cognitive	Verbal Abilities	PA	Overlaps Social & Personal when audience judgment matters
+1.A.1.a.4	Written Expression	cognitive	Verbal Abilities	PA	Same overlap
+1.A.1.b.1	Fluency of Ideas	cognitive	Idea Generation and Reasoning Abilities	PA	Generation volume is where machines are strongest
+1.A.1.b.2	Originality	cognitive	Idea Generation and Reasoning Abilities	contested:PA|MS	Recombination is Pattern & Association; reframing the problem is Metacognitive
+1.A.1.b.3	Problem Sensitivity	cognitive	Idea Generation and Reasoning Abilities	MS	The one clean proxy for plausibility auditing
+1.A.1.b.4	Deductive Reasoning	cognitive	Idea Generation and Reasoning Abilities	PA	Rule application, not causal inference
+1.A.1.b.5	Inductive Reasoning	cognitive	Idea Generation and Reasoning Abilities	PA	Correlational by definition; this is the causal parrot gap in miniature
+1.A.1.b.6	Information Ordering	cognitive	Idea Generation and Reasoning Abilities	PA	
+1.A.1.b.7	Category Flexibility	cognitive	Idea Generation and Reasoning Abilities	contested:PA|MS	Regrouping is pattern work; choosing which grouping matters is formulation
+1.A.1.c.1	Mathematical Reasoning	cognitive	Quantitative Abilities	PA	
+1.A.1.c.2	Number Facility	cognitive	Quantitative Abilities	PA	
+1.A.1.d.1	Memorization	cognitive	Memory	PA	
+1.A.1.e.1	Speed of Closure	cognitive	Perceptual Abilities	PA	
+1.A.1.e.2	Flexibility of Closure	cognitive	Perceptual Abilities	PA	
+1.A.1.e.3	Perceptual Speed	cognitive	Perceptual Abilities	PA	
+1.A.1.f.1	Spatial Orientation	cognitive	Spatial Abilities	ES	
+1.A.1.f.2	Visualization	cognitive	Spatial Abilities	ES	Arguably Pattern & Association for purely mental rotation
+1.A.1.g.1	Selective Attention	cognitive	Attentiveness	NH	A human capacity limit, not a capability machines lack
+1.A.1.g.2	Time Sharing	cognitive	Attentiveness	NH	Same
+1.A.2.a.1	Arm-Hand Steadiness	psychomotor	Fine Manipulative Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.a.2	Manual Dexterity	psychomotor	Fine Manipulative Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.a.3	Finger Dexterity	psychomotor	Fine Manipulative Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.b.1	Control Precision	psychomotor	Control Movement Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.b.2	Multilimb Coordination	psychomotor	Control Movement Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.b.3	Response Orientation	psychomotor	Control Movement Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.b.4	Rate Control	psychomotor	Control Movement Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.c.1	Reaction Time	psychomotor	Reaction Time and Speed Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.c.2	Wrist-Finger Speed	psychomotor	Reaction Time and Speed Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.2.c.3	Speed of Limb Movement	psychomotor	Reaction Time and Speed Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.a.1	Static Strength	physical	Physical Strength Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.a.2	Explosive Strength	physical	Physical Strength Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.a.3	Dynamic Strength	physical	Physical Strength Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.a.4	Trunk Strength	physical	Physical Strength Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.b.1	Stamina	physical	Endurance	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.c.1	Extent Flexibility	physical	Flexibility, Balance, and Coordination	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.c.2	Dynamic Flexibility	physical	Flexibility, Balance, and Coordination	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.c.3	Gross Body Coordination	physical	Flexibility, Balance, and Coordination	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.3.c.4	Gross Body Equilibrium	physical	Flexibility, Balance, and Coordination	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.1	Near Vision	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.2	Far Vision	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.3	Visual Color Discrimination	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.4	Night Vision	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.5	Peripheral Vision	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.6	Depth Perception	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.a.7	Glare Sensitivity	sensory	Visual Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.b.1	Hearing Sensitivity	sensory	Auditory and Speech Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.b.2	Auditory Attention	sensory	Auditory and Speech Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.b.3	Sound Localization	sensory	Auditory and Speech Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.b.4	Speech Recognition	sensory	Auditory and Speech Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor
+1.A.4.b.5	Speech Clarity	sensory	Auditory and Speech Abilities	ES	All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor

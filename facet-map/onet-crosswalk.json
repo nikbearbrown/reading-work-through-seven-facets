@@ -1,0 +1,1065 @@
+{
+ "name": "Irreducibly Human facet map: O*NET crosswalk",
+ "version": "0.1.0",
+ "built": "2026-11-27",
+ "attribution": "Element ids and names from the O*NET 30.2 database, USDOL/ETA, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Facet assignments are this project's and are not endorsed by USDOL/ETA.",
+ "abilities": [
+  {
+   "element_id": "1.A.1.a.1",
+   "name": "Oral Comprehension",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.a.2",
+   "name": "Written Comprehension",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.a.3",
+   "name": "Oral Expression",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Overlaps Social & Personal when audience judgment matters"
+  },
+  {
+   "element_id": "1.A.1.a.4",
+   "name": "Written Expression",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Same overlap"
+  },
+  {
+   "element_id": "1.A.1.b.1",
+   "name": "Fluency of Ideas",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Generation volume is where machines are strongest"
+  },
+  {
+   "element_id": "1.A.1.b.2",
+   "name": "Originality",
+   "category": "cognitive",
+   "facet": "contested",
+   "candidates": [
+    "PA",
+    "MS"
+   ],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Recombination is Pattern & Association; reframing the problem is Metacognitive"
+  },
+  {
+   "element_id": "1.A.1.b.3",
+   "name": "Problem Sensitivity",
+   "category": "cognitive",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "The one clean proxy for plausibility auditing"
+  },
+  {
+   "element_id": "1.A.1.b.4",
+   "name": "Deductive Reasoning",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Rule application, not causal inference"
+  },
+  {
+   "element_id": "1.A.1.b.5",
+   "name": "Inductive Reasoning",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Correlational by definition; this is the causal parrot gap in miniature"
+  },
+  {
+   "element_id": "1.A.1.b.6",
+   "name": "Information Ordering",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.b.7",
+   "name": "Category Flexibility",
+   "category": "cognitive",
+   "facet": "contested",
+   "candidates": [
+    "PA",
+    "MS"
+   ],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Regrouping is pattern work; choosing which grouping matters is formulation"
+  },
+  {
+   "element_id": "1.A.1.c.1",
+   "name": "Mathematical Reasoning",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.c.2",
+   "name": "Number Facility",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.d.1",
+   "name": "Memorization",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.e.1",
+   "name": "Speed of Closure",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.e.2",
+   "name": "Flexibility of Closure",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.e.3",
+   "name": "Perceptual Speed",
+   "category": "cognitive",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.f.1",
+   "name": "Spatial Orientation",
+   "category": "cognitive",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": ""
+  },
+  {
+   "element_id": "1.A.1.f.2",
+   "name": "Visualization",
+   "category": "cognitive",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Arguably Pattern & Association for purely mental rotation"
+  },
+  {
+   "element_id": "1.A.1.g.1",
+   "name": "Selective Attention",
+   "category": "cognitive",
+   "facet": "NH",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "A human capacity limit, not a capability machines lack"
+  },
+  {
+   "element_id": "1.A.1.g.2",
+   "name": "Time Sharing",
+   "category": "cognitive",
+   "facet": "NH",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "Same"
+  },
+  {
+   "element_id": "1.A.2.a.1",
+   "name": "Arm-Hand Steadiness",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.a.2",
+   "name": "Manual Dexterity",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.a.3",
+   "name": "Finger Dexterity",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.b.1",
+   "name": "Control Precision",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.b.2",
+   "name": "Multilimb Coordination",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.b.3",
+   "name": "Response Orientation",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.b.4",
+   "name": "Rate Control",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.c.1",
+   "name": "Reaction Time",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.c.2",
+   "name": "Wrist-Finger Speed",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.2.c.3",
+   "name": "Speed of Limb Movement",
+   "category": "psychomotor",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.a.1",
+   "name": "Static Strength",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.a.2",
+   "name": "Explosive Strength",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.a.3",
+   "name": "Dynamic Strength",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.a.4",
+   "name": "Trunk Strength",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.b.1",
+   "name": "Stamina",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.c.1",
+   "name": "Extent Flexibility",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.c.2",
+   "name": "Dynamic Flexibility",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.c.3",
+   "name": "Gross Body Coordination",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.3.c.4",
+   "name": "Gross Body Equilibrium",
+   "category": "physical",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.1",
+   "name": "Near Vision",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.2",
+   "name": "Far Vision",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.3",
+   "name": "Visual Color Discrimination",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.4",
+   "name": "Night Vision",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.5",
+   "name": "Peripheral Vision",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.6",
+   "name": "Depth Perception",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.a.7",
+   "name": "Glare Sensitivity",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.b.1",
+   "name": "Hearing Sensitivity",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.b.2",
+   "name": "Auditory Attention",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.b.3",
+   "name": "Sound Localization",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.b.4",
+   "name": "Speech Recognition",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  },
+  {
+   "element_id": "1.A.4.b.5",
+   "name": "Speech Clarity",
+   "category": "sensory",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "author crosswalk (Nik Bear Brown, draft 2026-11-21)",
+   "note": "All psychomotor, physical and sensory abilities map to Embodied & Sensorimotor"
+  }
+ ],
+ "skills": [
+  {
+   "element_id": "2.A.1.a",
+   "name": "Reading Comprehension",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.1.b",
+   "name": "Active Listening",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Social & Personal when it serves a relationship with particular people"
+  },
+  {
+   "element_id": "2.A.1.c",
+   "name": "Writing",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.1.d",
+   "name": "Speaking",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.1.e",
+   "name": "Mathematics",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.1.f",
+   "name": "Science",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.2.a",
+   "name": "Critical Thinking",
+   "category": "Basic Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.A.2.b",
+   "name": "Active Learning",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.A.2.c",
+   "name": "Learning Strategies",
+   "category": "Basic Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Metacognitive when it means choosing how to learn for a situation"
+  },
+  {
+   "element_id": "2.A.2.d",
+   "name": "Monitoring",
+   "category": "Basic Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.a",
+   "name": "Social Perceptiveness",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.b",
+   "name": "Coordination",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.c",
+   "name": "Persuasion",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.d",
+   "name": "Negotiation",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.e",
+   "name": "Instructing",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.1.f",
+   "name": "Service Orientation",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.2.i",
+   "name": "Complex Problem Solving",
+   "category": "Cross-Functional Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.3.a",
+   "name": "Operations Analysis",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.b",
+   "name": "Technology Design",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.c",
+   "name": "Equipment Selection",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.d",
+   "name": "Installation",
+   "category": "Cross-Functional Skills",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.e",
+   "name": "Programming",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.g",
+   "name": "Operations Monitoring",
+   "category": "Cross-Functional Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Watching that a machine works properly; Embodied & Sensorimotor second"
+  },
+  {
+   "element_id": "2.B.3.h",
+   "name": "Operation and Control",
+   "category": "Cross-Functional Skills",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.j",
+   "name": "Equipment Maintenance",
+   "category": "Cross-Functional Skills",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.k",
+   "name": "Troubleshooting",
+   "category": "Cross-Functional Skills",
+   "facet": "CC",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Determining causes of operating errors"
+  },
+  {
+   "element_id": "2.B.3.l",
+   "name": "Repairing",
+   "category": "Cross-Functional Skills",
+   "facet": "ES",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.3.m",
+   "name": "Quality Control Analysis",
+   "category": "Cross-Functional Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Tests and inspections to evaluate quality"
+  },
+  {
+   "element_id": "2.B.4.e",
+   "name": "Judgment and Decision Making",
+   "category": "Cross-Functional Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.4.g",
+   "name": "Systems Analysis",
+   "category": "Cross-Functional Skills",
+   "facet": "CC",
+   "candidates": [],
+   "basis": "author crosswalk (proxy)",
+   "note": "Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself"
+  },
+  {
+   "element_id": "2.B.4.h",
+   "name": "Systems Evaluation",
+   "category": "Cross-Functional Skills",
+   "facet": "MS",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Measuring performance against goals; Causal & Counterfactual second"
+  },
+  {
+   "element_id": "2.B.5.a",
+   "name": "Time Management",
+   "category": "Cross-Functional Skills",
+   "facet": "NH",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "A limit on capacity, like Time Sharing"
+  },
+  {
+   "element_id": "2.B.5.b",
+   "name": "Management of Financial Resources",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Existential & Wisdom when it is a consequential spending decision"
+  },
+  {
+   "element_id": "2.B.5.c",
+   "name": "Management of Material Resources",
+   "category": "Cross-Functional Skills",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": ""
+  },
+  {
+   "element_id": "2.B.5.d",
+   "name": "Management of Personnel Resources",
+   "category": "Cross-Functional Skills",
+   "facet": "SP",
+   "candidates": [],
+   "basis": "proposed (Claude Opus 5.5, 2026-11-27; to contest)",
+   "note": "Motivating and developing particular people; Collective & Distributed second"
+  }
+ ],
+ "knowledge": [
+  {
+   "element_id": "2.C.1.a",
+   "name": "Administration and Management",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.1.b",
+   "name": "Administrative",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.1.c",
+   "name": "Economics and Accounting",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.1.d",
+   "name": "Sales and Marketing",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.1.e",
+   "name": "Customer and Personal Service",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.1.f",
+   "name": "Personnel and Human Resources",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.2.a",
+   "name": "Production and Processing",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.2.b",
+   "name": "Food Production",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.3.a",
+   "name": "Computers and Electronics",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.3.b",
+   "name": "Engineering and Technology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.3.c",
+   "name": "Design",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.3.d",
+   "name": "Building and Construction",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.3.e",
+   "name": "Mechanical",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.a",
+   "name": "Mathematics",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.b",
+   "name": "Physics",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.c",
+   "name": "Chemistry",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.d",
+   "name": "Biology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.e",
+   "name": "Psychology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.f",
+   "name": "Sociology and Anthropology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.4.g",
+   "name": "Geography",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.5.a",
+   "name": "Medicine and Dentistry",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.5.b",
+   "name": "Therapy and Counseling",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.6",
+   "name": "Education and Training",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.7.a",
+   "name": "English Language",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.7.b",
+   "name": "Foreign Language",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.7.c",
+   "name": "Fine Arts",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.7.d",
+   "name": "History and Archeology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.7.e",
+   "name": "Philosophy and Theology",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.8.a",
+   "name": "Public Safety and Security",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.8.b",
+   "name": "Law and Government",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.9.a",
+   "name": "Telecommunications",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.9.b",
+   "name": "Communications and Media",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  },
+  {
+   "element_id": "2.C.10",
+   "name": "Transportation",
+   "facet": "PA",
+   "candidates": [],
+   "basis": "coder guide: knowing a domain is Pattern & Association",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,2095 @@
+{
+ "name": "Irreducibly Human facet map: posting phrases",
+ "version": "0.1.0",
+ "built": "2026-11-27",
+ "licence": "CC BY 4.0 (data); patterns and scripts MIT",
+ "facets": {
+  "PA": "Pattern & Association",
+  "ES": "Embodied & Sensorimotor",
+  "SP": "Social & Personal",
+  "MS": "Metacognitive & Supervisory",
+  "CC": "Causal & Counterfactual",
+  "CD": "Collective & Distributed",
+  "EW": "Existential & Wisdom",
+  "NH": "No clean home"
+ },
+ "how_a_line_is_mapped": [
+  "A line takes the facet of every phrase pattern it matches (case-insensitive regular expressions).",
+  "A job line that matches no pattern is Pattern & Association by default (coder guide, rule 2). Lines about pay, benefits or legal notices should be removed first.",
+  "A posting's facet profile is the set of facets on its lines; a single matching line is enough to place a posting on a facet."
+ ],
+ "status_rule": "untested: matched fewer than 2 round-1 lines; supported: on at least 2/3 of its matched round-1 lines all three coders gave the line this facet; contested: otherwise. Round-1 evidence is in-sample (the cues were written with those lines in view), so it is an upper bound.",
+ "snapshot": {
+  "date": "2026-11-11",
+  "postings_with_duty_lines": 50658,
+  "duty_lines": 1158513,
+  "lines_matching_any_phrase": 238283,
+  "postings_with_facet": {
+   "ES": 4762,
+   "SP": 16337,
+   "MS": 17821,
+   "CC": 16558,
+   "CD": 40666,
+   "EW": 20617
+  },
+  "postings_by_number_of_non_PA_facets": {
+   "0": 2978,
+   "1": 10806,
+   "2": 15273,
+   "3": 13105,
+   "4": 6519,
+   "5": 1844,
+   "6": 133
+  }
+ },
+ "phrases": [
+  {
+   "id": "ES-001",
+   "facet": "ES",
+   "phrase": "lift [up to] N",
+   "pattern": "\\blift(ing)? (up to )?\\d",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 2138
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-002",
+   "facet": "ES",
+   "phrase": "stand for extended/long",
+   "pattern": "\\bstand(ing)? for (extended|long)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 517
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-003",
+   "facet": "ES",
+   "phrase": "stoop/crawl/climb",
+   "pattern": "\\b(stoop|crawl|climb)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1870
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-004",
+   "facet": "ES",
+   "phrase": "dexterity",
+   "pattern": "dexterity",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 831
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-005",
+   "facet": "ES",
+   "phrase": "hand/power tools",
+   "pattern": "\\b(hand|power) tools",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 290
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-006",
+   "facet": "ES",
+   "phrase": "metrology",
+   "pattern": "\\bmetrology",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 3,
+    "round1_facet_given_by": {
+     "first_coder": 3,
+     "sonnet": 3,
+     "opus_blind": 3
+    },
+    "round1_all_three_agree": 3,
+    "snapshot_postings_matched": 257
+   },
+   "status": "supported"
+  },
+  {
+   "id": "ES-007",
+   "facet": "ES",
+   "phrase": "CMM",
+   "pattern": "\\bCMM\\b",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 94
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-008",
+   "facet": "ES",
+   "phrase": "microscope",
+   "pattern": "microscope",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 38
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-009",
+   "facet": "ES",
+   "phrase": "operate [heavy] equipment/machinery/forklift/vehicle",
+   "pattern": "\\boperate (heavy )?(equipment|machinery|forklift|vehicle)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 782
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-010",
+   "facet": "ES",
+   "phrase": "in person care/visits/sessions",
+   "pattern": "\\bin[- ]person (care|visits|sessions)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 199
+   },
+   "status": "contested"
+  },
+  {
+   "id": "ES-011",
+   "facet": "ES",
+   "phrase": "see clients/patients in",
+   "pattern": "see (clients|patients) in",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 30
+   },
+   "status": "supported"
+  },
+  {
+   "id": "ES-012",
+   "facet": "ES",
+   "phrase": "physically demanding / physical ability / physical exam",
+   "pattern": "\\bphysical(ly)? (demanding|ability|exam)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 342
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-013",
+   "facet": "ES",
+   "phrase": "hands on assembly/repair/maintenance",
+   "pattern": "\\bhands[- ]on (assembly|repair|maintenance)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 26
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-014",
+   "facet": "ES",
+   "phrase": "PPE",
+   "pattern": "\\bPPE\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 397
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-015",
+   "facet": "ES",
+   "phrase": "soldering",
+   "pattern": "soldering",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 271
+   },
+   "status": "untested"
+  },
+  {
+   "id": "ES-016",
+   "facet": "ES",
+   "phrase": "wiring",
+   "pattern": "\\bwiring\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 447
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-001",
+   "facet": "SP",
+   "phrase": "mentor",
+   "pattern": "\\bmentor",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 3,
+    "round1_facet_given_by": {
+     "first_coder": 3,
+     "sonnet": 3,
+     "opus_blind": 3
+    },
+    "round1_all_three_agree": 3,
+    "snapshot_postings_matched": 8702
+   },
+   "status": "supported"
+  },
+  {
+   "id": "SP-002",
+   "facet": "SP",
+   "phrase": "coach",
+   "pattern": "\\bcoach(ing)?\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 4480
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-003",
+   "facet": "SP",
+   "phrase": "trusted advisor/partner",
+   "pattern": "\\btrusted (advisor|partner)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 2324
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-004",
+   "facet": "SP",
+   "phrase": "empath",
+   "pattern": "\\bempath",
+   "mode_hint": "BE",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1980
+   },
+   "status": "contested"
+  },
+  {
+   "id": "SP-005",
+   "facet": "SP",
+   "phrase": "rapport",
+   "pattern": "\\brapport",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 494
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-006",
+   "facet": "SP",
+   "phrase": "compassion",
+   "pattern": "\\bcompassion",
+   "mode_hint": "BE",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 162
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-007",
+   "facet": "SP",
+   "phrase": "patient centered",
+   "pattern": "\\bpatient[- ]centered",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 271
+   },
+   "status": "contested"
+  },
+  {
+   "id": "SP-008",
+   "facet": "SP",
+   "phrase": "patient care",
+   "pattern": "\\bpatient care",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 114
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-009",
+   "facet": "SP",
+   "phrase": "provide care",
+   "pattern": "\\bprovide care\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 381
+   },
+   "status": "supported"
+  },
+  {
+   "id": "SP-010",
+   "facet": "SP",
+   "phrase": "care to patients/clients/children/adults",
+   "pattern": "\\bcare to (patients|clients|children|adults)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 348
+   },
+   "status": "supported"
+  },
+  {
+   "id": "SP-011",
+   "facet": "SP",
+   "phrase": "client/customer/candidate/patient relationship",
+   "pattern": "\\b(client|customer|candidate|patient) relationship",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1620
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-012",
+   "facet": "SP",
+   "phrase": "relationships with customers/clients/candidates/patients/families/students",
+   "pattern": "relationships? with (customers|clients|candidates|patients|families|students)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 415
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-013",
+   "facet": "SP",
+   "phrase": "great listener",
+   "pattern": "\\bgreat listener",
+   "mode_hint": "BE",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 14
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-014",
+   "facet": "SP",
+   "phrase": "active listening",
+   "pattern": "\\bactive listening",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 195
+   },
+   "status": "untested"
+  },
+  {
+   "id": "SP-015",
+   "facet": "SP",
+   "phrase": "bedside",
+   "pattern": "\\bbedside",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 2
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-001",
+   "facet": "MS",
+   "phrase": "review [high-risk/the] work/output/code/results/drafts",
+   "pattern": "\\breview (high-risk |the )?(work|output|code|results|drafts?)\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 305
+   },
+   "status": "supported"
+  },
+  {
+   "id": "MS-002",
+   "facet": "MS",
+   "phrase": "audit/auditing",
+   "pattern": "\\b(audit|auditing)\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 2809
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-003",
+   "facet": "MS",
+   "phrase": "verify/verification",
+   "pattern": "\\bverif(y|ication)\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 4051
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-004",
+   "facet": "MS",
+   "phrase": "validate/validation",
+   "pattern": "\\bvalidat(e|ion)\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 6696
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-005",
+   "facet": "MS",
+   "phrase": "quality assurance/control/check",
+   "pattern": "\\bquality (assurance|control|check)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 1394
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-006",
+   "facet": "MS",
+   "phrase": "ensure [all/the] accuracy/compliance/quality/adherence",
+   "pattern": "\\bensur(e|ing) (all |the )?(accuracy|compliance|quality|adherence)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 2606
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-007",
+   "facet": "MS",
+   "phrase": "adhere to",
+   "pattern": "\\badhere to\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 634
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-008",
+   "facet": "MS",
+   "phrase": "off nominal",
+   "pattern": "\\boff[- ]nominal",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 30
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-009",
+   "facet": "MS",
+   "phrase": "out of tolerance",
+   "pattern": "out[- ]of[- ]tolerance",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 12
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-010",
+   "facet": "MS",
+   "phrase": "anomal",
+   "pattern": "\\banomal",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 959
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-011",
+   "facet": "MS",
+   "phrase": "know when/what you don't",
+   "pattern": "\\bknow (when|what you don.t)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 695
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-012",
+   "facet": "MS",
+   "phrase": "sanity check",
+   "pattern": "\\bsanity[- ]check",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 15
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-013",
+   "facet": "MS",
+   "phrase": "second [set of] eyes",
+   "pattern": "\\bsecond (set of )?eyes",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 0
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-014",
+   "facet": "MS",
+   "phrase": "distribution shift",
+   "pattern": "\\bdistribution shift",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 0,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 20
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-015",
+   "facet": "MS",
+   "phrase": "code reviews",
+   "pattern": "\\bcode reviews?\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 2375
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-016",
+   "facet": "MS",
+   "phrase": "triage",
+   "pattern": "\\btriage",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 1804
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-001",
+   "facet": "CC",
+   "phrase": "root cause",
+   "pattern": "\\broot[- ]cause",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 4099
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-002",
+   "facet": "CC",
+   "phrase": "troubleshoot",
+   "pattern": "\\btroubleshoot",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 6087
+   },
+   "status": "supported"
+  },
+  {
+   "id": "CC-003",
+   "facet": "CC",
+   "phrase": "diagnos",
+   "pattern": "\\bdiagnos",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 3554
+   },
+   "status": "contested"
+  },
+  {
+   "id": "CC-004",
+   "facet": "CC",
+   "phrase": "debug",
+   "pattern": "\\bdebug",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 4369
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-005",
+   "facet": "CC",
+   "phrase": "causal",
+   "pattern": "\\bcausal",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 283
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-006",
+   "facet": "CC",
+   "phrase": "counterfactual",
+   "pattern": "\\bcounterfactual",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 21
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-007",
+   "facet": "CC",
+   "phrase": "design/run experiments",
+   "pattern": "\\b(design|run)(ning)? experiments",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 374
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-008",
+   "facet": "CC",
+   "phrase": "A/B test",
+   "pattern": "\\bA/B test",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 558
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-009",
+   "facet": "CC",
+   "phrase": "experimentation",
+   "pattern": "\\bexperimentation",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 1883
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-010",
+   "facet": "CC",
+   "phrase": "hypothesis/hypotheses",
+   "pattern": "\\bhypothes[ie]s",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 904
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-011",
+   "facet": "CC",
+   "phrase": "off policy",
+   "pattern": "\\boff[- ]policy",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 72
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-012",
+   "facet": "CC",
+   "phrase": "replicate [the] [customer] issue/problem/bug",
+   "pattern": "\\breplicat(e|ing) (the )?(customer )?(issue|problem|bug)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 22
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-013",
+   "facet": "CC",
+   "phrase": "post mortem",
+   "pattern": "\\bpost[- ]?mortem",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 434
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-014",
+   "facet": "CC",
+   "phrase": "incident review/analysis",
+   "pattern": "\\bincident (review|analysis)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 264
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-015",
+   "facet": "CC",
+   "phrase": "impact/effect of [a/the] change/intervention/policy",
+   "pattern": "\\b(impact|effect) of (a |the )?(change|intervention|policy)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 13
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-016",
+   "facet": "CC",
+   "phrase": "what if",
+   "pattern": "\\bwhat[- ]if\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 30
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-017",
+   "facet": "CC",
+   "phrase": "risk assessments",
+   "pattern": "\\brisk assessments?\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1247
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-001",
+   "facet": "CD",
+   "phrase": "cross functional",
+   "pattern": "\\bcross[- ]functional",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 9,
+    "round1_facet_given_by": {
+     "first_coder": 8,
+     "sonnet": 7,
+     "opus_blind": 9
+    },
+    "round1_all_three_agree": 7,
+    "snapshot_postings_matched": 15895
+   },
+   "status": "supported"
+  },
+  {
+   "id": "CD-002",
+   "facet": "CD",
+   "phrase": "stakeholders",
+   "pattern": "\\bstakeholders?\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 7,
+    "round1_facet_given_by": {
+     "first_coder": 3,
+     "sonnet": 3,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 17142
+   },
+   "status": "contested"
+  },
+  {
+   "id": "CD-003",
+   "facet": "CD",
+   "phrase": "align across/with/between",
+   "pattern": "\\balign(ment)? (across|with|between)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 4225
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-004",
+   "facet": "CD",
+   "phrase": "drive/driving alignment",
+   "pattern": "\\bdriv(e|ing) alignment",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 751
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-005",
+   "facet": "CD",
+   "phrase": "consensus",
+   "pattern": "\\bconsensus",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 695
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-006",
+   "facet": "CD",
+   "phrase": "partner [closely] with",
+   "pattern": "\\bpartner (closely )?with\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 5,
+    "round1_facet_given_by": {
+     "first_coder": 5,
+     "sonnet": 5,
+     "opus_blind": 5
+    },
+    "round1_all_three_agree": 5,
+    "snapshot_postings_matched": 14937
+   },
+   "status": "supported"
+  },
+  {
+   "id": "CD-007",
+   "facet": "CD",
+   "phrase": "collaborat",
+   "pattern": "\\bcollaborat",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 9,
+    "round1_facet_given_by": {
+     "first_coder": 5,
+     "sonnet": 7,
+     "opus_blind": 6
+    },
+    "round1_all_three_agree": 5,
+    "snapshot_postings_matched": 26361
+   },
+   "status": "contested"
+  },
+  {
+   "id": "CD-008",
+   "facet": "CD",
+   "phrase": "coordinat",
+   "pattern": "\\bcoordinat",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 8368
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-009",
+   "facet": "CD",
+   "phrase": "liaise",
+   "pattern": "\\bliaise",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 240
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-010",
+   "facet": "CD",
+   "phrase": "without [direct] authority",
+   "pattern": "without (direct )?authority",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 971
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-011",
+   "facet": "CD",
+   "phrase": "governance",
+   "pattern": "\\bgovernance",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 3816
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-012",
+   "facet": "CD",
+   "phrase": "negotiat",
+   "pattern": "\\bnegotiat",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 0,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 4682
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CD-013",
+   "facet": "CD",
+   "phrase": "across (teams / functions / the company/organization)",
+   "pattern": "\\bacross (teams|functions|the (company|organization))",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 5188
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-001",
+   "facet": "EW",
+   "phrase": "accountab",
+   "pattern": "\\baccountab",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 5151
+   },
+   "status": "supported"
+  },
+  {
+   "id": "EW-002",
+   "facet": "EW",
+   "phrase": "own [the] [full/end-to-end] decision/outcome/result(s)/roadmap/strategy/lifecycle/sales cycle/product",
+   "pattern": "\\bown(s|ing)? (the )?(full |end[- ]to[- ]end )?(decision|outcome|results?|roadmap|strategy|lifecycle|sales cycle|product)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 2330
+   },
+   "status": "supported"
+  },
+  {
+   "id": "EW-003",
+   "facet": "EW",
+   "phrase": "final decision/call/say/sign off",
+   "pattern": "\\bfinal (decision|call|say|sign[- ]off)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 930
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-004",
+   "facet": "EW",
+   "phrase": "sign off",
+   "pattern": "\\bsign[- ]off\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 228
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-005",
+   "facet": "EW",
+   "phrase": "make [the/tough/strategic] call(s)/decisions",
+   "pattern": "\\bmak(e|ing) (the |tough |strategic )?(calls?|decisions)\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 2,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 2,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 1316
+   },
+   "status": "supported"
+  },
+  {
+   "id": "EW-006",
+   "facet": "EW",
+   "phrase": "ethic",
+   "pattern": "\\bethic",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1406
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-007",
+   "facet": "EW",
+   "phrase": "integrity",
+   "pattern": "\\bintegrity\\b",
+   "mode_hint": "BE",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 3,
+    "round1_facet_given_by": {
+     "first_coder": 2,
+     "sonnet": 1,
+     "opus_blind": 2
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 3483
+   },
+   "status": "contested"
+  },
+  {
+   "id": "EW-008",
+   "facet": "EW",
+   "phrase": "judgement",
+   "pattern": "\\bjudge?ment\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 6298
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-009",
+   "facet": "EW",
+   "phrase": "high stakes",
+   "pattern": "\\bhigh[- ]stakes",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1153
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-010",
+   "facet": "EW",
+   "phrase": "trade offs",
+   "pattern": "\\btrade[- ]?offs?\\b",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 3,
+    "round1_facet_given_by": {
+     "first_coder": 3,
+     "sonnet": 2,
+     "opus_blind": 3
+    },
+    "round1_all_three_agree": 2,
+    "snapshot_postings_matched": 4949
+   },
+   "status": "supported"
+  },
+  {
+   "id": "EW-011",
+   "facet": "EW",
+   "phrase": "unrestricted/active/state/professional licence",
+   "pattern": "\\b(unrestricted|active|state|professional) licen[cs]e",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 307
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-012",
+   "facet": "EW",
+   "phrase": "licensure",
+   "pattern": "\\blicensure",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 663
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-013",
+   "facet": "EW",
+   "phrase": "state bar",
+   "pattern": "\\bstate bar\\b",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 105
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-014",
+   "facet": "EW",
+   "phrase": "board certif",
+   "pattern": "\\bboard[- ]certif",
+   "mode_hint": "KNOW",
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 208
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-015",
+   "facet": "EW",
+   "phrase": "patient safety",
+   "pattern": "\\bpatient safety",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 53
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-016",
+   "facet": "EW",
+   "phrase": "safety critical",
+   "pattern": "\\bsafety[- ]critical",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 463
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-017",
+   "facet": "EW",
+   "phrase": "fiduciary",
+   "pattern": "\\bfiduciary",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 14
+   },
+   "status": "untested"
+  },
+  {
+   "id": "EW-018",
+   "facet": "EW",
+   "phrase": "define/set [the] [product] strategy/vision/direction/priorities/success",
+   "pattern": "\\b(defin|set)(e|ing|s)? (the )?(product )?(strategy|vision|direction|priorities|success)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 1,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 1,
+    "snapshot_postings_matched": 1585
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-018",
+   "facet": "CC",
+   "phrase": "investigate/investigating why",
+   "pattern": "\\binvestigat(e|ing) why\\b",
+   "mode_hint": null,
+   "source": "README examples (2026-11-27)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 4
+   },
+   "status": "untested"
+  },
+  {
+   "id": "CC-019",
+   "facet": "CC",
+   "phrase": "why [the/a] failure/defect/fault/issue/problem/incidents recurs/occurs/escapes/happens",
+   "pattern": "\\bwhy (the |a )?(failure|defect|fault|issue|problem|incident)s? (recurs?|occurs?|escapes?|happens?)",
+   "mode_hint": null,
+   "source": "README examples (2026-11-27)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 1
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-017",
+   "facet": "MS",
+   "phrase": "before it/they (ships / goes out/live / is released / are released)",
+   "pattern": "\\bbefore (it|they) (ships?|goes? (out|live)|is released|are released)",
+   "mode_hint": null,
+   "source": "README examples (2026-11-27)",
+   "tags": [],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 106
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-AI-01",
+   "facet": "MS",
+   "phrase": "review/check/verify/validate/evaluate/audit … AI/model/LLM/machine/generated … output/response/result/content/draft",
+   "pattern": "(review|check|verify|validate|evaluate|audit)\\w*\\W+(?:\\w+\\W+){0,6}(AI|model|LLM|machine|generated)\\W+(?:\\w+\\W+){0,2}(output|response|result|content|draft)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21), machine-output review",
+   "tags": [
+    "checks-machine-output"
+   ],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 173
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-AI-02",
+   "facet": "MS",
+   "phrase": "AI/LLM/model-generated … review/check/verify/validate",
+   "pattern": "(AI|LLM|model)[- ]generated\\W+(?:\\w+\\W+){0,6}(review|check|verif|validat)",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21), machine-output review",
+   "tags": [
+    "checks-machine-output"
+   ],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 35
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-AI-03",
+   "facet": "MS",
+   "phrase": "human in the loop (not after 'no')",
+   "pattern": "(?<!no )\\bhuman[- ]in[- ]the[- ]loop",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21), machine-output review",
+   "tags": [
+    "checks-machine-output"
+   ],
+   "evidence": {
+    "round1_lines_matched": 0,
+    "round1_facet_given_by": {
+     "first_coder": 0,
+     "sonnet": 0,
+     "opus_blind": 0
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 366
+   },
+   "status": "untested"
+  },
+  {
+   "id": "MS-AI-04",
+   "facet": "MS",
+   "phrase": "when it/AI/the model defers",
+   "pattern": "\\bwhen (it|AI|the model) defers",
+   "mode_hint": null,
+   "source": "cue screen v1 (2026-11-21), machine-output review",
+   "tags": [
+    "checks-machine-output"
+   ],
+   "evidence": {
+    "round1_lines_matched": 1,
+    "round1_facet_given_by": {
+     "first_coder": 1,
+     "sonnet": 0,
+     "opus_blind": 1
+    },
+    "round1_all_three_agree": 0,
+    "snapshot_postings_matched": 1
+   },
+   "status": "untested"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Investigate why the failure recurs on the test line and lead the root cause analysis.
+Review the output before it ships and sign off on each release.
+Be accountable for the result and make the tough calls on scope.
+Mentor two junior technicians and build trusted relationships with customers.
+Partner closely with manufacturing and quality teams across sites.
+Write and maintain test scripts in Python.
+Lift up to 25 lbs and use hand tools on the line.

@@ -1,8 +1,8 @@
 # Reading Work Through Seven Facets
 
-**A coding protocol for job postings and syllabi.**
+**Mapping job postings and work concepts to the seven Irreducibly Human facets.**
 
-[Read the working draft](paper/manuscript.md) · [How to contribute](CONTRIBUTING.md) · [The coding kit](https://github.com/nikbearbrown/irreducibly-human-facets)
+[Read the working draft](paper/manuscript.md) · [The facet map](facet-map/README.md) · [How to contribute](CONTRIBUTING.md) · [The coding kit](https://github.com/nikbearbrown/irreducibly-human-facets)
 
 **We're inviting collaborators.** Review one claim, check a source, or take on one of the tasks listed below. You don't need to review the whole paper to help. To join, follow [Getting started](CONTRIBUTING.md#getting-started) in the contributor guide.
 
@@ -12,11 +12,11 @@ This paper is part of [Humanitarians AI's research](https://github.com/nikbearbr
 
 ## Abstract
 
-Studies of how AI will change work usually describe jobs through occupational databases, which may not reach the capacities that matter most once machines take over pattern-matching. We use the seven facets of the Irreducibly Human framework as labels for kinds of work, and ask whether independent readers can apply them reliably to job postings and course syllabi. Mapped onto the facets, 47 of O\*NET's 52 abilities fall in the first two. In 240 posting lines from 12 job families every facet appeared, though fewer than half of the job-related lines named an act. Two blind model coders agreed on 87.5% of line labels (κ 0.84), and on 88.5% (κ 0.84) of 208 fresh lines from 12 other employers, but their agreement on Metacognitive & Supervisory fell from κ 0.61 to 0.32. Across 19 graduate syllabi, graded work was mostly Pattern & Association, and several courses practise supervisory work that they don't grade. Every coder so far is a Claude model, so the agreement is an upper bound, not human reliability. An open coding kit invites people and models from other providers to code the fresh round.
+Most accounts of how AI will change work describe jobs through inventories of abilities, skills and tasks. We describe jobs through the seven facets of human capacity in the Irreducibly Human framework, from Pattern & Association, where machines are strongest, to Existential & Wisdom. We then build a public **facet map** from the language of job postings, and from named work concepts, to those facets, so that any posting can be placed on the facets it shows, even if only one line names one, and every placement names its reason. The map has 102 phrase patterns, a crosswalk of O\*NET's 52 abilities, 35 skills and 33 knowledge areas, and facet assignments for 3,051 of the 3,754 concepts in the Irreducibly Human Work Lexicon. Applied to 50,658 postings, it placed 94% on at least one facet beyond Pattern & Association. Against 240 posting lines coded independently by three model coders, its phrases were precise (71–100% by facet) but missed much (recall 27–75%). The coders agreed on 87.5% of line labels (κ 0.84), and two of them on 88.5% of 208 lines from fresh employers, but least on Metacognitive & Supervisory. Every coder so far is a Claude model; the map, its evidence and an open coding kit are public so that people and other models can test and extend them.
 
 ## Where the draft is
 
-The working draft is [paper/manuscript.md](paper/manuscript.md): a rough draft of the whole paper, with interim results, dated 2026-11-27. It replaces the earlier methods-only version, which stays in the git history. Bracketed notes in the draft mark what is still missing: `[NEEDS]` a fact, `[CITATION NEEDED]` a source, `[ASSUMPTION]` an inference to confirm, `[AUTHOR DECISION]` a choice for the authors.
+The working draft is [paper/manuscript.md](paper/manuscript.md): a rough draft of the whole paper, with interim results, dated 2026-11-27. It replaces the earlier methods-only version, which stays in the git history. The [facet map](facet-map/README.md) it describes is in `facet-map/`: the phrases, the O\*NET crosswalk, the lexicon layer, and `map_facets.py`, which maps any posting. Bracketed notes in the draft mark what is still missing: `[NEEDS]` a fact, `[CITATION NEEDED]` a source, `[ASSUMPTION]` an inference to confirm, `[AUTHOR DECISION]` a choice for the authors.
 
 Alongside it:
 
@@ -29,6 +29,8 @@ The instrument itself, the frozen coder guide, prompts and hand-in schema, lives
 ## What needs to be done
 
 - **Independent coding.** The most useful contribution now: people, and models outside the Claude family, coding the 208 lines of round 2 under unchanged instructions. Sign up through the [coding kit](https://github.com/nikbearbrown/irreducibly-human-facets).
+- **Grow and test the facet map.** Propose phrases with invented examples, especially for Metacognitive & Supervisory, where 20 of 21 phrases are untested. Review the 24 proposed O\*NET skill assignments. See the [facet map](facet-map/README.md#add-or-change-a-phrase).
+- **Code the 688 lexicon skills not yet mapped,** blind and independently, as the posting lines were coded.
 - **Fill the gaps the draft marks.** Above all the literature in section 2 (`[CITATION NEEDED]`): AI-exposure measures built on O\*NET, model coders compared with human coders, and syllabus coding.
 - **Review the evaluation design.** Check the label definitions and denominators in section 4.3, and the syllabus weighting in section 4.5.
 - **Propose a better sample of hands-on work.** Hands-on occupations are thin in the current sample, and the boundaries between verifying, troubleshooting and taking responsibility need clearer rules. Use synthetic examples.
@@ -42,4 +44,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). In short: read this README and the draf
 
 ## Licence
 
-Copyright (c) 2026 Humanitarians AI Incorporated. The manuscript, figures and documentation are under CC BY 4.0, in [LICENSE-CC-BY.md](LICENSE-CC-BY.md). The two Python files are under MIT, in [LICENSE](LICENSE). No job-posting text, syllabus text or coder hand-in is in this repository.
+Copyright (c) 2026 Humanitarians AI Incorporated. The manuscript, figures and documentation are under CC BY 4.0, in [LICENSE-CC-BY.md](LICENSE-CC-BY.md). The facet map's data is under CC BY 4.0, and the Python files are under MIT, in [LICENSE](LICENSE). O\*NET element names are from the O\*NET 30.2 database, USDOL/ETA, under CC BY 4.0; the facet assignments are this project's. No job-posting text, syllabus text or coder hand-in is in this repository.

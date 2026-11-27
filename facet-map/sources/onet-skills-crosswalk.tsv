@@ -1,0 +1,36 @@
+element_id	skill	category	facet	basis	note
+2.A.1.a	Reading Comprehension	Basic Skills	PA	proposed	
+2.A.1.b	Active Listening	Basic Skills	PA	proposed	Social & Personal when it serves a relationship with particular people
+2.A.1.c	Writing	Basic Skills	PA	proposed	
+2.A.1.d	Speaking	Basic Skills	PA	proposed	
+2.A.1.e	Mathematics	Basic Skills	PA	proposed	
+2.A.1.f	Science	Basic Skills	PA	proposed	
+2.A.2.a	Critical Thinking	Basic Skills	MS	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.A.2.b	Active Learning	Basic Skills	PA	proposed	
+2.A.2.c	Learning Strategies	Basic Skills	PA	proposed	Metacognitive when it means choosing how to learn for a situation
+2.A.2.d	Monitoring	Basic Skills	MS	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.a	Social Perceptiveness	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.b	Coordination	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.c	Persuasion	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.d	Negotiation	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.e	Instructing	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.1.f	Service Orientation	Cross-Functional Skills	SP	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.2.i	Complex Problem Solving	Cross-Functional Skills	MS	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.3.a	Operations Analysis	Cross-Functional Skills	PA	proposed	
+2.B.3.b	Technology Design	Cross-Functional Skills	PA	proposed	
+2.B.3.c	Equipment Selection	Cross-Functional Skills	PA	proposed	
+2.B.3.d	Installation	Cross-Functional Skills	ES	proposed	
+2.B.3.e	Programming	Cross-Functional Skills	PA	proposed	
+2.B.3.g	Operations Monitoring	Cross-Functional Skills	MS	proposed	Watching that a machine works properly; Embodied & Sensorimotor second
+2.B.3.h	Operation and Control	Cross-Functional Skills	ES	proposed	
+2.B.3.j	Equipment Maintenance	Cross-Functional Skills	ES	proposed	
+2.B.3.k	Troubleshooting	Cross-Functional Skills	CC	proposed	Determining causes of operating errors
+2.B.3.l	Repairing	Cross-Functional Skills	ES	proposed	
+2.B.3.m	Quality Control Analysis	Cross-Functional Skills	MS	proposed	Tests and inspections to evaluate quality
+2.B.4.e	Judgment and Decision Making	Cross-Functional Skills	MS	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.4.g	Systems Analysis	Cross-Functional Skills	CC	author crosswalk (proxy)	Named as a best proxy in the author's 2026-11-21 crosswalk; O*NET measures performance, not the facet itself
+2.B.4.h	Systems Evaluation	Cross-Functional Skills	MS	proposed	Measuring performance against goals; Causal & Counterfactual second
+2.B.5.a	Time Management	Cross-Functional Skills	NH	proposed	A limit on capacity, like Time Sharing
+2.B.5.b	Management of Financial Resources	Cross-Functional Skills	PA	proposed	Existential & Wisdom when it is a consequential spending decision
+2.B.5.c	Management of Material Resources	Cross-Functional Skills	PA	proposed	
+2.B.5.d	Management of Personnel Resources	Cross-Functional Skills	SP	proposed	Motivating and developing particular people; Collective & Distributed second
