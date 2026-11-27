@@ -16,6 +16,8 @@ Most accounts of how AI will change work describe jobs through inventories of ab
 
 ## Where the draft is
 
+The [Critiq author-review reading copy and methods critique](paper/critiq-output/) are also available. The original manuscript is unchanged. Do not consult either while coding or drafting a blind round.
+
 The working draft is [paper/manuscript.md](paper/manuscript.md): a rough draft of the whole paper, with interim results, dated 2026-11-27. It replaces the earlier methods-only version, which stays in the git history. The [facet map](facet-map/README.md) it describes is in `facet-map/`: the phrases, the O\*NET crosswalk, the lexicon layer, and `map_facets.py`, which maps any posting. Bracketed notes in the draft mark what is still missing: `[NEEDS]` a fact, `[CITATION NEEDED]` a source, `[ASSUMPTION]` an inference to confirm, `[AUTHOR DECISION]` a choice for the authors.
 
 Alongside it:
