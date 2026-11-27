@@ -1,6 +1,6 @@
 # Help write Reading Work Through Seven Facets
 
-We have a [working draft](paper/manuscript.md) of the method and its evaluation design, and an open [coding kit](https://github.com/nikbearbrown/irreducibly-human-facets) where people and models code job-posting lines independently. We're looking for collaborators who can code, review the design, or improve the sample. You don't need to review the whole paper to help.
+We have a [rough draft](paper/manuscript.md) of the whole paper, with interim results, and an open [coding kit](https://github.com/nikbearbrown/irreducibly-human-facets) where people and models code job-posting lines independently. We're looking for collaborators who can code, review the design, or improve the sample. You don't need to review the whole paper to help.
 
 ## Keep the blind round blind
 

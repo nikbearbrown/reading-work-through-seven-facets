@@ -12,11 +12,11 @@ This paper is part of [Humanitarians AI's research](https://github.com/nikbearbr
 
 ## Abstract
 
-A job posting that asks someone to investigate a fault, check the proposed fix, and authorize a return to service names three demands. A skills list might index all three under maintenance. We propose a seven-facet rubric for distinguishing such demands in job postings and, with a separate evidence rubric, in course syllabi. The job protocol codes a line's mode, primary facet, optional secondary facet and confidence. The syllabus extension separates named objectives, practice and assessment. A frozen guide and common hand-in schema make independent coding possible. This manuscript presents the method and evaluation design, not a validated scale or a forecast of automation.
+Studies of how AI will change work usually describe jobs through occupational databases, which may not reach the capacities that matter most once machines take over pattern-matching. We use the seven facets of the Irreducibly Human framework as labels for kinds of work, and ask whether independent readers can apply them reliably to job postings and course syllabi. Mapped onto the facets, 47 of O\*NET's 52 abilities fall in the first two. In 240 posting lines from 12 job families every facet appeared, though fewer than half of the job-related lines named an act. Two blind model coders agreed on 87.5% of line labels (κ 0.84), and on 88.5% (κ 0.84) of 208 fresh lines from 12 other employers, but their agreement on Metacognitive & Supervisory fell from κ 0.61 to 0.32. Across 19 graduate syllabi, graded work was mostly Pattern & Association, and several courses practise supervisory work that they don't grade. Every coder so far is a Claude model, so the agreement is an upper bound, not human reliability. An open coding kit invites people and models from other providers to code the fresh round.
 
 ## Where the draft is
 
-The working draft is [paper/manuscript.md](paper/manuscript.md). It is the public methods version: findings from the open replication are withheld while independent coding is underway.
+The working draft is [paper/manuscript.md](paper/manuscript.md): a rough draft of the whole paper, with interim results, dated 2026-11-27. It replaces the earlier methods-only version, which stays in the git history. Bracketed notes in the draft mark what is still missing: `[NEEDS]` a fact, `[CITATION NEEDED]` a source, `[ASSUMPTION]` an inference to confirm, `[AUTHOR DECISION]` a choice for the authors.
 
 Alongside it:
 
@@ -29,9 +29,10 @@ The instrument itself, the frozen coder guide, prompts and hand-in schema, lives
 ## What needs to be done
 
 - **Independent coding.** The most useful contribution now: people, and models outside the Claude family, coding the 208 lines of round 2 under unchanged instructions. Sign up through the [coding kit](https://github.com/nikbearbrown/irreducibly-human-facets).
-- **Review the evaluation design.** Check the label definitions and denominators in section 5.1, and the syllabus weighting rules in section 4.2.
+- **Fill the gaps the draft marks.** Above all the literature in section 2 (`[CITATION NEEDED]`): AI-exposure measures built on O\*NET, model coders compared with human coders, and syllabus coding.
+- **Review the evaluation design.** Check the label definitions and denominators in section 4.3, and the syllabus weighting in section 4.5.
 - **Propose a better sample of hands-on work.** Hands-on occupations are thin in the current sample, and the boundaries between verifying, troubleshooting and taking responsibility need clearer rules. Use synthetic examples.
-- **Design the external validation** proposed in section 5.2: a trained human reference panel, held-out employers and course families, and a keyword baseline.
+- **Design the external validation** proposed in section 6.5: a trained human reference panel, held-out employers and course families, and a keyword baseline.
 - **Check the related work** in section 2 against other job-posting annotation schemes.
 - **Recommend a journal** Northeastern covers in full (see the [contributor guide](CONTRIBUTING.md#recommend-a-journal-northeastern-covers-in-full)).
 
