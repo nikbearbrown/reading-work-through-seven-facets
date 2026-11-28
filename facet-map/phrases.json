@@ -1,7 +1,7 @@
 {
  "name": "Irreducibly Human facet map: posting phrases",
- "version": "0.1.0",
- "built": "2026-11-27",
+ "version": "0.2.0",
+ "built": "2026-11-28",
  "licence": "CC BY 4.0 (data); patterns and scripts MIT",
  "facets": {
   "PA": "Pattern & Association",

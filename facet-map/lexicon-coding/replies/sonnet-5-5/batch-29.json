@@ -1,0 +1,45 @@
+{
+ "batch": 29,
+ "codes": [
+  {
+   "id": "dph0il9gp2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on securing and collecting physical evidence at a scene; physical presence needed. Documenting is secondary."
+  },
+  {
+   "id": "eb0wn0y0au",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known legal rules to declare allergens on labels; rule-based production, no checking act named."
+  },
+  {
+   "id": "rgmb82njzm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software on a known platform and languages; producing to a known method and tools."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 5.3,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.011681799999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

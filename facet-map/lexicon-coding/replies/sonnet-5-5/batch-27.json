@@ -1,0 +1,199 @@
+{
+ "batch": 27,
+ "codes": [
+  {
+   "id": "iaqjm89hh8",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Advocacy for a community, influencing decisions through institutions; not a particular-person relationship."
+  },
+  {
+   "id": "oh51xzioea",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Knowing financial rules and domain; applying to business choices. Financial skill applying known methods."
+  },
+  {
+   "id": "rvb4xaqyno",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body with chemicals."
+  },
+  {
+   "id": "zeqzu6mpby",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Clinical skill applying known procedure to an assessment; planning to method."
+  },
+  {
+   "id": "sw8c3qk1m2",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating and overseeing marketing work across an organisation; management coordination."
+  },
+  {
+   "id": "zoe33g6tco",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating and maintaining physical equipment on land and crops."
+  },
+  {
+   "id": "ir4834pgff",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to a known platform and method."
+  },
+  {
+   "id": "injapalu4u",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating handoffs across an organisation; monitoring secondary."
+  },
+  {
+   "id": "xue2oxixc6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known human-factors knowledge to design; method-based building."
+  },
+  {
+   "id": "lq0kalzltd",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on vehicle maintenance procedure."
+  },
+  {
+   "id": "jqnx17j4zy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and applying tools and methods to configure and tune systems."
+  },
+  {
+   "id": "oiowbvir6p",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating/inspecting workstations for hazards is checking, with recommendations."
+  },
+  {
+   "id": "oi6geiye6s",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Trait-like capacity to learn quickly; names no specific act. Could be MS."
+  },
+  {
+   "id": "h6qtadz4ay",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Collecting data and producing reports to a set method."
+  },
+  {
+   "id": "fm6e3bf8o0",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Respecting differences when dealing with people; no particular relationship named, but closest to SP."
+  },
+  {
+   "id": "b2n6djrqyw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Analysis to known method; no cause or experiment named, so not CC."
+  },
+  {
+   "id": "q8atqsmjrm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing images with generative tools."
+  },
+  {
+   "id": "hllkkrms0o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing reports to a set method."
+  },
+  {
+   "id": "iopfdqljc7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing tests and measurements to set method; not checking others' work as such."
+  },
+  {
+   "id": "xodwbue4v1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known security tools and rules to services."
+  },
+  {
+   "id": "mpc9ar27l6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales; no trust or ongoing relationship named."
+  },
+  {
+   "id": "d9otmo55ix",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Bringing together funds, people and resources across organisations and programmes."
+  },
+  {
+   "id": "gi6gdo3gfz",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on therapy on the body; exercise-based clinical procedure."
+  },
+  {
+   "id": "my95i8hloo",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Framing the problem: defining boundaries of what to deliver."
+  },
+  {
+   "id": "x8xjrkaqqf",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on massage of the body."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 12.0,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.029857799999999997
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "batch": 20,
+ "codes": [
+  {
+   "id": "znkj1vnxbh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning layout to known engineering methods; design to standards, not hands-on."
+  },
+  {
+   "id": "dv5vi280tf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Promotion through channels using known tools and methods; transactional, not relationship."
+  },
+  {
+   "id": "l6oh8z1sgb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Producing/building stories to known forms; creative authoring has no better facet in the guide."
+  },
+  {
+   "id": "m2b1i9wyd7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Classifying data by known categories is PA."
+  },
+  {
+   "id": "v2qchw97mc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Restoring from backups follows a known procedure; not diagnosing cause."
+  },
+  {
+   "id": "lvhuz40oz5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Processing payments to a set procedure."
+  },
+  {
+   "id": "wvrwtap8yd",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reviewing plans for code compliance is checking/inspection."
+  },
+  {
+   "id": "flcu1xych1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying marketing methods across channels; coordination of channels is not institutional."
+  },
+  {
+   "id": "uxc5mcnmd3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Preparing and giving presentations to a known format; decisions belong to leaders."
+  },
+  {
+   "id": "y8avl54v9o",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on probe use on a body, with sensory imaging."
+  },
+  {
+   "id": "qcse7xh7on",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying software engineering methods to operations; no named cause-finding or checking act."
+  },
+  {
+   "id": "nnpo33gfsf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional service, no ongoing relationship; applies known etiquette. Could be '-'."
+  },
+  {
+   "id": "kns9ez1tsx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Knowing and using tools, choosing the right one."
+  },
+  {
+   "id": "f8yrj15jmk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on installation using equipment in a mine."
+  },
+  {
+   "id": "veknequ9pu",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reading documents to check accuracy and validity is review."
+  },
+  {
+   "id": "g5ll2usbzr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing a report to a set format."
+  },
+  {
+   "id": "dk62ws37y4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Reporting and writing to known journalistic methods."
+  },
+  {
+   "id": "c4n1w9e67s",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Judging by taste, smell, texture and sight: senses on the physical world."
+  },
+  {
+   "id": "fkzcbz8lh3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Running routine operations to known procedures; dispensing, inventory, billing."
+  },
+  {
+   "id": "q60gtmjw9s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Research and analysis presenting evidence; no cause or experiment named."
+  },
+  {
+   "id": "fbmyyojcj3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading drawings to standard conventions."
+  },
+  {
+   "id": "dz5xjcq45r",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Making decisions from data; decision ownership, though data use is PA. Judgement call."
+  },
+  {
+   "id": "oo0nr1tiif",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering address space with known tools and rules."
+  },
+  {
+   "id": "j0ybg3llnc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering identities and access to known procedures."
+  },
+  {
+   "id": "a2jaki06vt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing content to known methods; not teaching a particular person."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 11.5,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0300218
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "batch": 23,
+ "codes": [
+  {
+   "id": "xdzjh8o7c2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physically treating soil with materials; could be read as applied agronomic method (PA)."
+  },
+  {
+   "id": "taiw4yzkww",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Deployment and integration follow known methods; definition also names monitoring production models."
+  },
+  {
+   "id": "s5lmgnd1je",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Monitoring efficiency counts as checking; 'improving' could make it PA or CD. Guide doesn't settle it."
+  },
+  {
+   "id": "rlkshw2yiw",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Managing employer–workforce relations through institutional processes; not tied to particular people."
+  },
+  {
+   "id": "cf0cldbloe",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Builds a plan by known method from weather, airspace and performance data."
+  },
+  {
+   "id": "tu36v4sy7c",
+   "facet": "CC",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Troubleshooting live problems finds causes; monitoring the live system is checking."
+  },
+  {
+   "id": "tnm02b9fyp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a vehicle is hands-on work."
+  },
+  {
+   "id": "w1zri6d3wg",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy: deciding approach and positioning for a bid."
+  },
+  {
+   "id": "ct5cj0dk4m",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Fast, accurate keying is a motor skill; could also be routine PA production. Unsettled."
+  },
+  {
+   "id": "h27ahjbfu2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Gathering and reporting news with known digital tools."
+  },
+  {
+   "id": "cifv2by5mk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on handling and preparing of physical clinical specimens."
+  },
+  {
+   "id": "ttvro9fv4i",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Scheduling to known industry practice; choosing what airs could be EW. Unsettled."
+  },
+  {
+   "id": "mrowqrn1dp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Making and analysing maps with known GIS tools."
+  },
+  {
+   "id": "d04egvyo8m",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Therapy with a particular child, where the relationship carries the work."
+  },
+  {
+   "id": "sixghka9vw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to known usability methods; no other facet's act named."
+  },
+  {
+   "id": "g351fd3uhq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical presence and hand signals guiding a physical lift; could also be read as coordination."
+  },
+  {
+   "id": "qvfxi4tty4",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change and stakeholder engagement work through institutions."
+  },
+  {
+   "id": "tou8ocnk8g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Installing, configuring and testing to established methods."
+  },
+  {
+   "id": "d3zbc9cgeu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing organisational messages for audiences; transactional, not relationship-based."
+  },
+  {
+   "id": "aeainj02qw",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical surgical procedure on the body."
+  },
+  {
+   "id": "pnzuc15c5j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Financial skill that designs terms using known structuring methods."
+  },
+  {
+   "id": "r6evkrcg5x",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing screens using known design conventions and tools."
+  },
+  {
+   "id": "j6lsmpnya0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on putting up and taking down physical structures."
+  },
+  {
+   "id": "u8d4rbiuwn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning lighting using domain knowledge and known methods."
+  },
+  {
+   "id": "pfp23xemlu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Characterising proteins with standard analytical methods; no cause or experiment named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 25.5,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0796716
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

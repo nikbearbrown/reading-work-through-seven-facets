@@ -1,0 +1,199 @@
+{
+ "batch": 28,
+ "codes": [
+  {
+   "id": "q57gehopyn",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Guiding new employees/customers; not clearly an ongoing trust relationship. Best call SP, teaching particular people; could be PA."
+  },
+  {
+   "id": "q457alm8re",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Coaching clients through behaviour change via ongoing conversations; coaching is SP."
+  },
+  {
+   "id": "psgmej2f93",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Organisational ESG risk governance; could be PA (known method) or EW. Chose CD."
+  },
+  {
+   "id": "z37uxoynx1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known tuning methods; could involve diagnosis but definition names rewriting and index adjustment."
+  },
+  {
+   "id": "irydpvx389",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Building/integrating agent with tools to known method."
+  },
+  {
+   "id": "ev74bf3h3g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Classifying diagnoses to a known code system."
+  },
+  {
+   "id": "tqx9jexzw3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional advice and sales; no ongoing relationship named, so product knowledge PA."
+  },
+  {
+   "id": "bshzmdl45a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building applications with known cloud tools and methods."
+  },
+  {
+   "id": "wpao4gtt54",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Converting formats using tools; known method."
+  },
+  {
+   "id": "zph9nlj4oh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Interviews and screening tools applied to known method; clinical procedure is PA."
+  },
+  {
+   "id": "k13xxdj722",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading technical drawings to convention."
+  },
+  {
+   "id": "s3rphwj2ud",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known privacy rules to handle requests."
+  },
+  {
+   "id": "hgakunv2dr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing technical drawings to a known convention."
+  },
+  {
+   "id": "shmkvde2bg",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Spreadsheet tool use to summarise data."
+  },
+  {
+   "id": "yeo5zlg9b0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Gap analysis to a known method; could be MS. Chose PA."
+  },
+  {
+   "id": "drtx3fyceq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Administrative summoning, qualifying and scheduling by procedure."
+  },
+  {
+   "id": "nqclhy4oqs",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on welding with equipment in physical environment."
+  },
+  {
+   "id": "ivzzs4ifm2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying legal rules and domain knowledge to interpret terms."
+  },
+  {
+   "id": "c4tsd6o757",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on shaping of material with heat and form."
+  },
+  {
+   "id": "uqjw14p9ev",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Close protection needs physical presence; also security planning. Best call ES."
+  },
+  {
+   "id": "nqjrl8n88z",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Testing and verifying agent outputs and boundary conditions is checking."
+  },
+  {
+   "id": "p08u5bg76s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis of market trends; no cause or counterfactual named."
+  },
+  {
+   "id": "p8qmykc9gw",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Conformance testing is checking; could be PA producing tests to method."
+  },
+  {
+   "id": "yaztpt8bej",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing and deploying configurations to known methods and tools."
+  },
+  {
+   "id": "ajeetx04pv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Collecting and analysing threat information; anticipation may imply causal reasoning, but no cause named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.2,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030495800000000003
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

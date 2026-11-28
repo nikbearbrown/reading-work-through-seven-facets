@@ -1,0 +1,4285 @@
+{
+ "lexicon": "https://github.com/nikbearbrown/irreducibly-human-work-lexicon",
+ "lexicon_commit": "5a2b44df",
+ "selection": "every lexicon skill and ability the facet map could not place by crosswalk or rule (facet map 0.1.0)",
+ "order": "shuffled with seed 20261128, then cut into batches of 25; every coder gets the same batches",
+ "count": 703,
+ "batches": [
+  [
+   {
+    "id": "v3cuopv3ef",
+    "name": "Skip tracing",
+    "kind": "skill",
+    "definition": "Locating a person who has moved or disappeared, such as a debtor, by searching records and databases."
+   },
+   {
+    "id": "b06yv9nln6",
+    "name": "Seamanship",
+    "kind": "skill",
+    "definition": "The skill of handling, navigating and maintaining a boat or ship safely at sea."
+   },
+   {
+    "id": "pzftsisr6a",
+    "name": "Architectural visualization",
+    "kind": "skill",
+    "definition": "Producing images, animations or virtual walkthroughs that show how a planned building or space will look before it is built."
+   },
+   {
+    "id": "voxmwb8ban",
+    "name": "Hybrid mobile app development",
+    "kind": "skill",
+    "definition": "Building mobile apps with web technologies such as HTML, CSS and JavaScript inside a native container, so one code base runs on several platforms."
+   },
+   {
+    "id": "w49tfjhjw9",
+    "name": "Claim processing",
+    "kind": "skill",
+    "definition": "Receiving, checking and deciding insurance or benefit claims, and then paying or denying them."
+   },
+   {
+    "id": "islil7fue7",
+    "name": "Proofreading",
+    "kind": "skill",
+    "definition": "Reading written text to find and correct errors in spelling, grammar, punctuation and formatting before it is published."
+   },
+   {
+    "id": "z9o1drq4m4",
+    "name": "Color, material and finish design",
+    "kind": "skill",
+    "definition": "Choosing and specifying the colours, materials and surface finishes of a product as part of industrial design."
+   },
+   {
+    "id": "humax3ssc0",
+    "name": "Recruitment consulting",
+    "kind": "skill",
+    "definition": "Advising employers on hiring and finding, screening and placing candidates for them."
+   },
+   {
+    "id": "s36txc7rzo",
+    "name": "Weed control",
+    "kind": "skill",
+    "definition": "Managing or removing unwanted plants in crops, lawns and other land by mechanical, chemical, cultural or biological means."
+   },
+   {
+    "id": "e61znnqfwb",
+    "name": "Endpoint management",
+    "kind": "skill",
+    "definition": "Configuring, patching, monitoring and securing the end-user devices of an organisation from a central point."
+   },
+   {
+    "id": "awiyv5ych6",
+    "name": "Glass installation",
+    "kind": "skill",
+    "definition": "Cutting, fitting and sealing glass panes, such as windows, doors and mirrors, in frames and openings."
+   },
+   {
+    "id": "gxe2qfkmua",
+    "name": "Branding",
+    "kind": "skill",
+    "definition": "Creating and managing the name, identity and reputation by which a product, organisation or person is recognised."
+   },
+   {
+    "id": "yzx7utgq81",
+    "name": "Punctuation",
+    "kind": "skill",
+    "definition": "Using punctuation marks correctly so that written text is clear."
+   },
+   {
+    "id": "swoghz2nu2",
+    "name": "Moldings installation and maintenance",
+    "kind": "skill",
+    "definition": "Fitting and repairing decorative trim such as baseboards and crown moldings in buildings."
+   },
+   {
+    "id": "nxgs7upiiv",
+    "name": "Map reading",
+    "kind": "skill",
+    "definition": "Interpreting the symbols, scale and features of a map to find locations and plan routes."
+   },
+   {
+    "id": "my2u4mc16o",
+    "name": "Ingenuity",
+    "kind": "ability",
+    "definition": "The quality of being clever and inventive, especially in finding new ways to solve problems."
+   },
+   {
+    "id": "eu7pzt8yc7",
+    "name": "Medical record formatting",
+    "kind": "skill",
+    "definition": "Arranging patient record documents to the templates and standards a healthcare organisation requires."
+   },
+   {
+    "id": "bkbalm9r73",
+    "name": "Social media content management",
+    "kind": "skill",
+    "definition": "Planning, scheduling, publishing and reviewing the content on social media accounts."
+   },
+   {
+    "id": "mt0t611gxy",
+    "name": "Discipleship",
+    "kind": "skill",
+    "definition": "Teaching and mentoring people in Christian faith and practice, often one to one or in small groups."
+   },
+   {
+    "id": "njlcvlg504",
+    "name": "Causal reasoning",
+    "kind": "ability",
+    "definition": "Distinguishing prediction from intervention and causal explanation."
+   },
+   {
+    "id": "w1aq63na2m",
+    "name": "Full-stack observability",
+    "kind": "skill",
+    "definition": "Observability across every layer of a system, from infrastructure and network to applications and user experience."
+   },
+   {
+    "id": "ax65pgi63u",
+    "name": "Regulatory CMC",
+    "kind": "skill",
+    "definition": "Preparing and managing the chemistry, manufacturing and controls information that regulators require in applications for drugs and biological products."
+   },
+   {
+    "id": "tmqozvht84",
+    "name": "Civil engineering design",
+    "kind": "skill",
+    "definition": "Planning and specifying infrastructure and structures such as roads, bridges, drainage and water systems so that they meet engineering requirements."
+   },
+   {
+    "id": "q7krwm5s5q",
+    "name": "Process improvement",
+    "kind": "skill",
+    "definition": "Finding and putting in place changes that make a work process faster, cheaper, safer or more reliable."
+   },
+   {
+    "id": "s8e0grtfer",
+    "name": "Mobile UX design",
+    "kind": "skill",
+    "definition": "Designing how people find, use and experience apps on phones and tablets."
+   }
+  ],
+  [
+   {
+    "id": "nr9nocn8r3",
+    "name": "Case analysis",
+    "kind": "skill",
+    "definition": "Examining the facts and issues of a particular case, such as a legal, business or clinical case, to reach reasoned conclusions or recommendations."
+   },
+   {
+    "id": "xvm42di96q",
+    "name": "Strategic decision-making",
+    "kind": "skill",
+    "definition": "Choosing among options that set an organisation's long-term direction, weighing its goals, risks and resources."
+   },
+   {
+    "id": "n1iikcimhd",
+    "name": "Sales presentation",
+    "kind": "skill",
+    "definition": "Presenting a product or service to prospective customers to persuade them to buy."
+   },
+   {
+    "id": "qx1zxjygen",
+    "name": "Printed circuit board design",
+    "kind": "skill",
+    "definition": "Laying out the components and copper connections of a printed circuit board from an electronic schematic."
+   },
+   {
+    "id": "m9s424jy6t",
+    "name": "Interactive 3D",
+    "kind": "skill",
+    "definition": "Building three-dimensional content that users can rotate, explore or manipulate in real time, for example in a browser or game engine."
+   },
+   {
+    "id": "h80iveytxm",
+    "name": "Interpreting law",
+    "kind": "skill",
+    "definition": "Working out what statutes, regulations and court decisions mean and how they apply to a particular situation."
+   },
+   {
+    "id": "nef5zcgpal",
+    "name": "Oncology sales",
+    "kind": "skill",
+    "definition": "Selling cancer drugs, devices or diagnostics to oncologists, hospitals and other cancer care providers."
+   },
+   {
+    "id": "hdbcz2nnh2",
+    "name": "Digital skills",
+    "kind": "skill",
+    "definition": "Being able to use computers, software and online services to do everyday and work tasks."
+   },
+   {
+    "id": "f247pyw2ly",
+    "name": "Dealing with enquiries",
+    "kind": "skill",
+    "definition": "Answering questions and requests from customers or the public by phone, email or in person."
+   },
+   {
+    "id": "e5k66q2jzl",
+    "name": "Data center operations",
+    "kind": "skill",
+    "definition": "Running the day-to-day work of a data centre, including monitoring, maintaining and installing equipment and responding to incidents."
+   },
+   {
+    "id": "hyiokkty1d",
+    "name": "Videoconferencing",
+    "kind": "skill",
+    "definition": "Holding meetings between people in different places by live video and audio, using software or room systems."
+   },
+   {
+    "id": "k9120963t9",
+    "name": "Watchkeeping",
+    "kind": "skill",
+    "definition": "Standing a watch aboard a ship, monitoring navigation, machinery and safety while on duty."
+   },
+   {
+    "id": "gomxwo1cp5",
+    "name": "Revising legal documents",
+    "kind": "skill",
+    "definition": "Editing legal documents such as contracts and agreements to correct errors and update their terms."
+   },
+   {
+    "id": "n71b651xn5",
+    "name": "Instagram advertising",
+    "kind": "skill",
+    "definition": "Creating, targeting and managing paid ads on Instagram through Meta's advertising tools."
+   },
+   {
+    "id": "qhvqe6edu5",
+    "name": "Media buying",
+    "kind": "skill",
+    "definition": "Negotiating and purchasing advertising space and airtime on media such as television, radio, print and digital channels."
+   },
+   {
+    "id": "eub20prvvq",
+    "name": "Estate valuation",
+    "kind": "skill",
+    "definition": "Working out the value of the property and other assets of a deceased person's estate, for example for probate or tax."
+   },
+   {
+    "id": "pfrqi7iiw7",
+    "name": "Event sponsorship",
+    "kind": "skill",
+    "definition": "Finding and managing companies that fund or support an event in return for promotion of their brand."
+   },
+   {
+    "id": "vaxzb7mo9m",
+    "name": "Cross-platform app development",
+    "kind": "skill",
+    "definition": "Building applications that run on more than one operating system or device type from a shared codebase."
+   },
+   {
+    "id": "tccw7yyw7f",
+    "name": "Tourism management",
+    "kind": "skill",
+    "definition": "Planning, running and promoting tourism services and destinations, such as attractions, accommodation and tours."
+   },
+   {
+    "id": "tws2xkl10q",
+    "name": "Materials testing",
+    "kind": "skill",
+    "definition": "Measuring the strength, hardness and other physical or chemical properties of materials to check they meet a specification."
+   },
+   {
+    "id": "z2atmy7yji",
+    "name": "Social media content creation",
+    "kind": "skill",
+    "definition": "Planning and making posts, images, video and captions for an organisation's or person's social media accounts."
+   },
+   {
+    "id": "x4z2f6ku0u",
+    "name": "Online demonstration",
+    "kind": "skill",
+    "definition": "Showing a product, process or technique to an audience remotely, using screen sharing or video."
+   },
+   {
+    "id": "rywn4mucmx",
+    "name": "Channel sales",
+    "kind": "skill",
+    "definition": "Selling products or services through partners such as resellers and distributors rather than directly to end customers."
+   },
+   {
+    "id": "tkhv6cm0yg",
+    "name": "Thyroid biopsy",
+    "kind": "skill",
+    "definition": "Taking a sample of thyroid tissue, usually with a fine needle, so that it can be examined for disease."
+   },
+   {
+    "id": "o1bclljhfa",
+    "name": "Software quality assurance",
+    "kind": "skill",
+    "definition": "Planning and carrying out the processes and checks that make sure software meets its quality requirements."
+   }
+  ],
+  [
+   {
+    "id": "u9lvovjv7p",
+    "name": "Creative problem-solving",
+    "kind": "skill",
+    "definition": "Finding original solutions to problems by generating and testing new ideas."
+   },
+   {
+    "id": "alkq3wmgp5",
+    "name": "Finance automation",
+    "kind": "skill",
+    "definition": "Using software, workflows and scripts to carry out finance tasks such as reconciliations, payables and reporting with little manual work."
+   },
+   {
+    "id": "kut5s14k79",
+    "name": "Collaboration",
+    "kind": "skill",
+    "definition": "Working jointly with others, sharing information and effort, to reach a shared goal."
+   },
+   {
+    "id": "jklg8c984x",
+    "name": "Intraoperative neurophysiological monitoring",
+    "kind": "skill",
+    "definition": "Using electrical tests such as EEG, evoked potentials and EMG during surgery to monitor the nervous system and warn the surgeon of possible injury."
+   },
+   {
+    "id": "syt4e7l62v",
+    "name": "Creative arts therapy",
+    "kind": "skill",
+    "definition": "Using art, music, dance or drama in a therapeutic setting to support people's emotional and mental health."
+   },
+   {
+    "id": "mlkbn5wox3",
+    "name": "Cardiopulmonary resuscitation",
+    "kind": "skill",
+    "definition": "An emergency procedure that combines chest compressions and rescue breaths to keep blood and oxygen moving when someone's heart or breathing has stopped."
+   },
+   {
+    "id": "roimjkavj1",
+    "name": "Design documentation",
+    "kind": "skill",
+    "definition": "Writing and maintaining the drawings, specifications and notes that record how something is designed."
+   },
+   {
+    "id": "oz39xhtj91",
+    "name": "Brand positioning",
+    "kind": "skill",
+    "definition": "Defining and defending a brand promise for an audience."
+   },
+   {
+    "id": "q30r29eun4",
+    "name": "Surgical suturing",
+    "kind": "skill",
+    "definition": "Closing wounds and surgical incisions by stitching tissue with a needle and thread."
+   },
+   {
+    "id": "q6he1cwe1i",
+    "name": "Hand therapy",
+    "kind": "skill",
+    "definition": "Rehabilitating injuries and conditions of the hand, wrist and arm, usually as an occupational or physical therapist."
+   },
+   {
+    "id": "jc0wllogrr",
+    "name": "Nutritional assessment",
+    "kind": "skill",
+    "definition": "Evaluating a person's nutritional status from diet history, body measurements, clinical signs and laboratory results."
+   },
+   {
+    "id": "g32rgj6uc5",
+    "name": "Goal-oriented",
+    "kind": "ability",
+    "definition": "A tendency to set clear objectives and keep working steadily toward reaching them."
+   },
+   {
+    "id": "ipfsxmf9ys",
+    "name": "Content curation",
+    "kind": "skill",
+    "definition": "Selecting, organising and presenting existing material from many sources for a chosen audience."
+   },
+   {
+    "id": "o0bkdduxor",
+    "name": "AI copywriting",
+    "kind": "skill",
+    "definition": "Writing marketing and advertising copy with the help of generative AI tools."
+   },
+   {
+    "id": "cv3d24xm4v",
+    "name": "Bereavement care",
+    "kind": "skill",
+    "definition": "Supporting people who are grieving after the death of someone close to them."
+   },
+   {
+    "id": "l4yp5azrbp",
+    "name": "Embroidery machine operation",
+    "kind": "skill",
+    "definition": "Setting up and running machines that stitch designs into fabric."
+   },
+   {
+    "id": "xramob4558",
+    "name": "Nutritional screening",
+    "kind": "skill",
+    "definition": "Quickly identifying people who are malnourished or at nutritional risk, using a short validated screening tool."
+   },
+   {
+    "id": "rqhxwxpej4",
+    "name": "UX writing",
+    "kind": "skill",
+    "definition": "Writing the words that appear in a digital product's interface, such as labels, buttons and error messages, so that people can use it easily."
+   },
+   {
+    "id": "qrnkinzz01",
+    "name": "Choreography",
+    "kind": "skill",
+    "definition": "Designing and arranging sequences of movement, most often for dance, theatre and film performances."
+   },
+   {
+    "id": "h6mztjfv7b",
+    "name": "Liquidity forecasting",
+    "kind": "skill",
+    "definition": "Estimating a business's future cash inflows, outflows and available funds to see whether it can meet its obligations."
+   },
+   {
+    "id": "t8vokn2xgs",
+    "name": "Scope statement",
+    "kind": "skill",
+    "definition": "Writing the document that sets out a project's objectives, deliverables, boundaries and exclusions."
+   },
+   {
+    "id": "lmnl567ljy",
+    "name": "Film scoring",
+    "kind": "skill",
+    "definition": "Composing and arranging original music to accompany a film or video."
+   },
+   {
+    "id": "sday7dmv3r",
+    "name": "Flavor development",
+    "kind": "skill",
+    "definition": "Creating and refining flavours for food and drink products."
+   },
+   {
+    "id": "ihoes4l8q2",
+    "name": "Linux systems administration",
+    "kind": "skill",
+    "definition": "Configuring and operating Linux systems."
+   },
+   {
+    "id": "jwu8ona3vz",
+    "name": "Student recruitment",
+    "kind": "skill",
+    "definition": "Attracting and enrolling prospective students for a school or university through outreach, events and admissions work."
+   }
+  ],
+  [
+   {
+    "id": "lpt0v9ouhr",
+    "name": "Profitability management",
+    "kind": "skill",
+    "definition": "Controlling revenue and costs so that a business unit or product meets its profit targets."
+   },
+   {
+    "id": "hheoc0urcl",
+    "name": "Hand lettering",
+    "kind": "skill",
+    "definition": "Drawing letters by hand as decorative artwork, rather than typing them or using a typeface."
+   },
+   {
+    "id": "jpze7pqj3g",
+    "name": "Pixel art",
+    "kind": "skill",
+    "definition": "Creating digital images by placing individual pixels by hand on a small grid, as in retro video games."
+   },
+   {
+    "id": "ddvoxpkhp6",
+    "name": "Proposal development",
+    "kind": "skill",
+    "definition": "Writing and assembling proposals to win contracts, grants or business, from first outline to final submission."
+   },
+   {
+    "id": "tso1wtx8qe",
+    "name": "Overhead cost analysis",
+    "kind": "skill",
+    "definition": "Examining a business's indirect costs, such as rent, utilities and administration, and how they are allocated to products or departments."
+   },
+   {
+    "id": "vivxc5g99i",
+    "name": "Financial risk management",
+    "kind": "skill",
+    "definition": "Identifying, measuring and controlling financial risks such as market, credit and liquidity risk."
+   },
+   {
+    "id": "p0rsziuazr",
+    "name": "Filleting",
+    "kind": "skill",
+    "definition": "Cutting the flesh from the bones of fish or meat to produce boneless fillets."
+   },
+   {
+    "id": "fuaxn5v1v7",
+    "name": "Educational therapy",
+    "kind": "skill",
+    "definition": "Giving individualised, strategy-based help to learners with learning differences such as dyslexia or ADHD."
+   },
+   {
+    "id": "hqymi9wcca",
+    "name": "Medical billing and coding",
+    "kind": "skill",
+    "definition": "Turning healthcare services into standard codes and preparing the claims and bills sent to insurers and patients."
+   },
+   {
+    "id": "bt8p5jsa0c",
+    "name": "Battle management",
+    "kind": "skill",
+    "definition": "Directing and coordinating military forces and assets during an operation, using real-time information about the battle."
+   },
+   {
+    "id": "ch3dy4qykj",
+    "name": "Power tool operation",
+    "kind": "skill",
+    "definition": "Using powered hand and bench tools, such as drills, saws and sanders, to cut, shape or join materials."
+   },
+   {
+    "id": "p69ue6ggj9",
+    "name": "Schematic diagrams",
+    "kind": "skill",
+    "definition": "Reading and drawing diagrams that show the parts of a circuit or system and how they connect, using standard symbols."
+   },
+   {
+    "id": "wg63b9wswc",
+    "name": "Risk aggregation",
+    "kind": "skill",
+    "definition": "Combining risk measures from different business lines, risk types or positions into one view of an organisation's total risk."
+   },
+   {
+    "id": "jrbj7k9am7",
+    "name": "Employee relations investigations",
+    "kind": "skill",
+    "definition": "Investigating workplace complaints and suspected misconduct, such as harassment or policy breaches, to establish the facts and recommend action."
+   },
+   {
+    "id": "afgwin6zn7",
+    "name": "Plant design",
+    "kind": "skill",
+    "definition": "Designing the layout, process equipment, piping and systems of an industrial plant."
+   },
+   {
+    "id": "yzu8eoggb2",
+    "name": "Digital communications",
+    "kind": "skill",
+    "definition": "Communicating with people through digital channels such as email, messaging, video calls and social media."
+   },
+   {
+    "id": "k6v44yitma",
+    "name": "Screen design",
+    "kind": "skill",
+    "definition": "Designing the layout, content and visual appearance of individual screens in an app, website or device interface."
+   },
+   {
+    "id": "hoqqec103u",
+    "name": "Conducting tours",
+    "kind": "skill",
+    "definition": "Leading groups on guided tours and presenting information about the places or facilities visited."
+   },
+   {
+    "id": "k5tlhu5agn",
+    "name": "Low risk neonatal nursing",
+    "kind": "skill",
+    "definition": "Nursing care of healthy newborns and those with minor health problems, usually in a normal newborn nursery."
+   },
+   {
+    "id": "y8wzz8ajez",
+    "name": "Concision",
+    "kind": "skill",
+    "definition": "Expressing ideas clearly in no more words than are needed."
+   },
+   {
+    "id": "inav67iamu",
+    "name": "Flux analysis",
+    "kind": "skill",
+    "definition": "Comparing financial statement figures from one period to another and investigating and explaining the changes."
+   },
+   {
+    "id": "ud1kx8zgr6",
+    "name": "Variance analysis",
+    "kind": "skill",
+    "definition": "Comparing actual results with budgeted or expected figures and explaining the differences."
+   },
+   {
+    "id": "rzn1t3msf7",
+    "name": "Cutover planning and management",
+    "kind": "skill",
+    "definition": "Planning and coordinating the switch from an existing system, process or facility to a new one, including task sequencing, readiness checks and fallback plans."
+   },
+   {
+    "id": "ljshci25ww",
+    "name": "Board support package",
+    "kind": "skill",
+    "definition": "Developing the low-level code and drivers that let an operating system run on a specific hardware board."
+   },
+   {
+    "id": "vo3gm200qd",
+    "name": "Arranging conferences",
+    "kind": "skill",
+    "definition": "Planning and organising a conference, including its venue, schedule, speakers and attendee logistics."
+   }
+  ],
+  [
+   {
+    "id": "lttufyejs0",
+    "name": "Shipping and receiving",
+    "kind": "skill",
+    "definition": "Preparing and dispatching outgoing goods and checking, recording and storing incoming goods."
+   },
+   {
+    "id": "x7gx7a49pz",
+    "name": "Unified endpoint management",
+    "kind": "skill",
+    "definition": "Managing and securing all of an organisation's endpoint devices, such as laptops, phones and tablets, from a single console."
+   },
+   {
+    "id": "vt6ixbkzqu",
+    "name": "Video marketing",
+    "kind": "skill",
+    "definition": "Using video content to promote a product, service or brand and to engage an audience."
+   },
+   {
+    "id": "sshjgtnr54",
+    "name": "Endpoint security",
+    "kind": "skill",
+    "definition": "Protecting end-user devices such as laptops, servers and phones from malware, intrusion and data loss."
+   },
+   {
+    "id": "uoxx4n4fl1",
+    "name": "Butchering",
+    "kind": "skill",
+    "definition": "Cutting and trimming animal carcasses into cuts of meat for sale or cooking."
+   },
+   {
+    "id": "jxqim6aqgq",
+    "name": "Customer insight",
+    "kind": "skill",
+    "definition": "Using data and research on customer behaviour and needs to understand customers and guide business decisions."
+   },
+   {
+    "id": "osw8xhiaxm",
+    "name": "Nutrition care planning",
+    "kind": "skill",
+    "definition": "Writing individual plans that set a patient's nutrition goals, interventions and follow-up."
+   },
+   {
+    "id": "fpiu9689bi",
+    "name": "Merchandise management",
+    "kind": "skill",
+    "definition": "Planning, buying, pricing and allocating a retailer's product range to meet sales and margin goals."
+   },
+   {
+    "id": "fl0mme2six",
+    "name": "Motion graphics",
+    "kind": "skill",
+    "definition": "Creating animated graphic design, such as titles, logos and explainer sequences, for video and screens."
+   },
+   {
+    "id": "ra5xiodpbn",
+    "name": "Oral cancer screening",
+    "kind": "skill",
+    "definition": "Examining the mouth, lips, tongue and throat for early signs of cancer or precancerous lesions."
+   },
+   {
+    "id": "xrhig81x22",
+    "name": "User interface design",
+    "kind": "skill",
+    "definition": "Designing the visible controls and presentation of interactive software."
+   },
+   {
+    "id": "m1nnmfjsv0",
+    "name": "Goal setting",
+    "kind": "skill",
+    "definition": "Defining clear objectives and the steps and timeline needed to reach them."
+   },
+   {
+    "id": "is6rdg2nb3",
+    "name": "Enema administration",
+    "kind": "skill",
+    "definition": "Giving a patient fluid through the rectum to empty the bowel or to deliver medicine."
+   },
+   {
+    "id": "f2phqfe4e5",
+    "name": "Ideation",
+    "kind": "skill",
+    "definition": "Coming up with and developing new ideas, for example for products, designs or campaigns."
+   },
+   {
+    "id": "pts4mjn76g",
+    "name": "Financial consolidation",
+    "kind": "skill",
+    "definition": "Combining the financial statements of a parent company and its subsidiaries into a single set of group accounts."
+   },
+   {
+    "id": "ft6xjcgltn",
+    "name": "Interdisciplinary collaboration",
+    "kind": "skill",
+    "definition": "Working effectively with people from other professions or fields, such as nurses and physicians or engineers and designers, toward a shared goal."
+   },
+   {
+    "id": "v059qbltq4",
+    "name": "Customer experience strategy",
+    "kind": "skill",
+    "definition": "Defining how a business wants customers to experience it across every contact, and the plan for achieving that."
+   },
+   {
+    "id": "vu3qxyu8ov",
+    "name": "Reading to children",
+    "kind": "skill",
+    "definition": "Reading books and stories aloud to children, for example to build their listening, language and interest in reading."
+   },
+   {
+    "id": "tmdu8fhxhg",
+    "name": "Cyber defense",
+    "kind": "skill",
+    "definition": "Protecting computer systems and networks from attack by preventing, detecting and responding to cyber threats."
+   },
+   {
+    "id": "vckpdr9vll",
+    "name": "Youth mentoring",
+    "kind": "skill",
+    "definition": "Guiding and supporting a young person over time as an adult mentor, for example with school, work and personal choices."
+   },
+   {
+    "id": "gx2ytxtkrx",
+    "name": "Ensemble conducting",
+    "kind": "skill",
+    "definition": "Directing a group of musicians, such as an orchestra, band or choir, in rehearsal and performance by setting tempo, giving cues and shaping the interpretation."
+   },
+   {
+    "id": "fgb46izjlv",
+    "name": "Telecommunications equipment installation",
+    "kind": "skill",
+    "definition": "Installing and connecting telecommunications equipment such as cabling, antennas, switches and phone systems."
+   },
+   {
+    "id": "e9497o6o3v",
+    "name": "Casualty movement",
+    "kind": "skill",
+    "definition": "Moving injured or ill people from where they were hurt to places where they can be treated, including loading and transporting them."
+   },
+   {
+    "id": "t04g06uxlu",
+    "name": "Twitter advertising",
+    "kind": "skill",
+    "definition": "Creating, running and measuring paid advertising campaigns on Twitter, now called X."
+   },
+   {
+    "id": "k2fcjv8nsw",
+    "name": "Power flow study",
+    "kind": "skill",
+    "definition": "Calculating the voltages and the real and reactive power flowing through an electrical power system under given load conditions."
+   }
+  ],
+  [
+   {
+    "id": "xghgcqr6jy",
+    "name": "Facility maintenance",
+    "kind": "skill",
+    "definition": "Keeping a building and its equipment and systems in working order through routine upkeep and repairs."
+   },
+   {
+    "id": "u7ui1qw5um",
+    "name": "Diagnostic analysis",
+    "kind": "skill",
+    "definition": "Examining data or a system's behaviour to work out why something happened or went wrong."
+   },
+   {
+    "id": "ekmw83clz8",
+    "name": "Verbal and physical intervention",
+    "kind": "skill",
+    "definition": "Using de-escalation through words and, as a last resort, safe physical holds to manage a person in crisis or at risk of harm."
+   },
+   {
+    "id": "my2r15ngyp",
+    "name": "Spatial-temporal reasoning",
+    "kind": "ability",
+    "definition": "The ability to understand and mentally work with how objects and events are arranged in space and change over time."
+   },
+   {
+    "id": "bd8wbhizin",
+    "name": "Information evaluation",
+    "kind": "skill",
+    "definition": "Judging the accuracy, relevance and reliability of information and its sources."
+   },
+   {
+    "id": "ri3r675sh1",
+    "name": "Deflashing",
+    "kind": "skill",
+    "definition": "Removing the thin excess material, called flash, left on moulded or cast parts."
+   },
+   {
+    "id": "fl8a6jfvsu",
+    "name": "Medical device sales",
+    "kind": "skill",
+    "definition": "Selling medical devices to hospitals, clinics and clinicians, which calls for knowledge of the products and how they are used in care."
+   },
+   {
+    "id": "a29bj9y2xt",
+    "name": "Electrical diagnostics and repair",
+    "kind": "skill",
+    "definition": "Finding the cause of faults in electrical systems and equipment and fixing them."
+   },
+   {
+    "id": "siozurm3lm",
+    "name": "JD Edwards CNC",
+    "kind": "skill",
+    "definition": "Administering the technical environment of Oracle's JD Edwards EnterpriseOne ERP software, known as Configurable Network Computing, including installing, configuring, upgrading and tuning it."
+   },
+   {
+    "id": "d5v0dwpx4c",
+    "name": "Juvenile rehabilitation",
+    "kind": "skill",
+    "definition": "Working with young people who have committed offences to change their behaviour and return to society, through counselling, education and supervised programmes."
+   },
+   {
+    "id": "w5pn5u48dh",
+    "name": "Inpatient obstetric nursing",
+    "kind": "skill",
+    "definition": "Caring for women in hospital during pregnancy complications, labour, delivery and the days after birth."
+   },
+   {
+    "id": "mtmkw6b12m",
+    "name": "Data engineering",
+    "kind": "skill",
+    "definition": "Building and operating reliable data processing systems."
+   },
+   {
+    "id": "kt2njukdr4",
+    "name": "Banner advertising",
+    "kind": "skill",
+    "definition": "Creating and managing banner ads, the rectangular graphic display advertisements placed on web pages and apps."
+   },
+   {
+    "id": "rrzqh6zhic",
+    "name": "Patience",
+    "kind": "ability",
+    "definition": "The capacity to stay calm and keep working or waiting without annoyance when things are slow, difficult or repetitive."
+   },
+   {
+    "id": "csb2nac37h",
+    "name": "Log management",
+    "kind": "skill",
+    "definition": "Collecting, storing, searching and analysing the log files that systems and applications produce."
+   },
+   {
+    "id": "iar9iwxac2",
+    "name": "Return-to-work management",
+    "kind": "skill",
+    "definition": "Helping injured or ill employees get back to work through planned, modified or gradual duties, usually alongside insurers and health providers."
+   },
+   {
+    "id": "r1y15eavgh",
+    "name": "Music instruction",
+    "kind": "skill",
+    "definition": "Teaching others to play an instrument, sing or understand music."
+   },
+   {
+    "id": "no3tp66b0r",
+    "name": "Meal planning and preparation",
+    "kind": "skill",
+    "definition": "Deciding what meals to serve and preparing the food for them."
+   },
+   {
+    "id": "ali865tohc",
+    "name": "General administrative and clerical tasks",
+    "kind": "skill",
+    "definition": "Routine office work such as filing, data entry, answering phones and keeping records."
+   },
+   {
+    "id": "m8l9rs4net",
+    "name": "Deal shaping",
+    "kind": "skill",
+    "definition": "Structuring the scope, price and terms of a commercial deal so that it suits both the customer and the company."
+   },
+   {
+    "id": "y3zi3hsdf6",
+    "name": "IT security documentation",
+    "kind": "skill",
+    "definition": "Writing and maintaining the policies, procedures and records that describe an organisation's IT security controls."
+   },
+   {
+    "id": "a9sbyr46z1",
+    "name": "Auto glass installation and repair",
+    "kind": "skill",
+    "definition": "Replacing and repairing vehicle windshields and windows, including removing damaged glass and bonding in new glass."
+   },
+   {
+    "id": "nna0x6ic9d",
+    "name": "Curriculum evaluation",
+    "kind": "skill",
+    "definition": "Judging how well a curriculum meets its goals and how well students learn from it."
+   },
+   {
+    "id": "ss273uzint",
+    "name": "Software testing",
+    "kind": "skill",
+    "definition": "Designing checks and cases to evaluate software behavior."
+   },
+   {
+    "id": "v2xhut8qdl",
+    "name": "Jury instructions",
+    "kind": "skill",
+    "definition": "Drafting and reviewing jury instructions, the statements of law that a judge gives jurors before they decide a case."
+   }
+  ],
+  [
+   {
+    "id": "canygbhhr1",
+    "name": "Instagram marketing",
+    "kind": "skill",
+    "definition": "Promoting a brand or product on Instagram through content, community engagement, influencer partnerships and ads."
+   },
+   {
+    "id": "x548j4bk91",
+    "name": "Seating guests",
+    "kind": "skill",
+    "definition": "Showing arriving guests to their tables or seats in a restaurant, event or venue."
+   },
+   {
+    "id": "it7tqv4mdp",
+    "name": "Customer engagement planning",
+    "kind": "skill",
+    "definition": "Planning how and when a business will interact with its customers across channels to keep them interested and loyal."
+   },
+   {
+    "id": "p1mepec0j1",
+    "name": "Technical record-keeping",
+    "kind": "skill",
+    "definition": "Keeping accurate, up-to-date records of technical work such as inspections, maintenance, tests and measurements."
+   },
+   {
+    "id": "e23xcwkh9v",
+    "name": "Safety audits",
+    "kind": "skill",
+    "definition": "Checking workplaces, equipment and procedures against safety rules to find hazards and non-compliance."
+   },
+   {
+    "id": "dtn6n5nztb",
+    "name": "Job scheduling",
+    "kind": "skill",
+    "definition": "Setting up, running and monitoring automated jobs, such as nightly batch runs, with a scheduler."
+   },
+   {
+    "id": "h9x8yk1sy1",
+    "name": "General anaesthesia",
+    "kind": "skill",
+    "definition": "Giving and managing drugs that put a patient into a reversible, unconscious state with no sensation, so that surgery can be done."
+   },
+   {
+    "id": "yrn0spxwt7",
+    "name": "Wildlife observation",
+    "kind": "skill",
+    "definition": "Watching and recording wild animals, their behaviour and their numbers in the field."
+   },
+   {
+    "id": "vt6xft6d62",
+    "name": "Demolition",
+    "kind": "skill",
+    "definition": "Safely tearing down buildings or other structures and clearing the debris."
+   },
+   {
+    "id": "ubbks6pmjn",
+    "name": "Data warehouse management",
+    "kind": "skill",
+    "definition": "Administering a data warehouse, including its data loading, storage, performance, security and availability."
+   },
+   {
+    "id": "jdzffpay1e",
+    "name": "Massage",
+    "kind": "skill",
+    "definition": "Working the muscles and soft tissue of the body by hand to ease tension and pain or to help a person relax."
+   },
+   {
+    "id": "b3xoj87ea0",
+    "name": "Windows systems administration",
+    "kind": "skill",
+    "definition": "Configuring and operating computers and servers that run Microsoft Windows."
+   },
+   {
+    "id": "y80oj040jw",
+    "name": "Accessioning",
+    "kind": "skill",
+    "definition": "Formally logging a received specimen or item and giving it a unique identifying number."
+   },
+   {
+    "id": "e7ikkvaim5",
+    "name": "Product leadership",
+    "kind": "skill",
+    "definition": "Guiding a product's vision, strategy and development and leading the people responsible for it."
+   },
+   {
+    "id": "mo6witleai",
+    "name": "Food plating and presentation",
+    "kind": "skill",
+    "definition": "Arranging and garnishing prepared food on a plate or serving dish so that it looks appealing."
+   },
+   {
+    "id": "dv3hmet76q",
+    "name": "Typography",
+    "kind": "skill",
+    "definition": "Choosing and arranging typefaces, sizes, spacing and layout so that written text is readable and visually effective."
+   },
+   {
+    "id": "z4lqfruwis",
+    "name": "Care coordination",
+    "kind": "skill",
+    "definition": "Organising a patient's care across providers and services so that the patient's needs are met."
+   },
+   {
+    "id": "m3082r7eyv",
+    "name": "Vision rehabilitation",
+    "kind": "skill",
+    "definition": "Training and therapy that help people with vision loss use their remaining sight and other abilities to manage everyday tasks."
+   },
+   {
+    "id": "paspq84cye",
+    "name": "Menu planning",
+    "kind": "skill",
+    "definition": "Choosing the dishes a restaurant, institution or event will serve, balancing cost, nutrition and taste."
+   },
+   {
+    "id": "rm2id4spt5",
+    "name": "Group work",
+    "kind": "skill",
+    "definition": "Working with other people in a group toward a shared task or goal."
+   },
+   {
+    "id": "z9ekven1de",
+    "name": "Strategic procurement",
+    "kind": "skill",
+    "definition": "Planning purchasing around long-term business goals, including choosing suppliers and sourcing strategy, with attention to total cost rather than price alone."
+   },
+   {
+    "id": "ohwq8eavw4",
+    "name": "Windows software development",
+    "kind": "skill",
+    "definition": "Writing software that runs on the Microsoft Windows operating system."
+   },
+   {
+    "id": "t23fp45nbc",
+    "name": "Video remote interpreting",
+    "kind": "skill",
+    "definition": "Interpreting between spoken or signed languages over a live video link instead of in person."
+   },
+   {
+    "id": "h8992wzklv",
+    "name": "Bed mobility",
+    "kind": "skill",
+    "definition": "Helping a patient roll, shift position and move between lying and sitting in bed, and judging how much help they need."
+   },
+   {
+    "id": "zu90aejpyi",
+    "name": "Architectural rendering",
+    "kind": "skill",
+    "definition": "Producing realistic images of a planned building or interior from a 3D design model."
+   }
+  ],
+  [
+   {
+    "id": "w4geod402w",
+    "name": "Internal investigations",
+    "kind": "skill",
+    "definition": "Investigating suspected misconduct or rule-breaking inside an organisation, such as fraud, harassment or policy breaches, to establish the facts and recommend action."
+   },
+   {
+    "id": "v046w359dh",
+    "name": "Responsive teaching",
+    "kind": "skill",
+    "definition": "Adjusting instruction as a lesson happens, in response to what students say, do and need."
+   },
+   {
+    "id": "pcpzpx5lmm",
+    "name": "Lymphedema management",
+    "kind": "skill",
+    "definition": "Assessing and treating lymphedema with techniques such as manual lymph drainage, compression and exercise."
+   },
+   {
+    "id": "tq6vfkwyq9",
+    "name": "Retirement administration",
+    "kind": "skill",
+    "definition": "Running retirement plans for employers or members, including enrolment, contributions, benefit calculations and record-keeping."
+   },
+   {
+    "id": "h2ucxi6cxx",
+    "name": "Compiler development",
+    "kind": "skill",
+    "definition": "Designing and building compilers, the programs that translate source code into machine code or another language."
+   },
+   {
+    "id": "ic97ot6pm9",
+    "name": "Security operations",
+    "kind": "skill",
+    "definition": "Running the monitoring, detection and response work that keeps an organisation's systems and data secure."
+   },
+   {
+    "id": "nrksbh186s",
+    "name": "Masonry",
+    "kind": "skill",
+    "definition": "The craft of building walls and structures by laying bricks, stone or concrete blocks with mortar."
+   },
+   {
+    "id": "btb285ynqv",
+    "name": "Telephone etiquette",
+    "kind": "skill",
+    "definition": "Handling phone calls politely and professionally, including greeting callers, speaking clearly and ending calls well."
+   },
+   {
+    "id": "k9f0ahmyf1",
+    "name": "Heavy equipment operation",
+    "kind": "skill",
+    "definition": "Operating large construction and earthmoving machines such as excavators, bulldozers and loaders."
+   },
+   {
+    "id": "s00v9m81ez",
+    "name": "Customer success",
+    "kind": "skill",
+    "definition": "Helping customers get the results they bought a product for, so that they keep using and renewing it."
+   },
+   {
+    "id": "w3b92k0bn0",
+    "name": "Landscape painting",
+    "kind": "skill",
+    "definition": "Painting natural scenery such as hills, fields, water and sky."
+   },
+   {
+    "id": "nprxj06a8r",
+    "name": "Machine operation",
+    "kind": "skill",
+    "definition": "Setting up, running and monitoring machinery to make goods or carry out a process."
+   },
+   {
+    "id": "j95dttpz2w",
+    "name": "Chip design",
+    "kind": "skill",
+    "definition": "Specifying, laying out and verifying the circuits of an integrated circuit."
+   },
+   {
+    "id": "l2t1b5hgd3",
+    "name": "Medical office skills",
+    "kind": "skill",
+    "definition": "The administrative and clerical skills used to run a medical office, such as scheduling patients, handling records and billing."
+   },
+   {
+    "id": "s479attn3c",
+    "name": "Surgical incision",
+    "kind": "skill",
+    "definition": "Cutting through skin and tissue with a scalpel or other instrument to reach the site of an operation."
+   },
+   {
+    "id": "psbb6fbfk4",
+    "name": "Color matching",
+    "kind": "skill",
+    "definition": "Choosing or adjusting colours so that a product or print matches a reference colour, as in paint, printing, textiles and cosmetics."
+   },
+   {
+    "id": "h2cjyjeoa7",
+    "name": "Smartphone operation",
+    "kind": "skill",
+    "definition": "Using a smartphone's apps, settings and features for tasks such as calls, messaging and navigation."
+   },
+   {
+    "id": "yegnhni99h",
+    "name": "Adaptability",
+    "kind": "ability",
+    "definition": "The capacity to adjust to new conditions, tasks or environments."
+   },
+   {
+    "id": "jk0b68hkct",
+    "name": "Excision of skin lesions",
+    "kind": "skill",
+    "definition": "Surgically cutting out a skin lesion, such as a mole, cyst or skin cancer, usually with a margin of healthy tissue."
+   },
+   {
+    "id": "ihw2qwek3f",
+    "name": "SAP technology consulting",
+    "kind": "skill",
+    "definition": "Advising organisations on the technical side of SAP systems, such as installation, integration, performance and cloud platforms."
+   },
+   {
+    "id": "khu10n7d7g",
+    "name": "Hardware configuration management",
+    "kind": "skill",
+    "definition": "Tracking and controlling the versions, settings and changes of hardware components and systems."
+   },
+   {
+    "id": "d86tb3zsu0",
+    "name": "Mechanical drafting",
+    "kind": "skill",
+    "definition": "Producing technical drawings of mechanical parts and assemblies, by hand or with CAD software."
+   },
+   {
+    "id": "vb3ht42xuh",
+    "name": "Service level requirement",
+    "kind": "skill",
+    "definition": "Defining and recording what a customer needs from a service, such as availability and response time, as the basis for a service level agreement."
+   },
+   {
+    "id": "l6wcns768h",
+    "name": "Program evaluation",
+    "kind": "skill",
+    "definition": "Systematically gathering and analysing evidence to judge how well a programme works and whether it meets its goals."
+   },
+   {
+    "id": "nxe5r570bd",
+    "name": "Software architecture",
+    "kind": "skill",
+    "definition": "Designing software structure and major component interactions."
+   }
+  ],
+  [
+   {
+    "id": "tmgks8isxz",
+    "name": "Working with children aged 0-5",
+    "kind": "skill",
+    "definition": "Caring for and teaching babies, toddlers and young children from birth to five years old."
+   },
+   {
+    "id": "ag3vzgxdjd",
+    "name": "Learner experience design",
+    "kind": "skill",
+    "definition": "Designing learning experiences around the needs, motivations and context of learners, combining instructional design with user experience design."
+   },
+   {
+    "id": "n5hfz8pq8g",
+    "name": "Price negotiation",
+    "kind": "skill",
+    "definition": "Negotiating the price of goods or services with customers or suppliers."
+   },
+   {
+    "id": "vzdpk860cj",
+    "name": "Autism therapy",
+    "kind": "skill",
+    "definition": "Providing therapies and interventions, such as applied behavior analysis and speech, occupational and social-skills therapy, for people on the autism spectrum."
+   },
+   {
+    "id": "s14nnt0n9p",
+    "name": "Mold setting",
+    "kind": "skill",
+    "definition": "Mounting a mould in a moulding machine and adjusting it and the machine settings so parts can be produced."
+   },
+   {
+    "id": "qrqmsx9knd",
+    "name": "Healthcare facilities planning",
+    "kind": "skill",
+    "definition": "Planning the space, equipment and services of hospitals and other health care buildings."
+   },
+   {
+    "id": "kdr2xylcht",
+    "name": "Python for data analysis",
+    "kind": "skill",
+    "definition": "Using Python and libraries such as pandas and NumPy to clean, explore and analyse data."
+   },
+   {
+    "id": "vd34jqks0j",
+    "name": "Desktop management",
+    "kind": "skill",
+    "definition": "Setting up, updating, securing and supporting an organisation's desktop computers and their software."
+   },
+   {
+    "id": "pz26rmdqty",
+    "name": "Dictation",
+    "kind": "skill",
+    "definition": "Taking down spoken words as text, or speaking text aloud so that it can be recorded and typed up."
+   },
+   {
+    "id": "bbgdn40n5c",
+    "name": "Winemaking",
+    "kind": "skill",
+    "definition": "Producing wine, from handling grapes and fermenting the juice to ageing and bottling it."
+   },
+   {
+    "id": "pqt2ajoqzd",
+    "name": "Screening resumes",
+    "kind": "skill",
+    "definition": "Reviewing resumes to pick the candidates who match a job's requirements."
+   },
+   {
+    "id": "od5cjk5y0z",
+    "name": "Heavy vehicle operation",
+    "kind": "skill",
+    "definition": "Driving large road vehicles such as trucks and buses."
+   },
+   {
+    "id": "rd9kj3ke0r",
+    "name": "Splinting",
+    "kind": "skill",
+    "definition": "Keeping an injured bone, joint or limb still by fixing it to a rigid support called a splint."
+   },
+   {
+    "id": "dm8qwd9j0u",
+    "name": "Auditing outpatient coding",
+    "kind": "skill",
+    "definition": "Reviewing the diagnosis and procedure codes assigned to outpatient (ambulatory) encounters to check that they are accurate, supported by the record and compliant with coding rules."
+   },
+   {
+    "id": "z3cpi1yc3f",
+    "name": "Groove welding",
+    "kind": "skill",
+    "definition": "Joining two pieces of metal by filling a groove cut or formed between them with weld metal."
+   },
+   {
+    "id": "rwmcsu5aze",
+    "name": "Media relations",
+    "kind": "skill",
+    "definition": "Building and keeping relationships with journalists and news outlets to win press coverage for an organisation."
+   },
+   {
+    "id": "q9sf1w77ej",
+    "name": "Allyship",
+    "kind": "skill",
+    "definition": "Actively supporting the inclusion and rights of groups one does not belong to, for example by speaking up and sharing opportunities."
+   },
+   {
+    "id": "vh41ol2rut",
+    "name": "Structural calculations",
+    "kind": "skill",
+    "definition": "Working out the loads on a structure and the sizes of its members and connections so that it is safe and stable."
+   },
+   {
+    "id": "qyidg7zbc0",
+    "name": "Environmental journalism",
+    "kind": "skill",
+    "definition": "Reporting and writing news about the environment, climate and natural resources."
+   },
+   {
+    "id": "qg4095ukub",
+    "name": "Web development",
+    "kind": "skill",
+    "definition": "Building software delivered through web technologies."
+   },
+   {
+    "id": "n43rtz8a5l",
+    "name": "Cybersecurity compliance",
+    "kind": "skill",
+    "definition": "Making sure an organisation's systems and practices meet the security laws, regulations and standards that apply to it."
+   },
+   {
+    "id": "dob6za2tys",
+    "name": "Crime mapping",
+    "kind": "skill",
+    "definition": "Plotting crime data on maps to find hotspots and patterns that guide policing."
+   },
+   {
+    "id": "x9n3rqkopo",
+    "name": "Student development",
+    "kind": "skill",
+    "definition": "Supporting students' personal, social and academic growth, as in the student-affairs work of colleges and universities."
+   },
+   {
+    "id": "bq1135r6rn",
+    "name": "Information technology audit",
+    "kind": "skill",
+    "definition": "Examining an organisation's IT systems, controls and processes to judge whether they protect assets, keep data accurate and follow policy and regulation."
+   },
+   {
+    "id": "gjzaap79p3",
+    "name": "Shower installation",
+    "kind": "skill",
+    "definition": "Fitting a shower, including its enclosure, valves and drainage, in a bathroom."
+   }
+  ],
+  [
+   {
+    "id": "i2az7uj6oe",
+    "name": "Product quality assurance",
+    "kind": "skill",
+    "definition": "Planning and carrying out checks across design, production and testing so that a product meets its quality requirements."
+   },
+   {
+    "id": "an5f1wkslh",
+    "name": "Digital customer strategy",
+    "kind": "skill",
+    "definition": "Defining how a business will attract, serve and keep customers through digital channels, and the plan for achieving that."
+   },
+   {
+    "id": "so9a2ryg3c",
+    "name": "Organizational culture change",
+    "kind": "skill",
+    "definition": "Deliberately shifting the shared values, norms and habits of an organisation so that people work differently."
+   },
+   {
+    "id": "snkq2fzg6e",
+    "name": "Contract review",
+    "kind": "skill",
+    "definition": "Reading a contract to check its terms, obligations and risks against what a party needs or the law allows."
+   },
+   {
+    "id": "aciqe7t4nw",
+    "name": "Client confidentiality",
+    "kind": "skill",
+    "definition": "Keeping information that clients share private and disclosing it only with their consent or as the law requires."
+   },
+   {
+    "id": "jnut7g5uci",
+    "name": "Email etiquette",
+    "kind": "skill",
+    "definition": "Writing and replying to email in a clear, courteous and appropriate way for the workplace."
+   },
+   {
+    "id": "hcxk1prurk",
+    "name": "Decorating",
+    "kind": "skill",
+    "definition": "Improving the look of a room, event or item by painting, papering or adding ornaments and furnishings."
+   },
+   {
+    "id": "opqo30ewyl",
+    "name": "Shrink wrapping",
+    "kind": "skill",
+    "definition": "Packaging items in plastic film that is shrunk tight around them with heat."
+   },
+   {
+    "id": "v313jsqx2s",
+    "name": "Facebook marketing",
+    "kind": "skill",
+    "definition": "Promoting a business or brand on Facebook through pages, posts, groups and paid ads."
+   },
+   {
+    "id": "e4v06p95c7",
+    "name": "Risk management planning",
+    "kind": "skill",
+    "definition": "Deciding how risks on a project or in an organisation will be identified, assessed, handled and monitored, and recording that in a plan."
+   },
+   {
+    "id": "bzumolh62w",
+    "name": "API design",
+    "kind": "skill",
+    "definition": "Designing the interface through which other programs use a service, including its resources, operations, data formats and errors."
+   },
+   {
+    "id": "r7lpnxmxrl",
+    "name": "Pharmaceutical batch documentation",
+    "kind": "skill",
+    "definition": "Preparing, completing and reviewing the batch records that show how each batch of a medicine was made, tested and released."
+   },
+   {
+    "id": "y5z1tl7euy",
+    "name": "Video advertising",
+    "kind": "skill",
+    "definition": "Creating and running advertisements delivered as video, for example on YouTube, social media and connected TV."
+   },
+   {
+    "id": "yj7kld6kci",
+    "name": "Vehicle maintenance",
+    "kind": "skill",
+    "definition": "Servicing and repairing vehicles on a regular schedule to keep them safe and working."
+   },
+   {
+    "id": "vvrl1yaqdd",
+    "name": "Emission calculations",
+    "kind": "skill",
+    "definition": "Estimating the amount of pollutants or greenhouse gases a source releases, from activity data and emission factors."
+   },
+   {
+    "id": "zkolcng2pi",
+    "name": "Refrigerated transport",
+    "kind": "skill",
+    "definition": "Moving perishable or temperature-sensitive goods in vehicles or containers that keep them cold."
+   },
+   {
+    "id": "db9b71y3ro",
+    "name": "Word processing",
+    "kind": "skill",
+    "definition": "Creating, editing and formatting documents with word-processing software."
+   },
+   {
+    "id": "xf09syrc3y",
+    "name": "Risk management",
+    "kind": "skill",
+    "definition": "Identifying, assessing and controlling threats to an organisation's capital, earnings or operations."
+   },
+   {
+    "id": "nwq0qkktaq",
+    "name": "Secure coding",
+    "kind": "skill",
+    "definition": "Writing software in ways that avoid common security flaws, such as injection, unsafe input handling and memory errors."
+   },
+   {
+    "id": "k4il6d3l0u",
+    "name": "Employment compliance",
+    "kind": "skill",
+    "definition": "Making sure an organisation follows employment laws and regulations, such as those on pay, working hours and discrimination."
+   },
+   {
+    "id": "y6nnymqmh6",
+    "name": "Shuttle car operation",
+    "kind": "skill",
+    "definition": "Driving a shuttle car, the low electric haulage vehicle that carries cut coal or ore from the mining machine to the conveyor in an underground mine."
+   },
+   {
+    "id": "fzmto408su",
+    "name": "Excel PivotTables",
+    "kind": "skill",
+    "definition": "Using the PivotTable feature of Microsoft Excel to summarise, group and analyse large tables of data."
+   },
+   {
+    "id": "kbm35o1ym2",
+    "name": "Full-stack software engineering",
+    "kind": "skill",
+    "definition": "Building both the user-facing front end and the server-side back end of software."
+   },
+   {
+    "id": "joezeqt05u",
+    "name": "Shaolin kung fu",
+    "kind": "skill",
+    "definition": "A family of Chinese martial arts associated with the Shaolin Temple; Sil Lum is the Cantonese rendering of Shaolin."
+   },
+   {
+    "id": "ogt8lrbjfc",
+    "name": "API management",
+    "kind": "skill",
+    "definition": "Publishing, securing, monitoring and versioning APIs across their lifetime, often with an API gateway and a developer portal."
+   }
+  ],
+  [
+   {
+    "id": "axe7jcxa6b",
+    "name": "Spiritual care",
+    "kind": "skill",
+    "definition": "Supporting the spiritual and emotional needs of patients, residents and their families, often as a chaplain or care worker."
+   },
+   {
+    "id": "gdfpw7vyrc",
+    "name": "Vendor management",
+    "kind": "skill",
+    "definition": "Selecting, overseeing and evaluating the suppliers a business buys goods and services from."
+   },
+   {
+    "id": "bh53jfisdj",
+    "name": "Candidate sourcing",
+    "kind": "skill",
+    "definition": "Finding and approaching potential candidates for job openings, including people who are not actively applying."
+   },
+   {
+    "id": "ht2wlmar11",
+    "name": "Intravenous hydration",
+    "kind": "skill",
+    "definition": "Giving fluids directly into a vein through an IV line to treat or prevent dehydration."
+   },
+   {
+    "id": "o6zctkbed3",
+    "name": "Dispute management",
+    "kind": "skill",
+    "definition": "Handling and resolving disagreements or contested claims, such as disputed payments, between parties."
+   },
+   {
+    "id": "v716ee80n4",
+    "name": "Interactive web design",
+    "kind": "skill",
+    "definition": "Designing websites whose layout and elements respond to what visitors do, such as menus, forms, animation and live updates."
+   },
+   {
+    "id": "jr2nlrschs",
+    "name": "Multi-core programming",
+    "kind": "skill",
+    "definition": "Writing software that divides work across the several cores of a processor so tasks run in parallel."
+   },
+   {
+    "id": "djno840jsm",
+    "name": "Overhead crane operation",
+    "kind": "skill",
+    "definition": "Operating an overhead or bridge crane, which runs on rails above a work area, to lift and move loads."
+   },
+   {
+    "id": "ya453qelec",
+    "name": "Freight inspection",
+    "kind": "skill",
+    "definition": "Checking shipments for damage, correct count and conformity with shipping documents when they are received or sent."
+   },
+   {
+    "id": "axnlkb7htl",
+    "name": "Sailing instruction",
+    "kind": "skill",
+    "definition": "Teaching people how to sail."
+   },
+   {
+    "id": "u3kq2ln0y0",
+    "name": "Electronic prescribing",
+    "kind": "skill",
+    "definition": "Creating prescriptions on a computer and sending them electronically to a pharmacy."
+   },
+   {
+    "id": "zd8butfvut",
+    "name": "Aural rehabilitation",
+    "kind": "skill",
+    "definition": "Therapy and training that help people with hearing loss communicate, using residual hearing, hearing devices, speech-reading and communication strategies."
+   },
+   {
+    "id": "fxyswjz96r",
+    "name": "Speech therapy",
+    "kind": "skill",
+    "definition": "Assessing and treating difficulties with speech, language, voice and swallowing, usually as a speech-language pathologist."
+   },
+   {
+    "id": "be8z2gkvxc",
+    "name": "Visual storytelling",
+    "kind": "skill",
+    "definition": "Telling a story or making a point mainly through images, video, layout and design rather than text."
+   },
+   {
+    "id": "ewf1nb7uzl",
+    "name": "Needle localization",
+    "kind": "skill",
+    "definition": "Marking the location of a lesion, usually in the breast, by placing a needle or wire under imaging guidance so a surgeon can find and remove it."
+   },
+   {
+    "id": "povysqyg4w",
+    "name": "Coronal polishing",
+    "kind": "skill",
+    "definition": "Polishing the crown surfaces of teeth to remove plaque and stain, a task often done by dental assistants and hygienists."
+   },
+   {
+    "id": "bxl9tjsu5g",
+    "name": "Mail processing",
+    "kind": "skill",
+    "definition": "Receiving, opening, sorting and routing incoming and outgoing mail."
+   },
+   {
+    "id": "seeljv809d",
+    "name": "Information, advice and guidance",
+    "kind": "skill",
+    "definition": "In the United Kingdom, helping people choose learning and career options by giving them impartial information, advice and guidance."
+   },
+   {
+    "id": "m0skxwolr3",
+    "name": "Programmatic media buying",
+    "kind": "skill",
+    "definition": "Buying digital advertising space automatically through software and real-time auctions rather than by negotiating with each publisher."
+   },
+   {
+    "id": "oozzdioit7",
+    "name": "Social media analytics",
+    "kind": "skill",
+    "definition": "Collecting and analysing data from social media accounts and conversations to measure performance and audience behaviour."
+   },
+   {
+    "id": "mkkre3uwga",
+    "name": "Endotracheal suctioning",
+    "kind": "skill",
+    "definition": "Clearing secretions from the airway of a patient with an endotracheal tube by passing a suction catheter through the tube."
+   },
+   {
+    "id": "jjtseh98ty",
+    "name": "Cannabis and hemp extraction",
+    "kind": "skill",
+    "definition": "Extracting cannabinoids and other compounds from cannabis or hemp plant material using solvents or CO2."
+   },
+   {
+    "id": "d585rvfjpc",
+    "name": "Multi-device design",
+    "kind": "skill",
+    "definition": "Designing a product's interface so it works well across different devices and screen sizes, such as phones, tablets and desktops."
+   },
+   {
+    "id": "gk4ii6y37r",
+    "name": "Threading (manufacturing)",
+    "kind": "skill",
+    "definition": "Cutting or forming helical screw threads on a part, for example by tapping, die cutting or turning on a lathe."
+   },
+   {
+    "id": "tc9h7860sa",
+    "name": "Cable splicing",
+    "kind": "skill",
+    "definition": "Joining the ends of two cables, such as electrical, telephone or fibre-optic cable, so that they work as one continuous line."
+   }
+  ],
+  [
+   {
+    "id": "z4t6jz6jpg",
+    "name": "Clinical laboratory phlebotomy",
+    "kind": "skill",
+    "definition": "Drawing blood from patients, in a clinical laboratory or collection site, for laboratory testing."
+   },
+   {
+    "id": "pgwo2h5tp6",
+    "name": "Data modeling",
+    "kind": "skill",
+    "definition": "Representing data structures and relationships for a system."
+   },
+   {
+    "id": "z3g31q33r8",
+    "name": "Balafon",
+    "kind": "skill",
+    "definition": "Playing the balafon, a West African tuned percussion instrument with wooden bars over gourd resonators, struck with mallets."
+   },
+   {
+    "id": "c4t9cpgtn7",
+    "name": "Change agility",
+    "kind": "skill",
+    "definition": "The capacity to adapt quickly and effectively as circumstances and organisational priorities change."
+   },
+   {
+    "id": "kdkvzqst2k",
+    "name": "Risk awareness",
+    "kind": "skill",
+    "definition": "Recognising hazards and potential harm and understanding how likely and how serious they are."
+   },
+   {
+    "id": "pmjnab076s",
+    "name": "IT security architecture",
+    "kind": "skill",
+    "definition": "Designing the structure of controls, systems and policies that protect an organisation's IT environment."
+   },
+   {
+    "id": "r87rnj12pg",
+    "name": "Body contouring",
+    "kind": "skill",
+    "definition": "Performing cosmetic procedures that reduce fat or tighten and reshape areas of the body."
+   },
+   {
+    "id": "rtsyeenys6",
+    "name": "Renewable energy sales",
+    "kind": "skill",
+    "definition": "Selling renewable energy products or services, such as solar systems or clean power contracts."
+   },
+   {
+    "id": "zobx6cbtk7",
+    "name": "Social media optimization",
+    "kind": "skill",
+    "definition": "Using social media activity and content to raise the visibility of a brand or website and bring traffic to it."
+   },
+   {
+    "id": "ft1f82qoac",
+    "name": "AWS networking",
+    "kind": "skill",
+    "definition": "Designing and operating network connectivity on Amazon Web Services, using services such as Virtual Private Cloud, Route 53 and Direct Connect."
+   },
+   {
+    "id": "m4rbaj4f3l",
+    "name": "Invoice processing",
+    "kind": "skill",
+    "definition": "Receiving, checking, recording and paying supplier invoices as part of accounts payable."
+   },
+   {
+    "id": "r4pk7tmtns",
+    "name": "Video-assisted thoracoscopic surgery",
+    "kind": "skill",
+    "definition": "Minimally invasive chest surgery performed through small incisions using a camera and long instruments."
+   },
+   {
+    "id": "mhz7f3lsy1",
+    "name": "Asthma education",
+    "kind": "skill",
+    "definition": "Teaching people with asthma and their caregivers to recognise triggers, use medicines and inhalers correctly and follow an asthma action plan."
+   },
+   {
+    "id": "ayfys0y242",
+    "name": "Loan administration",
+    "kind": "skill",
+    "definition": "Managing a loan after it is made, including recording payments, tracking terms and handling lender and borrower paperwork."
+   },
+   {
+    "id": "kcp0rea4hd",
+    "name": "Broadcast programming",
+    "kind": "skill",
+    "definition": "Selecting and scheduling the shows and other content that a television or radio station or network broadcasts."
+   },
+   {
+    "id": "jy5t5pwupo",
+    "name": "HTML formatting",
+    "kind": "skill",
+    "definition": "Marking up and styling text and page content with HTML tags."
+   },
+   {
+    "id": "rbg0r9t749",
+    "name": "Plumbing drawing",
+    "kind": "skill",
+    "definition": "Preparing or reading technical drawings that show the layout of pipes and fixtures in a building."
+   },
+   {
+    "id": "jb38910wps",
+    "name": "Logistics planning",
+    "kind": "skill",
+    "definition": "Planning how goods, equipment and people are stored and moved so they arrive where and when needed."
+   },
+   {
+    "id": "fr456cdv5u",
+    "name": "Probability calibration",
+    "kind": "skill",
+    "definition": "Comparing predictive confidence with observed outcomes."
+   },
+   {
+    "id": "qayw96u2hz",
+    "name": "Critical reflection",
+    "kind": "skill",
+    "definition": "Examining your own assumptions, actions and experience in order to learn from them and improve practice."
+   },
+   {
+    "id": "g6mzlifyu3",
+    "name": "Proposal management",
+    "kind": "skill",
+    "definition": "Planning, organising and overseeing the team, schedule and reviews that produce a bid or proposal."
+   },
+   {
+    "id": "b3ponnfgfv",
+    "name": "Auditing inpatient coding",
+    "kind": "skill",
+    "definition": "Reviewing the diagnosis and procedure codes assigned to hospital inpatient stays to check that they are accurate, supported by the record and compliant with coding rules."
+   },
+   {
+    "id": "gkooziad4f",
+    "name": "Crestron programming",
+    "kind": "skill",
+    "definition": "Writing the control programs that run Crestron audio-visual and automation systems."
+   },
+   {
+    "id": "gov0d8zbms",
+    "name": "Resilience",
+    "kind": "ability",
+    "definition": "The capacity to keep functioning and recover after setbacks, stress or hardship."
+   },
+   {
+    "id": "weh7we1w6p",
+    "name": "Writing outlines",
+    "kind": "skill",
+    "definition": "Planning a piece of writing by listing its main points and their order before drafting it."
+   }
+  ],
+  [
+   {
+    "id": "u2jkowkfye",
+    "name": "Language interpretation and translation",
+    "kind": "skill",
+    "definition": "Converting spoken (interpretation) or written (translation) content from one language into another."
+   },
+   {
+    "id": "qq7az5jyor",
+    "name": "Travel coordination",
+    "kind": "skill",
+    "definition": "Arranging travel for other people, such as bookings, itineraries, visas and expense handling."
+   },
+   {
+    "id": "cvw7k70io9",
+    "name": "Culture transformation",
+    "kind": "skill",
+    "definition": "Changing the shared values, habits and behaviours of an organisation so that it can reach a new goal."
+   },
+   {
+    "id": "x352fxyh45",
+    "name": "Fraud risk management",
+    "kind": "skill",
+    "definition": "Identifying, assessing and controlling the risk of fraud against an organisation."
+   },
+   {
+    "id": "uvzu3z28qp",
+    "name": "Success-driven",
+    "kind": "ability",
+    "definition": "A strong motivation to achieve success and good results in one's work."
+   },
+   {
+    "id": "r8kn0vxljj",
+    "name": "Game design",
+    "kind": "skill",
+    "definition": "Designing the rules, mechanics, systems and content of a game."
+   },
+   {
+    "id": "bc9knehyg2",
+    "name": "TV production",
+    "kind": "skill",
+    "definition": "Planning, shooting and editing television programmes."
+   },
+   {
+    "id": "l507rs9zfn",
+    "name": "Load securement",
+    "kind": "skill",
+    "definition": "Fastening and restraining cargo on a vehicle so that it cannot shift or fall during transport."
+   },
+   {
+    "id": "ao8aj57ya9",
+    "name": "Cartographic design",
+    "kind": "skill",
+    "definition": "Designing maps so that geographic data is clear and readable, through choices of symbols, colour, labelling and scale."
+   },
+   {
+    "id": "i2hmsmvh4a",
+    "name": "Learner analysis",
+    "kind": "skill",
+    "definition": "Studying the characteristics, prior knowledge and needs of the people who will take a course so that instruction can be fitted to them."
+   },
+   {
+    "id": "lwi6xz3o2t",
+    "name": "Kinesitherapy",
+    "kind": "skill",
+    "definition": "Treating disease or injury through guided movement and exercise."
+   },
+   {
+    "id": "hi05l4ukjq",
+    "name": "Constructing dental study casts",
+    "kind": "skill",
+    "definition": "Pouring and trimming dental impressions in gypsum to make study casts, the models of a patient's teeth used for diagnosis and treatment planning."
+   },
+   {
+    "id": "sul2js0p68",
+    "name": "Photo retouching",
+    "kind": "skill",
+    "definition": "Editing a photograph to remove flaws and improve its appearance, such as blemishes, colour and lighting."
+   },
+   {
+    "id": "jq9pnw9x8r",
+    "name": "Operational risk mitigation",
+    "kind": "skill",
+    "definition": "Planning and applying controls to reduce the risk of loss from failed processes, people, systems or external events."
+   },
+   {
+    "id": "ie3ky4o9l0",
+    "name": "Data wrangling",
+    "kind": "skill",
+    "definition": "Cleaning, reshaping and combining raw data so it can be analysed."
+   },
+   {
+    "id": "su5wnn7gne",
+    "name": "Packaging machine operation",
+    "kind": "skill",
+    "definition": "Setting up, running and monitoring machines that fill, seal, wrap or label products for packaging."
+   },
+   {
+    "id": "zbpnwo0rf3",
+    "name": "Print design",
+    "kind": "skill",
+    "definition": "Designing layouts and artwork for printed materials such as brochures, posters and packaging."
+   },
+   {
+    "id": "l39uixm3x0",
+    "name": "Bridal consulting",
+    "kind": "skill",
+    "definition": "Advising engaged couples, especially brides, on choosing wedding gowns and accessories or on planning the wedding."
+   },
+   {
+    "id": "amuzox4pgm",
+    "name": "Data visualization",
+    "kind": "skill",
+    "definition": "Encoding data visually to support interpretation."
+   },
+   {
+    "id": "varb8cbvw3",
+    "name": "Farm management",
+    "kind": "skill",
+    "definition": "Planning and running a farm as a business, including crops, livestock, labour, equipment and finances."
+   },
+   {
+    "id": "r4rp67mbb0",
+    "name": "Media production",
+    "kind": "skill",
+    "definition": "Planning and making audio, video and other media content, from the first idea to the finished product."
+   },
+   {
+    "id": "w0dzpselbw",
+    "name": "Meter data management",
+    "kind": "skill",
+    "definition": "Collecting, validating and storing readings from utility meters, such as flow meters, so they can be used for billing and analysis."
+   },
+   {
+    "id": "bzu9711vdy",
+    "name": "Product catalogue management",
+    "kind": "skill",
+    "definition": "Creating, organising and keeping up to date the descriptions, prices and images of the products a business sells."
+   },
+   {
+    "id": "n97b7f7wad",
+    "name": "Environmental impact statement preparation",
+    "kind": "skill",
+    "definition": "Researching and writing the report, such as one required under the US National Environmental Policy Act, that assesses the significant environmental effects of a proposed project."
+   },
+   {
+    "id": "gy9xxt2ynh",
+    "name": "Computational design",
+    "kind": "skill",
+    "definition": "Using algorithms and code to generate, analyse and refine designs, as in parametric architecture and product design."
+   }
+  ],
+  [
+   {
+    "id": "acez55e1cs",
+    "name": "Food preservation",
+    "kind": "skill",
+    "definition": "Treating or storing food, for example by canning, freezing, drying, salting or pickling, to stop it spoiling."
+   },
+   {
+    "id": "sa8c6ibu44",
+    "name": "Balloon modelling",
+    "kind": "skill",
+    "definition": "Twisting and shaping long, narrow balloons into figures and decorations."
+   },
+   {
+    "id": "jj1y0opj8n",
+    "name": "Garment alterations",
+    "kind": "skill",
+    "definition": "Adjusting finished garments, for example by hemming or taking them in or out, so they fit a customer."
+   },
+   {
+    "id": "mzkgkg9ifg",
+    "name": "AI governance",
+    "kind": "skill",
+    "definition": "Defining accountable policies and approval conditions for AI use."
+   },
+   {
+    "id": "bbof3wb8ob",
+    "name": "Powered industrial truck operation",
+    "kind": "skill",
+    "definition": "Driving forklifts and other powered industrial trucks to move and stack loads; in the United States OSHA requires employers to train and evaluate operators."
+   },
+   {
+    "id": "t31z5bfk2b",
+    "name": "Nutrition diagnosis",
+    "kind": "skill",
+    "definition": "The step of the Nutrition Care Process in which a dietitian identifies and names a nutrition problem that they are responsible for treating."
+   },
+   {
+    "id": "m2oxlvpoy1",
+    "name": "Stormwater monitoring",
+    "kind": "skill",
+    "definition": "Sampling and measuring the flow and quality of rainwater runoff to check that it meets environmental permit limits."
+   },
+   {
+    "id": "ws2h68hqic",
+    "name": "Hotel management",
+    "kind": "skill",
+    "definition": "Overseeing the daily operation of a hotel, including rooms, staff, finances and guest service."
+   },
+   {
+    "id": "on40gkkbwj",
+    "name": "Workers' compensation claims",
+    "kind": "skill",
+    "definition": "Handling claims for benefits that employees make after a work-related injury or illness, from filing and investigating to settling them."
+   },
+   {
+    "id": "fs6373xpc6",
+    "name": "Vocational rehabilitation counseling",
+    "kind": "skill",
+    "definition": "Counseling people with disabilities or injuries to help them choose, prepare for, find and keep suitable work."
+   },
+   {
+    "id": "a9jtam6w1r",
+    "name": "Digital merchandising",
+    "kind": "skill",
+    "definition": "Selecting, arranging and promoting products on a website or app to help shoppers find and buy them."
+   },
+   {
+    "id": "pb9jup7p6r",
+    "name": "Go-to-market strategy",
+    "kind": "skill",
+    "definition": "Planning how a company will bring a product or service to its target customers, including positioning, pricing and sales channels."
+   },
+   {
+    "id": "mh47qupg6x",
+    "name": "Nutrition consulting",
+    "kind": "skill",
+    "definition": "Advising individuals or organisations on diet and eating habits to meet health or performance goals."
+   },
+   {
+    "id": "e7mr0f9vmv",
+    "name": "Rack elevation drawings",
+    "kind": "skill",
+    "definition": "Preparing or reading drawings that show the front view of an equipment rack and where each device sits in it."
+   },
+   {
+    "id": "k99ngi7x73",
+    "name": "Map production",
+    "kind": "skill",
+    "definition": "Compiling, designing and publishing maps from geographic data."
+   },
+   {
+    "id": "k8wsre0m9r",
+    "name": "Technical writing",
+    "kind": "skill",
+    "definition": "Communicating technical information clearly in written form."
+   },
+   {
+    "id": "crm3w31oq7",
+    "name": "Team-oriented",
+    "kind": "ability",
+    "definition": "A preference for working cooperatively with others toward shared goals."
+   },
+   {
+    "id": "kbdcdytq6a",
+    "name": "Reading technical drawings",
+    "kind": "skill",
+    "definition": "Reading technical drawings such as blueprints and schematics to understand the shapes, dimensions and instructions they show."
+   },
+   {
+    "id": "e103dsfem0",
+    "name": "Medical photography",
+    "kind": "skill",
+    "definition": "Photographing patients, conditions, procedures and specimens for clinical records, teaching and research."
+   },
+   {
+    "id": "acn72xigji",
+    "name": "Website wireframing",
+    "kind": "skill",
+    "definition": "Sketching the basic layout and structure of web pages, without final visual design, before they are built."
+   },
+   {
+    "id": "wcem2h6zih",
+    "name": "Groundskeeping and yard care",
+    "kind": "skill",
+    "definition": "Maintaining outdoor grounds by mowing, trimming, planting, watering and clearing debris."
+   },
+   {
+    "id": "cou13tvs4x",
+    "name": "Positive airway pressure",
+    "kind": "skill",
+    "definition": "Treating breathing problems such as sleep apnea by delivering pressurised air through a mask to keep the airway open, as CPAP and BiPAP machines do."
+   },
+   {
+    "id": "noa3cr0ize",
+    "name": "Life skills",
+    "kind": "skill",
+    "definition": "Practical personal abilities, such as budgeting, cooking, time management and communication, needed to manage everyday life."
+   },
+   {
+    "id": "mnys3u3va3",
+    "name": "Algorithm analysis",
+    "kind": "skill",
+    "definition": "Reasoning about correctness, time and space complexity."
+   },
+   {
+    "id": "t1845bgn6q",
+    "name": "Hotel and restaurant management",
+    "kind": "skill",
+    "definition": "Running the operations of hotels and restaurants, including staff, service, finances and guest satisfaction."
+   }
+  ],
+  [
+   {
+    "id": "z83cabeb9c",
+    "name": "Project management",
+    "kind": "skill",
+    "definition": "Planning and coordinating work toward project objectives."
+   },
+   {
+    "id": "ey47ubziw1",
+    "name": "Advertising design",
+    "kind": "skill",
+    "definition": "Creating the visual look of advertisements, such as layouts, imagery and typography."
+   },
+   {
+    "id": "rvfmi2kur5",
+    "name": "Healthcare strategy",
+    "kind": "skill",
+    "definition": "Setting long-term goals and plans for a health care organisation, such as its services, markets and partnerships."
+   },
+   {
+    "id": "uufvn4ie3x",
+    "name": "Voice UI design",
+    "kind": "skill",
+    "definition": "Designing interfaces that people use by speaking, such as voice assistants and phone menus."
+   },
+   {
+    "id": "oex3i29zws",
+    "name": "Process piping",
+    "kind": "skill",
+    "definition": "Designing, fabricating, installing or inspecting piping that carries fluids in industrial plants such as refineries and chemical works."
+   },
+   {
+    "id": "egr0a7yj0j",
+    "name": "Strength training",
+    "kind": "skill",
+    "definition": "Exercising against resistance, such as with weights or body weight, to build muscle strength, or coaching others to do so."
+   },
+   {
+    "id": "rmkqenma3p",
+    "name": "Reading gauges",
+    "kind": "skill",
+    "definition": "Reading analog or digital gauges to check pressure, temperature, levels or flow on equipment."
+   },
+   {
+    "id": "j4z1cx6ndx",
+    "name": "Cardiac stress testing",
+    "kind": "skill",
+    "definition": "Conducting tests that record how the heart responds to physical exercise or to drugs that simulate exercise."
+   },
+   {
+    "id": "iez1uaa2ih",
+    "name": "Capacity management",
+    "kind": "skill",
+    "definition": "Planning and monitoring resources so that capacity meets current and future demand."
+   },
+   {
+    "id": "r988qdft8n",
+    "name": "Dental plaque removal",
+    "kind": "skill",
+    "definition": "Removing plaque, the soft bacterial film, from teeth by scaling and polishing."
+   },
+   {
+    "id": "gbsppteik8",
+    "name": "Information leak prevention",
+    "kind": "skill",
+    "definition": "Stopping sensitive information from leaving an organisation without permission, using policies, training and technical controls such as data loss prevention software."
+   },
+   {
+    "id": "uclexd8uv3",
+    "name": "Data validation",
+    "kind": "skill",
+    "definition": "Checking data constraints, populations and transformations."
+   },
+   {
+    "id": "x76mwrjain",
+    "name": "Deboning",
+    "kind": "skill",
+    "definition": "Cutting the bones out of meat, poultry or fish."
+   },
+   {
+    "id": "hty63xrb26",
+    "name": "Back-end development",
+    "kind": "skill",
+    "definition": "Building and maintaining the server-side parts of software, such as application logic, databases and APIs."
+   },
+   {
+    "id": "q79kcfioa9",
+    "name": "Academic English",
+    "kind": "skill",
+    "definition": "The register of English used for scholarly reading, writing and speaking, such as essays and research papers."
+   },
+   {
+    "id": "z40m891ema",
+    "name": "Program optimization",
+    "kind": "skill",
+    "definition": "Changing a computer program so that it runs faster or uses less memory or other resources while doing the same job."
+   },
+   {
+    "id": "rb9mtm72hn",
+    "name": "Clinical documentation improvement",
+    "kind": "skill",
+    "definition": "Reviewing and clarifying patient records so that they accurately and completely describe a patient's condition and care, for coding, billing and quality reporting."
+   },
+   {
+    "id": "zx75pipfs3",
+    "name": "Data center facility management",
+    "kind": "skill",
+    "definition": "Managing a data centre's building systems, such as power, cooling, space and physical security, so that it keeps running reliably."
+   },
+   {
+    "id": "r3o7e1rj3e",
+    "name": "Preventive dental care",
+    "kind": "skill",
+    "definition": "Helping patients avoid tooth and gum disease through examinations, cleanings, fluoride, sealants and oral-hygiene teaching."
+   },
+   {
+    "id": "we8v3g23ch",
+    "name": "As-built drawings",
+    "kind": "skill",
+    "definition": "Preparing or reading drawings that record a building or system as it was actually built, including changes made during construction."
+   },
+   {
+    "id": "hpc0bjl1lu",
+    "name": "Assembly drawing",
+    "kind": "skill",
+    "definition": "Preparing or reading technical drawings that show how the parts of a product or machine fit together."
+   },
+   {
+    "id": "s2hhggpxcw",
+    "name": "Maritime law enforcement",
+    "kind": "skill",
+    "definition": "Enforcing laws and regulations at sea and in ports, for example by patrolling, boarding vessels and stopping smuggling or illegal fishing."
+   },
+   {
+    "id": "or91a4q1dx",
+    "name": "Encounter data management",
+    "kind": "skill",
+    "definition": "Collecting, checking and submitting the records of healthcare visits and services, such as the encounter data that health plans report to government programs."
+   },
+   {
+    "id": "hhbtqq3c7x",
+    "name": "Sex therapy",
+    "kind": "skill",
+    "definition": "Counselling or psychotherapy that helps individuals and couples with sexual difficulties and concerns."
+   },
+   {
+    "id": "y83erk8o1r",
+    "name": "Cost estimating",
+    "kind": "skill",
+    "definition": "Predicting what a project, product or job will cost before it is done."
+   }
+  ],
+  [
+   {
+    "id": "znthr4xllx",
+    "name": "Application monitoring",
+    "kind": "skill",
+    "definition": "Tracking the availability, performance and errors of a running software application."
+   },
+   {
+    "id": "oxcah7mzgz",
+    "name": "Ventilator management",
+    "kind": "skill",
+    "definition": "Setting up, monitoring and adjusting mechanical ventilators that support or replace a patient's breathing."
+   },
+   {
+    "id": "kwcwko7ozp",
+    "name": "3D solid and surface modeling",
+    "kind": "skill",
+    "definition": "Building three-dimensional models of objects as solids and as surfaces in CAD software."
+   },
+   {
+    "id": "js76dl80jf",
+    "name": "Security management",
+    "kind": "skill",
+    "definition": "Planning and overseeing the measures, people and procedures that protect an organisation's people, property and information."
+   },
+   {
+    "id": "kblgtvd61c",
+    "name": "Emergency vehicle operations",
+    "kind": "skill",
+    "definition": "Driving ambulances, fire apparatus and police vehicles safely and quickly in emergency response."
+   },
+   {
+    "id": "mf5p7pdwkr",
+    "name": "Privileged access management",
+    "kind": "skill",
+    "definition": "Controlling, securing and monitoring accounts with elevated permissions, such as administrator and root accounts."
+   },
+   {
+    "id": "fl92xd5dwo",
+    "name": "Product analytics",
+    "kind": "skill",
+    "definition": "Analysing how people use a digital product, such as which features they use and where they drop out, to guide product decisions."
+   },
+   {
+    "id": "ppo11nahux",
+    "name": "AMX programming",
+    "kind": "skill",
+    "definition": "Writing control programs for AMX audio-visual control systems, typically in the NetLinx language."
+   },
+   {
+    "id": "c0kd1bmd4t",
+    "name": "Dental records",
+    "kind": "skill",
+    "definition": "Creating and maintaining patient charts, treatment histories and images in a dental practice."
+   },
+   {
+    "id": "ovrrog0mz2",
+    "name": "Defensive tactics",
+    "kind": "skill",
+    "definition": "Techniques for defending oneself and for controlling and restraining a subject, taught to police and security staff."
+   },
+   {
+    "id": "f4r9a2sogw",
+    "name": "Marketing strategy",
+    "kind": "skill",
+    "definition": "Deciding which customers, offers and channels a business will focus on to meet its marketing goals."
+   },
+   {
+    "id": "wrzt29u98s",
+    "name": "Family engagement",
+    "kind": "skill",
+    "definition": "Involving the families of children or clients in their education, care or services through communication and partnership."
+   },
+   {
+    "id": "y2ac1u5au7",
+    "name": "Operations analytics",
+    "kind": "skill",
+    "definition": "Using data analysis to measure and improve how an organisation's operations, such as supply chains, production or service delivery, perform."
+   },
+   {
+    "id": "zpv7859rnp",
+    "name": "Orthopaedic nursing",
+    "kind": "skill",
+    "definition": "Caring for patients with bone, joint and muscle conditions, injuries and surgery."
+   },
+   {
+    "id": "dlzr4a50wm",
+    "name": "Telegraphy",
+    "kind": "skill",
+    "definition": "Sending and receiving messages over a telegraph line or radio link, typically as Morse code."
+   },
+   {
+    "id": "ds2v2gms4a",
+    "name": "Accounts receivable management",
+    "kind": "skill",
+    "definition": "Tracking invoices and collecting the money that customers owe a business."
+   },
+   {
+    "id": "bju3alutyw",
+    "name": "Hazardous material handling",
+    "kind": "skill",
+    "definition": "Storing, moving and using hazardous materials safely and in line with the rules for them."
+   },
+   {
+    "id": "wbk6o1s30r",
+    "name": "Nasotracheal suctioning",
+    "kind": "skill",
+    "definition": "Clearing secretions from a patient's airway by passing a suction catheter through the nose into the throat and trachea."
+   },
+   {
+    "id": "nozav31cgp",
+    "name": "Data provenance",
+    "kind": "skill",
+    "definition": "Tracing data and claims to their sources and transformations."
+   },
+   {
+    "id": "kp84ig38m5",
+    "name": "Database design",
+    "kind": "skill",
+    "definition": "Designing database structures and constraints."
+   },
+   {
+    "id": "vyqnnqyzs1",
+    "name": "Water-based pipe coating",
+    "kind": "skill",
+    "definition": "Applying water-based (waterborne) coatings to pipes as a protective layer."
+   },
+   {
+    "id": "ecqh2a4ca4",
+    "name": "Animated explainer video production",
+    "kind": "skill",
+    "definition": "Making short animated videos that explain a product, idea or process."
+   },
+   {
+    "id": "a2ymv23g4x",
+    "name": "Team leadership",
+    "kind": "skill",
+    "definition": "Guiding, motivating and organising a group of people to complete shared work."
+   },
+   {
+    "id": "vg9kmdhvg3",
+    "name": "Windows support",
+    "kind": "skill",
+    "definition": "Helping users with problems on computers that run Microsoft Windows."
+   },
+   {
+    "id": "kbj9m1t62c",
+    "name": "Stakeholder communication",
+    "kind": "skill",
+    "definition": "Keeping the people affected by or interested in a project or organisation informed and engaged through suitable messages and channels."
+   }
+  ],
+  [
+   {
+    "id": "ovqzr0d4p1",
+    "name": "Pre-sales engineering",
+    "kind": "skill",
+    "definition": "Supporting the sales process by learning a customer's needs, demonstrating the product and designing a technical solution before the sale."
+   },
+   {
+    "id": "n5btboalij",
+    "name": "Organizational leadership",
+    "kind": "skill",
+    "definition": "Guiding people and setting direction across an organisation so that it meets its goals."
+   },
+   {
+    "id": "sno6247mi1",
+    "name": "Logo design",
+    "kind": "skill",
+    "definition": "Creating the symbol or wordmark that identifies a brand."
+   },
+   {
+    "id": "eg3xtq24wx",
+    "name": "Esports management",
+    "kind": "skill",
+    "definition": "Running the business and operations of esports teams, players, tournaments or organizations."
+   },
+   {
+    "id": "w2wz06zqsr",
+    "name": "Value proposition",
+    "kind": "skill",
+    "definition": "Stating clearly the specific benefits a product or service offers a target customer and why it is better than the alternatives."
+   },
+   {
+    "id": "jnbv0d79jr",
+    "name": "Mobile application design",
+    "kind": "skill",
+    "definition": "Designing the screens, navigation and interactions of apps for phones and tablets."
+   },
+   {
+    "id": "umb2usakhd",
+    "name": "Wainscot panelling",
+    "kind": "skill",
+    "definition": "Fitting decorative panels, usually of wood, to the lower part of interior walls."
+   },
+   {
+    "id": "ewrib5426u",
+    "name": "Caesarean section",
+    "kind": "skill",
+    "definition": "Performing or assisting with the surgical delivery of a baby through an incision in the mother's abdomen and uterus."
+   },
+   {
+    "id": "vz3nkb9mr7",
+    "name": "Product strategy",
+    "kind": "skill",
+    "definition": "Deciding what a product should achieve, for whom, and how it will succeed in its market over time."
+   },
+   {
+    "id": "cw49d7xovz",
+    "name": "360 campaigns",
+    "kind": "skill",
+    "definition": "Planning marketing campaigns that carry one message across many channels, such as TV, digital, print and in-store."
+   },
+   {
+    "id": "seav9a4lez",
+    "name": "Human capital management integration",
+    "kind": "skill",
+    "definition": "Connecting human capital management software, which holds HR and payroll data, with other business systems so that data flows between them."
+   },
+   {
+    "id": "i77a6xif9h",
+    "name": "Therapeutic interventions",
+    "kind": "skill",
+    "definition": "Planned treatments or activities, such as counselling, exercise or medication management, that a clinician applies to improve a client's health or functioning."
+   },
+   {
+    "id": "yx51ztocqi",
+    "name": "Vulnerability assessment",
+    "kind": "skill",
+    "definition": "Finding, classifying and ranking security weaknesses in systems, networks or applications so they can be fixed."
+   },
+   {
+    "id": "q0idp0h02o",
+    "name": "Policy analysis",
+    "kind": "skill",
+    "definition": "Evaluating public policies and their alternatives, costs and likely effects so as to advise the people who decide."
+   },
+   {
+    "id": "fmysag6ovk",
+    "name": "Kinetic typography",
+    "kind": "skill",
+    "definition": "Animating text in motion graphics and video so that its movement and timing carry meaning."
+   },
+   {
+    "id": "i6hs4i5v7l",
+    "name": "Mosaic art",
+    "kind": "skill",
+    "definition": "Making pictures or patterns by setting small pieces of glass, stone or tile into a surface."
+   },
+   {
+    "id": "rceefsac3b",
+    "name": "PDF generation",
+    "kind": "skill",
+    "definition": "Creating PDF files from other content or data, often automatically by software."
+   },
+   {
+    "id": "jfngdt55mz",
+    "name": "Experiential marketing",
+    "kind": "skill",
+    "definition": "Marketing that engages customers through live, immersive brand experiences such as events and pop-up shops."
+   },
+   {
+    "id": "gx7y9n0km8",
+    "name": "Food procurement",
+    "kind": "skill",
+    "definition": "Sourcing, buying and receiving food products for an organisation, including choosing suppliers and negotiating prices."
+   },
+   {
+    "id": "id244h1e6v",
+    "name": "Results-oriented",
+    "kind": "ability",
+    "definition": "A tendency to focus on achieving measurable outcomes and to judge work by what it produces."
+   },
+   {
+    "id": "jfqj25il68",
+    "name": "Blast radius analysis",
+    "kind": "skill",
+    "definition": "Assessing the bounded scope and impact of a failure or action."
+   },
+   {
+    "id": "ekceelb9fw",
+    "name": "Commercial loan documentation",
+    "kind": "skill",
+    "definition": "Preparing and reviewing the agreements and security documents that set out the terms of a commercial loan."
+   },
+   {
+    "id": "tyrb602g6y",
+    "name": "Arranging catering",
+    "kind": "skill",
+    "definition": "Organising food and drink service for an event, including choosing caterers, menus and quantities."
+   },
+   {
+    "id": "rs9ggylkfu",
+    "name": "Influencing",
+    "kind": "skill",
+    "definition": "Persuading other people to adopt an idea or take action without relying on formal authority."
+   },
+   {
+    "id": "v0acf8nnh1",
+    "name": "Cardiovascular coding",
+    "kind": "skill",
+    "definition": "Assigning standard diagnosis and procedure codes to heart and blood-vessel care records for billing and reporting."
+   }
+  ],
+  [
+   {
+    "id": "qq55sjjp3e",
+    "name": "Executive relationship management",
+    "kind": "skill",
+    "definition": "Building and maintaining working relationships with senior executives of customers, partners or the organisation itself."
+   },
+   {
+    "id": "a19c10mi46",
+    "name": "Digital advertising",
+    "kind": "skill",
+    "definition": "Planning, buying and running paid advertisements on digital channels such as search, social media and websites."
+   },
+   {
+    "id": "shp7k2eln7",
+    "name": "Academic record-keeping",
+    "kind": "skill",
+    "definition": "Maintaining accurate student records such as enrolment, grades and transcripts for a school or university."
+   },
+   {
+    "id": "w1jmbwuvdp",
+    "name": "Restaurant management",
+    "kind": "skill",
+    "definition": "Running a restaurant's daily operations, including staff, service, purchasing, food safety and finances."
+   },
+   {
+    "id": "d5pgaqwsxl",
+    "name": "Esports marketing",
+    "kind": "skill",
+    "definition": "Promoting esports teams, events and games, or marketing other products to esports audiences, for example through sponsorship and content."
+   },
+   {
+    "id": "yfwv4lzspx",
+    "name": "Credit risk analysis",
+    "kind": "skill",
+    "definition": "Assessing how likely a borrower is to fail to repay and how much a lender could lose if that happens."
+   },
+   {
+    "id": "ce6c1rs0jk",
+    "name": "Emotional stability",
+    "kind": "ability",
+    "definition": "The tendency to stay calm and even-tempered under pressure."
+   },
+   {
+    "id": "gdzh66chlx",
+    "name": "Attention to detail",
+    "kind": "ability",
+    "definition": "Being careful about small details and thorough in checking that work is accurate and complete."
+   },
+   {
+    "id": "j8wsdvaon1",
+    "name": "Investigator's brochure",
+    "kind": "skill",
+    "definition": "Writing and maintaining the investigator's brochure, the document used in clinical trials that summarises the clinical and non-clinical data on the study drug for the people running the trial."
+   },
+   {
+    "id": "b0q75im0ta",
+    "name": "Script writing",
+    "kind": "skill",
+    "definition": "Writing the dialogue, action and structure of a script for film, television, theatre, radio or video."
+   },
+   {
+    "id": "ty8an2d5rc",
+    "name": "Route management",
+    "kind": "skill",
+    "definition": "Planning and supervising the routes that vehicles follow, including schedules, stops and drivers, so that deliveries or services run efficiently."
+   },
+   {
+    "id": "gisypzf6gf",
+    "name": "Communication",
+    "kind": "skill",
+    "definition": "Conveying information and ideas clearly to others through speaking, writing and listening."
+   },
+   {
+    "id": "t3qtfcj4cl",
+    "name": "Cyber engineering",
+    "kind": "skill",
+    "definition": "Designing and building computer systems and networks so that they are secure against, and able to withstand, cyber attacks."
+   },
+   {
+    "id": "c2c1jv92du",
+    "name": "Swedish massage",
+    "kind": "skill",
+    "definition": "A style of massage that uses long strokes, kneading and circular movements to relax the body and ease muscle tension."
+   },
+   {
+    "id": "ikmthn4x72",
+    "name": "Landing page optimization",
+    "kind": "skill",
+    "definition": "Improving the design and content of web landing pages, often through testing, to raise the share of visitors who convert."
+   },
+   {
+    "id": "lbwvejax9o",
+    "name": "Taking messages",
+    "kind": "skill",
+    "definition": "Recording messages from callers or visitors accurately and passing them on to the right person."
+   },
+   {
+    "id": "vnsmbans4v",
+    "name": "Service desk",
+    "kind": "skill",
+    "definition": "Giving users first-line support for IT problems and requests, and logging, resolving or escalating each case."
+   },
+   {
+    "id": "oqjr6z2wak",
+    "name": "SSL/TLS security",
+    "kind": "skill",
+    "definition": "Protecting network traffic with the SSL and TLS protocols, including managing certificates, keys and cipher settings."
+   },
+   {
+    "id": "x5se053uo6",
+    "name": "EMS dispatch",
+    "kind": "skill",
+    "definition": "Taking emergency calls and sending and coordinating ambulances and other emergency medical services."
+   },
+   {
+    "id": "ur7un4m2hl",
+    "name": "Cannabis cultivation",
+    "kind": "skill",
+    "definition": "Growing cannabis plants, including their care, harvest and curing."
+   },
+   {
+    "id": "ft7fc37o2d",
+    "name": "Geologic modelling",
+    "kind": "skill",
+    "definition": "Building computer models of rock layers, faults and other subsurface structures to understand the geology of a site."
+   },
+   {
+    "id": "s3n5ds6s5q",
+    "name": "Process management",
+    "kind": "skill",
+    "definition": "Planning, monitoring and improving how the steps of a business or manufacturing process are carried out."
+   },
+   {
+    "id": "d6c47g3ckz",
+    "name": "Auditing",
+    "kind": "skill",
+    "definition": "Examining records, processes or systems to check that they are accurate and comply with requirements or controls."
+   },
+   {
+    "id": "hq2g370jgj",
+    "name": "Self-starter",
+    "kind": "ability",
+    "definition": "Taking the initiative to begin and carry out work without being told or closely supervised."
+   },
+   {
+    "id": "r24n38tdtv",
+    "name": "Mail distribution",
+    "kind": "skill",
+    "definition": "Sorting incoming mail and packages and delivering them to the right people or departments in an organisation."
+   }
+  ],
+  [
+   {
+    "id": "s1czmc42wp",
+    "name": "Intradermal injection",
+    "kind": "skill",
+    "definition": "Injecting a small amount of a substance into the layer of skin just under the surface, as in a tuberculin skin test."
+   },
+   {
+    "id": "f4pwxnygi1",
+    "name": "Observability",
+    "kind": "skill",
+    "definition": "Inspecting system behavior using recorded evidence such as logs, traces and metrics."
+   },
+   {
+    "id": "cwe2s6tnyg",
+    "name": "Neonatal intensive care nursing",
+    "kind": "skill",
+    "definition": "Nursing care for critically ill or premature newborns in a neonatal intensive care unit."
+   },
+   {
+    "id": "j1u1gihs5z",
+    "name": "Mental health assessments",
+    "kind": "skill",
+    "definition": "Evaluating a person's psychological state and needs through interviews, observation and standard measures."
+   },
+   {
+    "id": "akpvn12n13",
+    "name": "Talent management",
+    "kind": "skill",
+    "definition": "Attracting, developing and keeping the people an organisation needs, as a human-resources function."
+   },
+   {
+    "id": "ybsy8ezsaf",
+    "name": "Professionalism",
+    "kind": "skill",
+    "definition": "Behaving in line with the standards of conduct, reliability and courtesy expected in a workplace."
+   },
+   {
+    "id": "a3xx71mj8w",
+    "name": "Document exploitation",
+    "kind": "skill",
+    "definition": "Systematically extracting and analysing information from captured or seized documents and media for intelligence or investigative use."
+   },
+   {
+    "id": "b2h7n09yjc",
+    "name": "CNC programming",
+    "kind": "skill",
+    "definition": "Writing the instructions, often in G-code, that direct computer numerically controlled machine tools to cut or shape parts."
+   },
+   {
+    "id": "eoa2dv3h9x",
+    "name": "Intravenous infusion",
+    "kind": "skill",
+    "definition": "Giving fluids, medicines or nutrients into a vein through an IV line, using a drip or a pump."
+   },
+   {
+    "id": "ukkzhjgb9c",
+    "name": "Android UI development",
+    "kind": "skill",
+    "definition": "Building the screens and controls of an Android app, using Android's view system or Jetpack Compose."
+   },
+   {
+    "id": "oh9hoamuts",
+    "name": "Nutrition intervention",
+    "kind": "skill",
+    "definition": "The step of the Nutrition Care Process in which planned actions are taken to address an identified nutrition problem."
+   },
+   {
+    "id": "scnorb90o8",
+    "name": "AWS big data",
+    "kind": "skill",
+    "definition": "Using Amazon Web Services' data analytics and big data services, such as EMR, Redshift and Kinesis, to store and process large datasets."
+   },
+   {
+    "id": "qp9g31370v",
+    "name": "Tire balancing and rotation",
+    "kind": "skill",
+    "definition": "Balancing wheel-and-tire assemblies so they spin evenly, and moving tires between wheel positions on a vehicle to even out wear."
+   },
+   {
+    "id": "jd46qygwob",
+    "name": "Patient transfer",
+    "kind": "skill",
+    "definition": "Moving a patient safely from one place to another, such as from bed to wheelchair or between care facilities, using correct lifting and equipment."
+   },
+   {
+    "id": "gz3ybd6jjz",
+    "name": "School counseling",
+    "kind": "skill",
+    "definition": "Helping students with their academic, personal, social and career development as a counsellor in a school."
+   },
+   {
+    "id": "tf0qfj7tkw",
+    "name": "Supplier quality engineering",
+    "kind": "skill",
+    "definition": "Making sure that parts and materials bought from suppliers meet quality requirements, through audits, inspections and corrective actions."
+   },
+   {
+    "id": "wtalx4mqbo",
+    "name": "Stretch wrapping",
+    "kind": "skill",
+    "definition": "Securing goods, usually on pallets, by wrapping them tightly in stretchable plastic film."
+   },
+   {
+    "id": "fcn0sg2ytx",
+    "name": "Data center cooling",
+    "kind": "skill",
+    "definition": "Designing and operating the systems that remove heat from data-centre equipment, such as air conditioning, chilled water and liquid cooling."
+   },
+   {
+    "id": "kf00e1n2od",
+    "name": "Sustainable investment management",
+    "kind": "skill",
+    "definition": "Managing investment portfolios so that environmental, social and governance factors are weighed alongside financial return."
+   },
+   {
+    "id": "i71ujs2p1s",
+    "name": "Workforce optimisation",
+    "kind": "skill",
+    "definition": "Matching staffing levels and schedules to expected demand, as in contact centres, so that a workforce is used efficiently."
+   },
+   {
+    "id": "j6lwkq5kwl",
+    "name": "Equipment design",
+    "kind": "skill",
+    "definition": "Designing machines, apparatus or process equipment so that they meet functional, safety and manufacturing requirements."
+   },
+   {
+    "id": "pdqd1zdbm6",
+    "name": "Simple interrupted suture",
+    "kind": "skill",
+    "definition": "A basic suturing technique in which each stitch is placed and knotted separately to close a wound."
+   },
+   {
+    "id": "k4stuct7vk",
+    "name": "Fraud prevention and detection",
+    "kind": "skill",
+    "definition": "Putting controls in place to stop fraud and analysing transactions and behaviour to spot it when it happens."
+   },
+   {
+    "id": "jh0k0hbu0d",
+    "name": "Patient education",
+    "kind": "skill",
+    "definition": "Teaching patients and their families about a condition, treatment or self-care so that they can manage their health."
+   },
+   {
+    "id": "k0358zebce",
+    "name": "Curriculum planning",
+    "kind": "skill",
+    "definition": "Deciding what a course or programme will teach and in what order, including its goals, content and assessment."
+   }
+  ],
+  [
+   {
+    "id": "znkj1vnxbh",
+    "name": "Data center design",
+    "kind": "skill",
+    "definition": "Planning the physical layout, power, cooling, networking and security of a data centre."
+   },
+   {
+    "id": "dv5vi280tf",
+    "name": "E-marketing",
+    "kind": "skill",
+    "definition": "Promoting products and services through electronic channels such as websites, email and social media."
+   },
+   {
+    "id": "l6oh8z1sgb",
+    "name": "Interactive storytelling",
+    "kind": "skill",
+    "definition": "Writing and designing stories that readers or players can shape through their choices, as in interactive fiction, branching narratives and narrative games."
+   },
+   {
+    "id": "m2b1i9wyd7",
+    "name": "Data classification",
+    "kind": "skill",
+    "definition": "Sorting data into categories by sensitivity or type, such as public, internal or confidential, so that the right protections can be applied."
+   },
+   {
+    "id": "v2qchw97mc",
+    "name": "System recovery",
+    "kind": "skill",
+    "definition": "Restoring a computer system to working order after a failure, for example from backups or recovery media."
+   },
+   {
+    "id": "lvhuz40oz5",
+    "name": "Vendor payments",
+    "kind": "skill",
+    "definition": "Processing and issuing payments to suppliers for goods and services received."
+   },
+   {
+    "id": "wvrwtap8yd",
+    "name": "Plumbing plans examination",
+    "kind": "skill",
+    "definition": "Reviewing plumbing plans to check that they comply with the plumbing code, typically before a building permit is issued."
+   },
+   {
+    "id": "flcu1xych1",
+    "name": "Multichannel marketing",
+    "kind": "skill",
+    "definition": "Marketing to customers through several channels, such as email, social media, stores and websites, at the same time."
+   },
+   {
+    "id": "uxc5mcnmd3",
+    "name": "Executive presentations",
+    "kind": "skill",
+    "definition": "Preparing and giving short, focused presentations to senior leaders so that they can make decisions."
+   },
+   {
+    "id": "y8avl54v9o",
+    "name": "Thyroid ultrasound",
+    "kind": "skill",
+    "definition": "Using ultrasound imaging to examine the thyroid gland and look for nodules or other abnormalities."
+   },
+   {
+    "id": "qcse7xh7on",
+    "name": "Site reliability engineering",
+    "kind": "skill",
+    "definition": "Applying software engineering to running large systems so that they stay reliable, scalable and efficient."
+   },
+   {
+    "id": "nnpo33gfsf",
+    "name": "Greeting guests",
+    "kind": "skill",
+    "definition": "Welcoming visitors or customers when they arrive in a friendly, professional way."
+   },
+   {
+    "id": "kns9ez1tsx",
+    "name": "Digital fluency",
+    "kind": "skill",
+    "definition": "Using digital tools confidently and choosing the right one for the task."
+   },
+   {
+    "id": "f8yrj15jmk",
+    "name": "Roof bolting",
+    "kind": "skill",
+    "definition": "Installing steel bolts into the roof of an underground mine or tunnel to hold the rock together and prevent roof falls."
+   },
+   {
+    "id": "veknequ9pu",
+    "name": "Examination of legal documents",
+    "kind": "skill",
+    "definition": "Reading legal documents such as contracts, deeds and filings to check that they are accurate, complete and valid."
+   },
+   {
+    "id": "g5ll2usbzr",
+    "name": "Incident reporting",
+    "kind": "skill",
+    "definition": "Writing a factual, timely record of an accident, injury, security event or other incident, including what happened, who was involved and what was done."
+   },
+   {
+    "id": "dk62ws37y4",
+    "name": "Sports journalism",
+    "kind": "skill",
+    "definition": "Reporting and writing about sports events, athletes and the business of sport for news outlets."
+   },
+   {
+    "id": "c4n1w9e67s",
+    "name": "Food palatability evaluation",
+    "kind": "skill",
+    "definition": "Judging how acceptable food is to eat in terms of taste, texture, smell and appearance."
+   },
+   {
+    "id": "fkzcbz8lh3",
+    "name": "Pharmacy operations",
+    "kind": "skill",
+    "definition": "Running the day-to-day work of a pharmacy, such as dispensing, inventory, billing and staffing."
+   },
+   {
+    "id": "q60gtmjw9s",
+    "name": "Policy research and analysis",
+    "kind": "skill",
+    "definition": "Researching public problems and the options for dealing with them, and presenting the evidence to people who make policy."
+   },
+   {
+    "id": "fbmyyojcj3",
+    "name": "Engineering drawing",
+    "kind": "skill",
+    "definition": "Preparing or reading technical drawings that follow standard conventions to show the shape, dimensions and tolerances of parts and assemblies."
+   },
+   {
+    "id": "dz5xjcq45r",
+    "name": "Data-driven decision-making",
+    "kind": "skill",
+    "definition": "Making decisions on the basis of analysed data rather than intuition alone."
+   },
+   {
+    "id": "oo0nr1tiif",
+    "name": "IP address management",
+    "kind": "skill",
+    "definition": "Planning, tracking and administering a network's IP address space and the DHCP and DNS records tied to it."
+   },
+   {
+    "id": "j0ybg3llnc",
+    "name": "Identity management",
+    "kind": "skill",
+    "definition": "Creating, maintaining and removing the digital identities of people and systems and controlling what access those identities have."
+   },
+   {
+    "id": "a2jaki06vt",
+    "name": "Training material development",
+    "kind": "skill",
+    "definition": "Creating the guides, slides, exercises and other content used to teach people a job or a product."
+   }
+  ],
+  [
+   {
+    "id": "gv5aomo77r",
+    "name": "Marine navigation",
+    "kind": "skill",
+    "definition": "Finding a vessel's position and plotting and following its course at sea."
+   },
+   {
+    "id": "d46bq5u2my",
+    "name": "Irrigation (health)",
+    "kind": "skill",
+    "definition": "Flushing a wound, body cavity, eye, ear or catheter with a stream of sterile fluid to clean it or clear it out."
+   },
+   {
+    "id": "bmmxhtlvs2",
+    "name": "Supplier quality management",
+    "kind": "skill",
+    "definition": "Setting quality requirements for suppliers and monitoring and improving how well they meet them."
+   },
+   {
+    "id": "xq6qu2qcae",
+    "name": "Electrical wiring",
+    "kind": "skill",
+    "definition": "Installing and connecting electrical cables and devices in buildings and equipment."
+   },
+   {
+    "id": "mli7805zvm",
+    "name": "Rigging (computer animation)",
+    "kind": "skill",
+    "definition": "Building the skeleton, joints and controls that let a 3D model be posed and animated."
+   },
+   {
+    "id": "ycn2mm67g2",
+    "name": "Cloud-native development",
+    "kind": "skill",
+    "definition": "Building applications designed to run in the cloud, typically as containerised microservices managed by automated platforms such as Kubernetes."
+   },
+   {
+    "id": "k2ayt41ale",
+    "name": "Self-confidence",
+    "kind": "ability",
+    "definition": "Trust in one's own abilities and judgment, shown by acting and speaking without undue doubt."
+   },
+   {
+    "id": "dvyts3is91",
+    "name": "Food systems management",
+    "kind": "skill",
+    "definition": "Managing a food service operation, including menu planning, purchasing, production, sanitation and service."
+   },
+   {
+    "id": "ztbqyvr0s2",
+    "name": "Social media advertising",
+    "kind": "skill",
+    "definition": "Planning, buying and running paid advertisements on social media platforms."
+   },
+   {
+    "id": "yw2egk4m94",
+    "name": "Software localization",
+    "kind": "skill",
+    "definition": "Adapting software to a specific language and region, including translating text and adjusting formats such as dates and currencies."
+   },
+   {
+    "id": "t4shhq3mff",
+    "name": "Word VBA",
+    "kind": "skill",
+    "definition": "Writing Visual Basic for Applications code to automate tasks and extend Microsoft Word."
+   },
+   {
+    "id": "dtlvf3ey43",
+    "name": "Azure Security",
+    "kind": "skill",
+    "definition": "Securing workloads and data on Microsoft Azure using its security services and controls, such as identity and access management, key management and network protection."
+   },
+   {
+    "id": "li5t3yuk17",
+    "name": "Brand strategy",
+    "kind": "skill",
+    "definition": "Defining a brand's long-term purpose, audience, positioning and identity so that its choices stay consistent."
+   },
+   {
+    "id": "ypam152p4c",
+    "name": "Explosives detection and disposal",
+    "kind": "skill",
+    "definition": "Finding explosive devices and materials and making them safe or removing them, as bomb-squad and military ordnance disposal personnel do."
+   },
+   {
+    "id": "lpcilh3rqk",
+    "name": "Shipping management",
+    "kind": "skill",
+    "definition": "Planning and overseeing how goods are packed, dispatched and delivered to customers."
+   },
+   {
+    "id": "f514s143d0",
+    "name": "Software quality management",
+    "kind": "skill",
+    "definition": "Planning, controlling and improving the quality of software across its development, through standards, reviews and testing."
+   },
+   {
+    "id": "isgys6o9f0",
+    "name": "Data entry (alphanumeric)",
+    "kind": "skill",
+    "definition": "Typing letters and numbers into a computer system quickly and accurately."
+   },
+   {
+    "id": "z5kqswzgmy",
+    "name": "Pelvic floor rehabilitation",
+    "kind": "skill",
+    "definition": "Therapy, such as exercises and biofeedback, that retrains the pelvic floor muscles to treat problems like incontinence and pelvic pain."
+   },
+   {
+    "id": "he4tfuedsk",
+    "name": "Gold panning",
+    "kind": "skill",
+    "definition": "Separating gold from sand and gravel by swirling the material with water in a shallow pan."
+   },
+   {
+    "id": "e41wx7aie8",
+    "name": "Instagram content creation",
+    "kind": "skill",
+    "definition": "Planning and making posts, stories, reels and captions for an Instagram account."
+   },
+   {
+    "id": "n5ny10lu9r",
+    "name": "Microchipping",
+    "kind": "skill",
+    "definition": "Implanting an identification microchip under an animal's skin and registering it to the owner."
+   },
+   {
+    "id": "jqwk9m8qss",
+    "name": "Medical device development",
+    "kind": "skill",
+    "definition": "Designing, testing and bringing to market medical devices under regulatory controls."
+   },
+   {
+    "id": "g0juzcckj3",
+    "name": "Table etiquette",
+    "kind": "skill",
+    "definition": "Behaving politely at a dining table, including using cutlery correctly, serving and making conversation."
+   },
+   {
+    "id": "lvlyhbur7j",
+    "name": "Facebook advertising",
+    "kind": "skill",
+    "definition": "Creating, targeting and managing paid ads on Facebook through Meta's advertising tools."
+   },
+   {
+    "id": "prurki4ppc",
+    "name": "Interactive web development",
+    "kind": "skill",
+    "definition": "Writing the code that makes web pages respond to visitors' actions, usually with JavaScript."
+   }
+  ],
+  [
+   {
+    "id": "ky1xl14a44",
+    "name": "Enzyme analysis",
+    "kind": "skill",
+    "definition": "Measuring the activity or amount of enzymes in a sample, for example to study a reaction or to help diagnose disease."
+   },
+   {
+    "id": "k1k1pijmlc",
+    "name": "Strategic prioritization",
+    "kind": "skill",
+    "definition": "Ranking goals, projects or tasks by how much they matter to an organisation's long-term aims so that effort goes to the most valuable ones."
+   },
+   {
+    "id": "j00qlfnypq",
+    "name": "Over-the-road driving",
+    "kind": "skill",
+    "definition": "Driving a truck over long distances between cities and states, usually spending nights away from home."
+   },
+   {
+    "id": "qrp6flp31z",
+    "name": "Workflow automation",
+    "kind": "skill",
+    "definition": "Using software to carry out the steps of a business process automatically, passing work between people and systems."
+   },
+   {
+    "id": "qbsb11tob5",
+    "name": "Compliance risk management",
+    "kind": "skill",
+    "definition": "Identifying, assessing and controlling the risk that an organisation breaks laws, regulations or its own policies."
+   },
+   {
+    "id": "aye5u0w6at",
+    "name": "Landscaping and yard care",
+    "kind": "skill",
+    "definition": "Designing, planting and maintaining gardens, lawns and other outdoor spaces around buildings."
+   },
+   {
+    "id": "cuus4vfi89",
+    "name": "Synthesizing information",
+    "kind": "skill",
+    "definition": "Combining information from several sources into one clear, coherent picture."
+   },
+   {
+    "id": "k2u2agjae6",
+    "name": "Consumer engagement",
+    "kind": "skill",
+    "definition": "Building and sustaining interaction between a brand and its consumers across channels."
+   },
+   {
+    "id": "tmgkousng8",
+    "name": "Transaction monitoring",
+    "kind": "skill",
+    "definition": "Reviewing customer account activity, often with automated alerts, to detect suspicious transactions such as money laundering or fraud."
+   },
+   {
+    "id": "i4vule328g",
+    "name": "Infographics",
+    "kind": "skill",
+    "definition": "Designing infographics, which present information or data visually through illustration, charts and short text."
+   },
+   {
+    "id": "l15oar8hr9",
+    "name": "Pallet building",
+    "kind": "skill",
+    "definition": "Stacking and securing goods on a pallet so that they can be stored or shipped."
+   },
+   {
+    "id": "mqvz3eew6h",
+    "name": "Electronic publishing",
+    "kind": "skill",
+    "definition": "Producing and distributing books, journals and other content in digital formats."
+   },
+   {
+    "id": "ez5yl3a053",
+    "name": "Waste characterisation",
+    "kind": "skill",
+    "definition": "Determining the physical, chemical and sometimes radiological properties of waste so that it can be classified, handled and disposed of correctly."
+   },
+   {
+    "id": "qxmxb2pd9w",
+    "name": "Interactive design",
+    "kind": "skill",
+    "definition": "Designing digital products and media, such as websites, apps and installations, that respond to what people do, including how they navigate, choose and get feedback."
+   },
+   {
+    "id": "ipnoi8cnbl",
+    "name": "HR analytics",
+    "kind": "skill",
+    "definition": "Analysing workforce data to inform decisions about hiring, retention, pay and performance."
+   },
+   {
+    "id": "qh2ipycdo7",
+    "name": "Malware analysis",
+    "kind": "skill",
+    "definition": "Examining malicious software to understand how it works, what it does and how to detect or remove it."
+   },
+   {
+    "id": "j9h80du45m",
+    "name": "Epinephrine administration",
+    "kind": "skill",
+    "definition": "Giving epinephrine (adrenaline) to a patient, for example to treat a severe allergic reaction or in cardiac arrest."
+   },
+   {
+    "id": "fdlki9ovdk",
+    "name": "Explosive detection",
+    "kind": "skill",
+    "definition": "Finding hidden explosives using methods such as trained dogs, trace detectors and screening equipment."
+   },
+   {
+    "id": "ibcb5hcegy",
+    "name": "Valuation of options",
+    "kind": "skill",
+    "definition": "Estimating the fair value of option contracts using models such as Black-Scholes or binomial trees."
+   },
+   {
+    "id": "v9eefyu589",
+    "name": "Gymnastics",
+    "kind": "skill",
+    "definition": "The sport of performing exercises that demand strength, flexibility and balance, such as floor routines, vault and beam."
+   },
+   {
+    "id": "ygv0c1sw96",
+    "name": "Financial forecasting",
+    "kind": "skill",
+    "definition": "Estimating future revenue, costs and cash flow from past results and assumptions."
+   },
+   {
+    "id": "zm7sxsrys1",
+    "name": "Evidence collection",
+    "kind": "skill",
+    "definition": "Gathering, documenting and preserving physical or digital evidence for an investigation or legal case."
+   },
+   {
+    "id": "sg1xfslxld",
+    "name": "Quick learning",
+    "kind": "ability",
+    "definition": "The ability to take in and apply new information, methods or tools in a short time."
+   },
+   {
+    "id": "rhsdk9dz6z",
+    "name": "Crime analysis",
+    "kind": "skill",
+    "definition": "Studying crime reports and data to find patterns and help police prevent and solve crimes."
+   },
+   {
+    "id": "sp5rc8npa7",
+    "name": "Resolving guest concerns",
+    "kind": "skill",
+    "definition": "Dealing with a guest's complaints or problems, especially in hotels and restaurants, so that they are put right."
+   }
+  ],
+  [
+   {
+    "id": "xdzjh8o7c2",
+    "name": "Soil fertility treatment",
+    "kind": "skill",
+    "definition": "Improving the nutrient content and condition of soil, for example with fertilisers, lime or organic matter."
+   },
+   {
+    "id": "taiw4yzkww",
+    "name": "Operationalizing AI",
+    "kind": "skill",
+    "definition": "Moving AI models from prototypes into reliable production use, including deployment, monitoring and integration into business processes."
+   },
+   {
+    "id": "s5lmgnd1je",
+    "name": "Productivity management",
+    "kind": "skill",
+    "definition": "Monitoring and improving how efficiently people or processes turn effort into output."
+   },
+   {
+    "id": "rlkshw2yiw",
+    "name": "Employee relations",
+    "kind": "skill",
+    "definition": "Managing the relationship between an employer and its workforce, including handling grievances, conduct issues and communication."
+   },
+   {
+    "id": "cf0cldbloe",
+    "name": "Flight planning",
+    "kind": "skill",
+    "definition": "Preparing a flight by choosing the route, altitude, fuel and alternates from weather, airspace and aircraft performance information."
+   },
+   {
+    "id": "tu36v4sy7c",
+    "name": "Production support",
+    "kind": "skill",
+    "definition": "Monitoring and troubleshooting a live system to resolve problems that affect users."
+   },
+   {
+    "id": "tnm02b9fyp",
+    "name": "Driving",
+    "kind": "skill",
+    "definition": "Operating a car, truck or other motor vehicle safely on roads."
+   },
+   {
+    "id": "w1zri6d3wg",
+    "name": "Proposal strategy",
+    "kind": "skill",
+    "definition": "Deciding the approach, win themes and positioning that a bid or proposal will use to persuade the buyer."
+   },
+   {
+    "id": "ct5cj0dk4m",
+    "name": "Data entry (numeric)",
+    "kind": "skill",
+    "definition": "Typing numbers into a computer system quickly and accurately, usually on a numeric keypad."
+   },
+   {
+    "id": "h27ahjbfu2",
+    "name": "Digital journalism",
+    "kind": "skill",
+    "definition": "Gathering and reporting news for online outlets, using digital tools such as social media, multimedia and audience analytics."
+   },
+   {
+    "id": "cifv2by5mk",
+    "name": "Specimen processing",
+    "kind": "skill",
+    "definition": "Receiving, labelling and preparing clinical specimens so they are ready for laboratory testing."
+   },
+   {
+    "id": "ttvro9fv4i",
+    "name": "Television programming",
+    "kind": "skill",
+    "definition": "Choosing and scheduling the shows that a television channel broadcasts."
+   },
+   {
+    "id": "mrowqrn1dp",
+    "name": "GIS mapping",
+    "kind": "skill",
+    "definition": "Making and analysing maps with geographic information systems."
+   },
+   {
+    "id": "d04egvyo8m",
+    "name": "Play therapy",
+    "kind": "skill",
+    "definition": "Using play, such as toys, drawing and games, as the way children express feelings and work through problems in therapy."
+   },
+   {
+    "id": "sixghka9vw",
+    "name": "User experience design",
+    "kind": "skill",
+    "definition": "Designing interactions around user needs and usability."
+   },
+   {
+    "id": "g351fd3uhq",
+    "name": "Crane signaling",
+    "kind": "skill",
+    "definition": "Guiding a crane operator during a lift with standard hand signals or radio calls."
+   },
+   {
+    "id": "qvfxi4tty4",
+    "name": "Change management planning",
+    "kind": "skill",
+    "definition": "Planning how an organisation will move people through a change, including stakeholder engagement, communication and training."
+   },
+   {
+    "id": "tou8ocnk8g",
+    "name": "System implementation",
+    "kind": "skill",
+    "definition": "Installing, configuring, testing and rolling out a new information system for an organisation."
+   },
+   {
+    "id": "d3zbc9cgeu",
+    "name": "Corporate communications",
+    "kind": "skill",
+    "definition": "Managing an organisation's messages to employees, investors, the media and the public."
+   },
+   {
+    "id": "aeainj02qw",
+    "name": "Shoulder surgery",
+    "kind": "skill",
+    "definition": "Performing or assisting with operations on the shoulder joint, such as rotator cuff repair and joint replacement."
+   },
+   {
+    "id": "pnzuc15c5j",
+    "name": "Loan structuring",
+    "kind": "skill",
+    "definition": "Designing the terms of a loan, such as amount, rate, term, security and covenants, to fit the borrower and lender."
+   },
+   {
+    "id": "r6evkrcg5x",
+    "name": "Mobile UI design",
+    "kind": "skill",
+    "definition": "Designing the visual look and controls of the screens of mobile apps."
+   },
+   {
+    "id": "j6lsmpnya0",
+    "name": "Scaffold building",
+    "kind": "skill",
+    "definition": "Erecting and taking down the temporary frameworks of tubes, boards and fittings that give workers safe access to high structures."
+   },
+   {
+    "id": "u8d4rbiuwn",
+    "name": "Lighting design",
+    "kind": "skill",
+    "definition": "Planning the type, placement and control of light for buildings, stages, films or other spaces."
+   },
+   {
+    "id": "pfp23xemlu",
+    "name": "Protein characterization",
+    "kind": "skill",
+    "definition": "Working out a protein's identity, size, structure, purity and properties with methods such as electrophoresis and mass spectrometry."
+   }
+  ],
+  [
+   {
+    "id": "nohrtfqkb7",
+    "name": "ESG analysis",
+    "kind": "skill",
+    "definition": "Evaluating how a company or investment performs on environmental, social and governance factors."
+   },
+   {
+    "id": "d7urfz2hhb",
+    "name": "Validation protocols",
+    "kind": "skill",
+    "definition": "Writing and carrying out the documented test plans, such as installation, operational and performance qualification, that show equipment, systems or processes work as intended in regulated industries."
+   },
+   {
+    "id": "fyins3tz6o",
+    "name": "Claims modeling",
+    "kind": "skill",
+    "definition": "Building statistical models of how often insurance claims occur and how large they are, to price risk and set reserves."
+   },
+   {
+    "id": "n753kuxhfv",
+    "name": "Freight handling",
+    "kind": "skill",
+    "definition": "Loading, unloading, moving and securing freight at docks, warehouses and terminals."
+   },
+   {
+    "id": "s5x2ee25w1",
+    "name": "Ophthalmic surgical assisting",
+    "kind": "skill",
+    "definition": "Assisting an ophthalmic surgeon during eye surgery by preparing the patient, handling instruments and supporting the procedure."
+   },
+   {
+    "id": "n8ihj4als1",
+    "name": "External stakeholder management",
+    "kind": "skill",
+    "definition": "Identifying and working with people and organisations outside the company, such as customers, regulators and partners, to understand their interests and keep their support."
+   },
+   {
+    "id": "xiupcoba2m",
+    "name": "HTML emails",
+    "kind": "skill",
+    "definition": "Designing and coding email messages in HTML, allowing for the uneven way email clients display them."
+   },
+   {
+    "id": "x5fnpmr8pm",
+    "name": "Complaint investigation",
+    "kind": "skill",
+    "definition": "Looking into complaints from customers, employees or the public to establish the facts and decide how to resolve them."
+   },
+   {
+    "id": "chya8hfm4m",
+    "name": "Character art",
+    "kind": "skill",
+    "definition": "Designing and producing the visual appearance of characters for games, animation and film."
+   },
+   {
+    "id": "ysg81p4vz1",
+    "name": "Technical leadership",
+    "kind": "skill",
+    "definition": "Guiding a team's technical direction and decisions and mentoring others, as a senior engineer or lead."
+   },
+   {
+    "id": "e2co6cr2s0",
+    "name": "Third party risk management",
+    "kind": "skill",
+    "definition": "Identifying, assessing and controlling the risks that arise from an organisation's use of outside suppliers, vendors and service providers."
+   },
+   {
+    "id": "qpdq0k0dbj",
+    "name": "Interactive web content",
+    "kind": "skill",
+    "definition": "Building web pages and page elements, such as forms, quizzes, calculators, animations and games, that respond to what the visitor does."
+   },
+   {
+    "id": "tz7ipk5s96",
+    "name": "Teamwork",
+    "kind": "skill",
+    "definition": "Working cooperatively with colleagues to reach shared goals."
+   },
+   {
+    "id": "foom4y38p0",
+    "name": "LLM observability",
+    "kind": "skill",
+    "definition": "Observability applied to LLM and agent behavior; a narrower concept."
+   },
+   {
+    "id": "dcu238b2o0",
+    "name": "Vehicle inspection",
+    "kind": "skill",
+    "definition": "Checking a vehicle's condition, such as its brakes, tires, lights and fluids, for safety and legal compliance."
+   },
+   {
+    "id": "bdzgbz9dry",
+    "name": "Executive search",
+    "kind": "skill",
+    "definition": "Finding, assessing and recruiting candidates for senior leadership roles, usually on behalf of a client organisation."
+   },
+   {
+    "id": "benjtuhjh1",
+    "name": "Pet insurance sales",
+    "kind": "skill",
+    "definition": "Selling pet insurance policies to customers."
+   },
+   {
+    "id": "s9b2klic4m",
+    "name": "Meat cutting",
+    "kind": "skill",
+    "definition": "Cutting and trimming carcasses and large cuts of meat into portions for sale or cooking."
+   },
+   {
+    "id": "mgqa6kj100",
+    "name": "Project status reporting",
+    "kind": "skill",
+    "definition": "Summarising a project's progress, risks and next steps for stakeholders in regular reports."
+   },
+   {
+    "id": "f1qxsirpfn",
+    "name": "Social media management",
+    "kind": "skill",
+    "definition": "Running social media accounts for a person or organisation, including planning and publishing posts, replying to followers and reporting on results."
+   },
+   {
+    "id": "pxvhwldzm8",
+    "name": "Investigative interviewing",
+    "kind": "skill",
+    "definition": "Questioning witnesses, victims and suspects in a structured, non-coercive way to get accurate and complete accounts for an investigation."
+   },
+   {
+    "id": "jt5tote9cr",
+    "name": "Inside sales management",
+    "kind": "skill",
+    "definition": "Leading a team that sells to customers by phone, email and online rather than face to face, including coaching staff and meeting sales targets."
+   },
+   {
+    "id": "leu6zjs1w7",
+    "name": "Traffic collision reconstruction",
+    "kind": "skill",
+    "definition": "Working out how a vehicle collision happened, such as speeds and paths, by analysing physical evidence, vehicle damage and physics."
+   },
+   {
+    "id": "c6mr2nxzm3",
+    "name": "Problem solving",
+    "kind": "skill",
+    "definition": "Working out what is causing a problem and finding and carrying out a way to resolve it."
+   },
+   {
+    "id": "zko5ukvqdy",
+    "name": "Administering blood tests",
+    "kind": "skill",
+    "definition": "Performing blood tests on patients, typically drawing a sample and preparing it for laboratory analysis."
+   }
+  ],
+  [
+   {
+    "id": "wbofx399g8",
+    "name": "Piano playing",
+    "kind": "skill",
+    "definition": "Playing the piano, a keyboard instrument that makes sound by hammers striking strings."
+   },
+   {
+    "id": "y7r5n6cczl",
+    "name": "Investigating drug trafficking",
+    "kind": "skill",
+    "definition": "Investigating the making, transport and sale of illegal drugs, including surveillance, informants, evidence gathering and tracing money."
+   },
+   {
+    "id": "h8tb04y8ia",
+    "name": "Government engagement",
+    "kind": "skill",
+    "definition": "Building and managing relationships with government officials and agencies to inform policy or win public-sector support."
+   },
+   {
+    "id": "rtmy2yzpq1",
+    "name": "Loan syndication",
+    "kind": "skill",
+    "definition": "Arranging for a large loan to be provided by a group of lenders who share the risk."
+   },
+   {
+    "id": "xu2crck16y",
+    "name": "Game art",
+    "kind": "skill",
+    "definition": "Creating the visual assets of video games, such as characters, environments, props and effects."
+   },
+   {
+    "id": "bd1njmfufc",
+    "name": "Structural detailing",
+    "kind": "skill",
+    "definition": "Preparing detailed drawings of structural steel or concrete members and their connections for fabrication and construction."
+   },
+   {
+    "id": "c8wpsdiotb",
+    "name": "Risk adjustment coding",
+    "kind": "skill",
+    "definition": "Assigning diagnosis codes from medical records so that health plans can be paid according to how sick their members are."
+   },
+   {
+    "id": "rd3adykyyr",
+    "name": "Enterprise network security",
+    "kind": "skill",
+    "definition": "Protecting an organisation's networks and the systems on them from attack, misuse and unauthorised access."
+   },
+   {
+    "id": "qdp11s2pja",
+    "name": "Employer branding",
+    "kind": "skill",
+    "definition": "Shaping and promoting how an organisation is seen as a place to work, in order to attract and keep employees."
+   },
+   {
+    "id": "pgdna467wt",
+    "name": "Aviation medical examination",
+    "kind": "skill",
+    "definition": "Performing medical examinations to decide whether pilots and other aviation personnel meet the medical standards required for flying duties."
+   },
+   {
+    "id": "v6zacfwhge",
+    "name": "Product analysis",
+    "kind": "skill",
+    "definition": "Examining a product's features, quality, performance or market fit to judge how well it meets needs."
+   },
+   {
+    "id": "zcduq1duac",
+    "name": "Stair and railing construction",
+    "kind": "skill",
+    "definition": "Building and installing staircases and their handrails and balustrades."
+   },
+   {
+    "id": "xa9fefssz7",
+    "name": "Cyber threat hunting",
+    "kind": "skill",
+    "definition": "Actively searching networks and systems for signs of attackers that automated security tools have not detected."
+   },
+   {
+    "id": "xbnzpi95t0",
+    "name": "Language teaching",
+    "kind": "skill",
+    "definition": "Teaching learners to understand, speak, read and write a language, usually one that is not their first."
+   },
+   {
+    "id": "bt632lzc9o",
+    "name": "Design consultation",
+    "kind": "skill",
+    "definition": "Advising clients on design choices, such as the look, layout or function of a space, product or service."
+   },
+   {
+    "id": "zh5hk9g8gz",
+    "name": "Deburring",
+    "kind": "skill",
+    "definition": "Removing the sharp edges or burrs left on metal or plastic parts after machining or cutting."
+   },
+   {
+    "id": "pe7v46ydhy",
+    "name": "Livestreaming",
+    "kind": "skill",
+    "definition": "Broadcasting live video and audio over the internet to an audience in real time."
+   },
+   {
+    "id": "q12fvgzu4o",
+    "name": "Qualitative data analysis",
+    "kind": "skill",
+    "definition": "Examining non-numerical data such as interview transcripts, field notes and open-ended answers to find themes and meaning."
+   },
+   {
+    "id": "vvi21j5xkg",
+    "name": "Patient coordination",
+    "kind": "skill",
+    "definition": "Arranging a patient's appointments, services and information across a care team so that care runs smoothly."
+   },
+   {
+    "id": "u7uo9jl0hd",
+    "name": "Sterile technique",
+    "kind": "skill",
+    "definition": "Handling instruments, materials and patients in ways that keep them free from germs during medical procedures."
+   },
+   {
+    "id": "om33zxs7ew",
+    "name": "Twitter marketing",
+    "kind": "skill",
+    "definition": "Promoting a brand, product or cause on Twitter, now called X, through posts, engagement and community building."
+   },
+   {
+    "id": "ii8017l1zt",
+    "name": "Brand communication",
+    "kind": "skill",
+    "definition": "Conveying a brand's identity, message and values to its audiences through consistent channels and content."
+   },
+   {
+    "id": "xes1w8d3wv",
+    "name": "Scientific computing",
+    "kind": "skill",
+    "definition": "Using computational methods and software to simulate, analyse and solve problems in science and engineering."
+   },
+   {
+    "id": "v1596zg3wx",
+    "name": "Presentation design",
+    "kind": "skill",
+    "definition": "Designing slides and other visual presentation materials so that ideas are clear and engaging."
+   },
+   {
+    "id": "i8582a4ibj",
+    "name": "Website optimization",
+    "kind": "skill",
+    "definition": "Improving a website's speed, search visibility, usability or conversion rate."
+   }
+  ],
+  [
+   {
+    "id": "ul70j17833",
+    "name": "Ship handling",
+    "kind": "skill",
+    "definition": "Controlling a ship's movement, especially manoeuvring it in confined water and when berthing."
+   },
+   {
+    "id": "dwli80bqlh",
+    "name": "Systems management",
+    "kind": "skill",
+    "definition": "Administering and monitoring an organisation's computer systems, including their configuration, performance, updates and support."
+   },
+   {
+    "id": "im4b8pvk0p",
+    "name": "Customer engagement strategy",
+    "kind": "skill",
+    "definition": "Defining the long-term approach a business uses to build relationships with customers and keep them active."
+   },
+   {
+    "id": "bnylef8og4",
+    "name": "Assessing patient needs",
+    "kind": "skill",
+    "definition": "Evaluating a patient's physical, emotional and practical needs so that their care can be planned."
+   },
+   {
+    "id": "gejo2dg8b2",
+    "name": "Will and testament preparation",
+    "kind": "skill",
+    "definition": "Drafting a will, the legal document that states how a person's property is to be distributed after death."
+   },
+   {
+    "id": "mgli64p2b6",
+    "name": "Digital accessibility",
+    "kind": "skill",
+    "definition": "Designing digital experiences usable by people with disabilities."
+   },
+   {
+    "id": "ocy9gvs6bk",
+    "name": "Web crawling",
+    "kind": "skill",
+    "definition": "Building or running programs that automatically follow links and fetch web pages, for example to index sites or collect data."
+   },
+   {
+    "id": "v2lrywem7h",
+    "name": "Cardiac valve repair",
+    "kind": "skill",
+    "definition": "Surgically reconstructing a damaged heart valve so that it works again without replacing it."
+   },
+   {
+    "id": "ww0gm8s6qt",
+    "name": "Metadata management",
+    "kind": "skill",
+    "definition": "Creating, organising and maintaining the data that describes other data, such as definitions, schemas and lineage."
+   },
+   {
+    "id": "pjgqggil05",
+    "name": "Copywriting",
+    "kind": "skill",
+    "definition": "Writing text for advertising, marketing and other persuasive material."
+   },
+   {
+    "id": "wvu9e4r2lk",
+    "name": "Page layout",
+    "kind": "skill",
+    "definition": "Arranging text, images and other elements on a page or screen so that it is clear and visually balanced."
+   },
+   {
+    "id": "l0jwqadljy",
+    "name": "Building crates and skids",
+    "kind": "skill",
+    "definition": "Constructing wooden crates and skids to ship and support goods."
+   },
+   {
+    "id": "xq9g4ouati",
+    "name": "Full-cycle sales",
+    "kind": "skill",
+    "definition": "Handling the whole sales process alone, from finding prospects through negotiation to closing the deal."
+   },
+   {
+    "id": "zq3dwmyih3",
+    "name": "Product requirements documentation",
+    "kind": "skill",
+    "definition": "Writing product requirements documents that set out what a product should do, for whom and why, so design and engineering can build it."
+   },
+   {
+    "id": "aa2ix4mtc5",
+    "name": "Nonverbal communication",
+    "kind": "skill",
+    "definition": "Conveying and reading meaning without words, through body language, gestures, facial expression and tone."
+   },
+   {
+    "id": "zva5cuwjey",
+    "name": "Financial analytics",
+    "kind": "skill",
+    "definition": "Analysing financial data, such as revenue, costs and risk, with statistical and data tools to support decisions."
+   },
+   {
+    "id": "nvodwxcih5",
+    "name": "Drywall installation and repair",
+    "kind": "skill",
+    "definition": "Hanging, taping, finishing and patching gypsum board panels on walls and ceilings."
+   },
+   {
+    "id": "wbm3a667jj",
+    "name": "Copier troubleshooting",
+    "kind": "skill",
+    "definition": "Diagnosing and fixing faults in photocopiers and multifunction office machines, such as paper jams and print-quality problems."
+   },
+   {
+    "id": "zuku9j3qd4",
+    "name": "Hazardous material containment and control",
+    "kind": "skill",
+    "definition": "Preventing and containing releases of hazardous materials and controlling people's exposure to them."
+   },
+   {
+    "id": "z65i1huof4",
+    "name": "Resilience planning",
+    "kind": "skill",
+    "definition": "Planning how an organisation, community or system will keep working through shocks such as disasters, outages or climate events, and recover afterwards."
+   },
+   {
+    "id": "ctuf7ymnjc",
+    "name": "Equipment engineering",
+    "kind": "skill",
+    "definition": "Engineering work to specify, install, maintain and improve the machines and equipment used in production."
+   },
+   {
+    "id": "d8opmi1fio",
+    "name": "Deviation investigation",
+    "kind": "skill",
+    "definition": "Finding the cause of a departure from an approved procedure or specification, mainly in regulated manufacturing such as pharmaceuticals, and recording the findings."
+   },
+   {
+    "id": "isam351nfh",
+    "name": "Endovascular aneurysm repair",
+    "kind": "skill",
+    "definition": "A minimally invasive procedure that repairs an aortic aneurysm by placing a stent graft inside the vessel through small incisions in the groin."
+   },
+   {
+    "id": "zhx1j34swl",
+    "name": "Enterprise integration",
+    "kind": "skill",
+    "definition": "Connecting an organisation's separate applications and data sources so that they exchange data and work together."
+   },
+   {
+    "id": "cezarn1svy",
+    "name": "Automotive detailing",
+    "kind": "skill",
+    "definition": "Thoroughly cleaning, polishing and protecting the interior and exterior of a vehicle."
+   }
+  ],
+  [
+   {
+    "id": "iaqjm89hh8",
+    "name": "Community advocacy",
+    "kind": "skill",
+    "definition": "Speaking up for a community's needs and rights and helping its members influence the decisions that affect them."
+   },
+   {
+    "id": "oh51xzioea",
+    "name": "Financial acumen",
+    "kind": "skill",
+    "definition": "Understanding how money, financial statements and financial decisions work, and using that understanding to make sound business choices."
+   },
+   {
+    "id": "rvb4xaqyno",
+    "name": "Embalming",
+    "kind": "skill",
+    "definition": "Treating a dead body with preservative chemicals to delay decomposition and prepare it for viewing and burial."
+   },
+   {
+    "id": "zeqzu6mpby",
+    "name": "Treatment planning",
+    "kind": "skill",
+    "definition": "Setting out the goals, interventions and schedule of care for a patient or client based on an assessment."
+   },
+   {
+    "id": "sw8c3qk1m2",
+    "name": "Marketing management",
+    "kind": "skill",
+    "definition": "Planning, coordinating and overseeing an organisation's marketing work, from research and strategy to campaigns and results."
+   },
+   {
+    "id": "zoe33g6tco",
+    "name": "Irrigation (agriculture)",
+    "kind": "skill",
+    "definition": "Supplying water to crops or land through channels, sprinklers or drip lines, and operating and maintaining the equipment that does so."
+   },
+   {
+    "id": "ir4834pgff",
+    "name": "Android app development",
+    "kind": "skill",
+    "definition": "Building applications that run on the Android mobile operating system."
+   },
+   {
+    "id": "injapalu4u",
+    "name": "Workflow management",
+    "kind": "skill",
+    "definition": "Defining, coordinating and monitoring the steps and handoffs through which work moves through an organization."
+   },
+   {
+    "id": "xue2oxixc6",
+    "name": "Human factors engineering",
+    "kind": "skill",
+    "definition": "Applying knowledge of human abilities and limits to design equipment, interfaces and tasks that are safe, usable and effective."
+   },
+   {
+    "id": "lq0kalzltd",
+    "name": "Changing oil",
+    "kind": "skill",
+    "definition": "Draining the used engine oil from a vehicle or machine and refilling it with fresh oil, usually with a new filter."
+   },
+   {
+    "id": "jqnx17j4zy",
+    "name": "Database administration",
+    "kind": "skill",
+    "definition": "Installing, configuring, securing, backing up and tuning database systems so that they stay available and perform well."
+   },
+   {
+    "id": "oiowbvir6p",
+    "name": "Ergonomic assessment",
+    "kind": "skill",
+    "definition": "Evaluating workstations, tasks and equipment for factors that can cause strain or injury, and recommending changes."
+   },
+   {
+    "id": "oi6geiye6s",
+    "name": "Learning agility",
+    "kind": "skill",
+    "definition": "The capacity to learn quickly from experience and apply it in unfamiliar situations."
+   },
+   {
+    "id": "h6qtadz4ay",
+    "name": "KPI reporting",
+    "kind": "skill",
+    "definition": "Collecting key performance indicator data and presenting it in regular reports or dashboards."
+   },
+   {
+    "id": "fm6e3bf8o0",
+    "name": "Cultural sensitivity",
+    "kind": "skill",
+    "definition": "Recognising and respecting differences in cultural background, beliefs and customs when dealing with people."
+   },
+   {
+    "id": "b2n6djrqyw",
+    "name": "Business process analysis",
+    "kind": "skill",
+    "definition": "Studying how a business process works in order to find problems and ways to improve it."
+   },
+   {
+    "id": "q8atqsmjrm",
+    "name": "Image generation",
+    "kind": "skill",
+    "definition": "Creating new images from text prompts or other inputs with generative AI models."
+   },
+   {
+    "id": "hllkkrms0o",
+    "name": "Reporting",
+    "kind": "skill",
+    "definition": "Gathering information and presenting it in regular or one-off reports for others to use."
+   },
+   {
+    "id": "iopfdqljc7",
+    "name": "Software reliability testing",
+    "kind": "skill",
+    "definition": "Testing software to measure how long and how often it runs without failure under expected use."
+   },
+   {
+    "id": "xodwbue4v1",
+    "name": "REST API security",
+    "kind": "skill",
+    "definition": "Protecting RESTful web services, for example with authentication, authorisation, encryption and input validation."
+   },
+   {
+    "id": "mpc9ar27l6",
+    "name": "Franchise sales",
+    "kind": "skill",
+    "definition": "Selling franchise opportunities to prospective franchisees."
+   },
+   {
+    "id": "d9otmo55ix",
+    "name": "Resource mobilization",
+    "kind": "skill",
+    "definition": "Raising and bringing together the funds, people and materials an organisation or programme needs, especially in non-profit and development work."
+   },
+   {
+    "id": "gi6gdo3gfz",
+    "name": "Vestibular rehabilitation",
+    "kind": "skill",
+    "definition": "Exercise-based therapy that helps people with inner-ear or balance disorders reduce dizziness and improve balance."
+   },
+   {
+    "id": "my95i8hloo",
+    "name": "Project scoping",
+    "kind": "skill",
+    "definition": "Defining what a project will and will not deliver, including its goals, deliverables, boundaries and constraints."
+   },
+   {
+    "id": "x8xjrkaqqf",
+    "name": "Anma massage",
+    "kind": "skill",
+    "definition": "A traditional Japanese form of massage that uses kneading and pressing of the body."
+   }
+  ],
+  [
+   {
+    "id": "q57gehopyn",
+    "name": "Onboarding",
+    "kind": "skill",
+    "definition": "Guiding new employees or new customers through their first stage of joining so they can work or use a product effectively."
+   },
+   {
+    "id": "q457alm8re",
+    "name": "Health and wellness coaching",
+    "kind": "skill",
+    "definition": "Guiding clients to set and reach health and lifestyle goals through structured conversations and support for behaviour change."
+   },
+   {
+    "id": "psgmej2f93",
+    "name": "Sustainability risk management",
+    "kind": "skill",
+    "definition": "Identifying and controlling the risks that environmental, social and governance issues pose to an organisation."
+   },
+   {
+    "id": "z37uxoynx1",
+    "name": "SQL tuning",
+    "kind": "skill",
+    "definition": "Improving the speed and resource use of SQL queries, for example by rewriting them and adjusting indexes and statistics."
+   },
+   {
+    "id": "irydpvx389",
+    "name": "Agent tool use",
+    "kind": "skill",
+    "definition": "Connecting an agent to bounded external capabilities."
+   },
+   {
+    "id": "ev74bf3h3g",
+    "name": "ICD coding",
+    "kind": "skill",
+    "definition": "Assigning International Classification of Diseases codes to diagnoses and procedures in medical records for billing and statistics."
+   },
+   {
+    "id": "tqx9jexzw3",
+    "name": "Budtending",
+    "kind": "skill",
+    "definition": "Advising customers on and selling cannabis products in a dispensary."
+   },
+   {
+    "id": "bshzmdl45a",
+    "name": "AWS serverless",
+    "kind": "skill",
+    "definition": "Building and running applications on Amazon Web Services with managed, event-driven services such as AWS Lambda, without provisioning or managing servers."
+   },
+   {
+    "id": "wpao4gtt54",
+    "name": "PDF conversion",
+    "kind": "skill",
+    "definition": "Converting documents to and from PDF and other formats such as Word, Excel and images."
+   },
+   {
+    "id": "zph9nlj4oh",
+    "name": "Substance abuse assessment",
+    "kind": "skill",
+    "definition": "Evaluating a person's use of alcohol or drugs and related problems through interviews and screening tools to decide what help is needed."
+   },
+   {
+    "id": "k13xxdj722",
+    "name": "Section drawings",
+    "kind": "skill",
+    "definition": "Preparing or reading drawings that show a building or object as if cut through along a plane, to reveal its internal construction."
+   },
+   {
+    "id": "s3rphwj2ud",
+    "name": "Medical records release",
+    "kind": "skill",
+    "definition": "Handling requests to disclose a patient's health records to authorised parties in line with privacy law."
+   },
+   {
+    "id": "hgakunv2dr",
+    "name": "Flat sketching",
+    "kind": "skill",
+    "definition": "Drawing flat, two-dimensional technical drawings of garments that show seams, stitching and proportions for design and production."
+   },
+   {
+    "id": "shmkvde2bg",
+    "name": "Excel PivotTables and PivotCharts",
+    "kind": "skill",
+    "definition": "Using the PivotTable and PivotChart features of Microsoft Excel to summarise data and show the results in charts."
+   },
+   {
+    "id": "yeo5zlg9b0",
+    "name": "Training and development needs assessment",
+    "kind": "skill",
+    "definition": "Finding the gaps between the knowledge and skills people have and those their work requires, so that training can be planned."
+   },
+   {
+    "id": "drtx3fyceq",
+    "name": "Jury management",
+    "kind": "skill",
+    "definition": "Summoning, qualifying and scheduling the people called for jury service, and looking after them while they serve."
+   },
+   {
+    "id": "nqclhy4oqs",
+    "name": "Hyperbaric welding",
+    "kind": "skill",
+    "definition": "Welding carried out at raised pressure, usually inside a sealed dry chamber around underwater structures such as pipelines."
+   },
+   {
+    "id": "ivzzs4ifm2",
+    "name": "Interpreting contracts under English law",
+    "kind": "skill",
+    "definition": "Working out what the terms of a contract mean and how they apply under the law of England and Wales."
+   },
+   {
+    "id": "c4tsd6o757",
+    "name": "Heat bending of wood",
+    "kind": "skill",
+    "definition": "Shaping wood into curves by softening it with heat or steam and bending it around a form."
+   },
+   {
+    "id": "uqjw14p9ev",
+    "name": "Executive protection",
+    "kind": "skill",
+    "definition": "Protecting senior executives and other high-profile people from harm through security planning, advance work and close protection."
+   },
+   {
+    "id": "nqjrl8n88z",
+    "name": "Agent evaluation",
+    "kind": "skill",
+    "definition": "Testing agent outcomes, traces and boundary conditions."
+   },
+   {
+    "id": "p08u5bg76s",
+    "name": "Real estate market analysis",
+    "kind": "skill",
+    "definition": "Studying prices, supply, demand and trends in a property market to judge the value of properties and the prospects of an area."
+   },
+   {
+    "id": "p8qmykc9gw",
+    "name": "Wi-Fi test engineering",
+    "kind": "skill",
+    "definition": "Testing Wi-Fi devices and networks for conformance, interoperability and performance."
+   },
+   {
+    "id": "yaztpt8bej",
+    "name": "Endpoint engineering",
+    "kind": "skill",
+    "definition": "Designing, deploying and maintaining the configuration, software and security controls of an organisation's end-user devices such as laptops and phones."
+   },
+   {
+    "id": "ajeetx04pv",
+    "name": "Cyber threat intelligence",
+    "kind": "skill",
+    "definition": "Collecting and analysing information about attackers, their methods and their targets so that an organisation can anticipate and defend against cyber threats."
+   }
+  ],
+  [
+   {
+    "id": "dph0il9gp2",
+    "name": "Crime scene investigation",
+    "kind": "skill",
+    "definition": "Securing, documenting and collecting physical evidence at the place where a crime happened."
+   },
+   {
+    "id": "eb0wn0y0au",
+    "name": "Allergen labelling",
+    "kind": "skill",
+    "definition": "Declaring the allergens in food products on packaging or menus as the law requires."
+   },
+   {
+    "id": "rgmb82njzm",
+    "name": ".NET development",
+    "kind": "skill",
+    "definition": "Building software applications on Microsoft's .NET platform, using languages such as C#."
+   }
+  ]
+ ]
+}

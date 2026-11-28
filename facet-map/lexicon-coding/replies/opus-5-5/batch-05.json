@@ -1,0 +1,199 @@
+{
+ "batch": 5,
+ "codes": [
+  {
+   "id": "lttufyejs0",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Physically handling goods; checking incoming goods is a separate verification act."
+  },
+  {
+   "id": "x7gx7a49pz",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and using IT tools to a known method."
+  },
+  {
+   "id": "vt6ixbkzqu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Making promotional content with known marketing methods."
+  },
+  {
+   "id": "sshjgtnr54",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known security tools; the definition names no detection or review act."
+  },
+  {
+   "id": "uoxx4n4fl1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cutting of physical material."
+  },
+  {
+   "id": "jxqim6aqgq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Analysing data and research; names no cause or owned decision."
+  },
+  {
+   "id": "osw8xhiaxm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing clinical plans to a known method; no relationship named."
+  },
+  {
+   "id": "fpiu9689bi",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Retail planning and pricing to a known method to meet set goals."
+  },
+  {
+   "id": "fl0mme2six",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing design work with known tools."
+  },
+  {
+   "id": "ra5xiodpbn",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Watching for abnormal signs, through a hands-on physical exam."
+  },
+  {
+   "id": "xrhig81x22",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building design to known methods."
+  },
+  {
+   "id": "m1nnmfjsv0",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rule 8 puts setting objectives under EW."
+  },
+  {
+   "id": "is6rdg2nb3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a patient's body."
+  },
+  {
+   "id": "f2phqfe4e5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "No facet clearly covers generating ideas, so PA by default."
+  },
+  {
+   "id": "pts4mjn76g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Known accounting procedure."
+  },
+  {
+   "id": "ft6xjcgltn",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teamwork across professions toward a shared goal."
+  },
+  {
+   "id": "v059qbltq4",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rule 8 puts strategy under EW: defining what the business wants and how."
+  },
+  {
+   "id": "vu3qxyu8ov",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Teaching particular children; the definition names no trust, so SP over PA is uncertain."
+  },
+  {
+   "id": "tmdu8fhxhg",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Applying security methods; detecting threats is watching for anomalies."
+  },
+  {
+   "id": "vckpdr9vll",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Ongoing guiding relationship with a particular young person."
+  },
+  {
+   "id": "gx2ytxtkrx",
+   "facet": "CD",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Coordinating a group in real time through physical cues; the guide does not settle conducting."
+  },
+  {
+   "id": "fgb46izjlv",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on installation of physical equipment."
+  },
+  {
+   "id": "e9497o6o3v",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physically moving and transporting people."
+  },
+  {
+   "id": "t04g06uxlu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Running campaigns on a platform with known tools."
+  },
+  {
+   "id": "k2fcjv8nsw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Engineering calculation to a set method under given conditions."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 23.1,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0805796
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

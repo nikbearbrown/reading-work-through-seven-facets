@@ -1,0 +1,199 @@
+{
+ "batch": 5,
+ "codes": [
+  {
+   "id": "lttufyejs0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Procedural dispatch, recording and storing of goods; checking is routine part, not central. Physical handling secondary."
+  },
+  {
+   "id": "x7gx7a49pz",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying tool-based device management to a known method."
+  },
+  {
+   "id": "vt6ixbkzqu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing video content to promote, a known method of production."
+  },
+  {
+   "id": "sshjgtnr54",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known security tools and rules; protecting, not checking or causal diagnosis."
+  },
+  {
+   "id": "uoxx4n4fl1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cutting of carcasses; physical procedure on materials."
+  },
+  {
+   "id": "jxqim6aqgq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data and research analysis to known methods; no cause or experiment named."
+  },
+  {
+   "id": "osw8xhiaxm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing care plans to known clinical procedure; individual patient but no trust or relationship named."
+  },
+  {
+   "id": "fpiu9689bi",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning, buying, pricing to known retail methods against set goals."
+  },
+  {
+   "id": "fl0mme2six",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing animated graphics with design tools."
+  },
+  {
+   "id": "ra5xiodpbn",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical examination of the mouth and throat using senses."
+  },
+  {
+   "id": "xrhig81x22",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building interface designs to known methods."
+  },
+  {
+   "id": "m1nnmfjsv0",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Defining objectives is setting objectives (rule 8), though could be PA planning; personal-scale stakes."
+  },
+  {
+   "id": "is6rdg2nb3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on clinical procedure on a patient's body."
+  },
+  {
+   "id": "f2phqfe4e5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Generating new ideas; guide has no creativity facet, nearest is producing/building. Uncertain."
+  },
+  {
+   "id": "pts4mjn76g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known accounting method to combine statements."
+  },
+  {
+   "id": "ft6xjcgltn",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teamwork across professions toward shared goal; plain teamwork is CD."
+  },
+  {
+   "id": "v059qbltq4",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining strategy and objectives for customer experience; strategy is EW."
+  },
+  {
+   "id": "vu3qxyu8ov",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching and engaging particular children; no trust or history named, so uncertain."
+  },
+  {
+   "id": "tmdu8fhxhg",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "L",
+   "note": "Applying security methods to prevent; detecting threats is watching for anomalies."
+  },
+  {
+   "id": "vckpdr9vll",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Ongoing guidance of a particular young person; coaching relationship."
+  },
+  {
+   "id": "gx2ytxtkrx",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Directing a group of musicians in performance; coordination of a group, though also embodied and interpretive."
+  },
+  {
+   "id": "fgb46izjlv",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical installation of equipment."
+  },
+  {
+   "id": "e9497o6o3v",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physically moving, loading and transporting injured people."
+  },
+  {
+   "id": "t04g06uxlu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and running campaigns on a platform to known method."
+  },
+  {
+   "id": "k2fcjv8nsw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Calculation and modelling to known method; no cause or counterfactual named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 12.9,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0305538
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

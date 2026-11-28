@@ -1,0 +1,67 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "codes"
+ ],
+ "properties": {
+  "codes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "facet",
+     "facet2",
+     "conf",
+     "note"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "facet": {
+      "type": "string",
+      "enum": [
+       "PA",
+       "ES",
+       "SP",
+       "MS",
+       "CC",
+       "CD",
+       "EW",
+       "NH",
+       "-"
+      ]
+     },
+     "facet2": {
+      "type": "string",
+      "enum": [
+       "PA",
+       "ES",
+       "SP",
+       "MS",
+       "CC",
+       "CD",
+       "EW",
+       "NH",
+       ""
+      ]
+     },
+     "conf": {
+      "type": "string",
+      "enum": [
+       "H",
+       "M",
+       "L"
+      ]
+     },
+     "note": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

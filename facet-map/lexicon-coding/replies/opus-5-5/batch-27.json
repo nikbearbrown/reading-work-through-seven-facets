@@ -1,0 +1,199 @@
+{
+ "batch": 27,
+ "codes": [
+  {
+   "id": "iaqjm89hh8",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Helping a community influence decisions works through institutions and policy processes, not particular relationships."
+  },
+  {
+   "id": "oh51xzioea",
+   "facet": "PA",
+   "facet2": "EW",
+   "conf": "M",
+   "note": "Rests on knowing how finance works; also names making sound, consequential business choices."
+  },
+  {
+   "id": "rvb4xaqyno",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "zeqzu6mpby",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Clinical planning from an assessment by known method; setting goals could suggest EW. Borderline call."
+  },
+  {
+   "id": "sw8c3qk1m2",
+   "facet": "CD",
+   "facet2": "EW",
+   "conf": "M",
+   "note": "Coordinating and overseeing organisational work; strategy is a distinct second capacity."
+  },
+  {
+   "id": "zoe33g6tco",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical work on land and operating or maintaining irrigation equipment."
+  },
+  {
+   "id": "ir4834pgff",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods and tools."
+  },
+  {
+   "id": "injapalu4u",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating steps and handoffs across an organisation."
+  },
+  {
+   "id": "xue2oxixc6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying domain knowledge to design; no checking, cause or decision act named."
+  },
+  {
+   "id": "lq0kalzltd",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on mechanical procedure on a vehicle or machine."
+  },
+  {
+   "id": "jqnx17j4zy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Configuring and maintaining systems by known methods and tools."
+  },
+  {
+   "id": "oiowbvir6p",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating and inspecting workstations for hazards is checking work."
+  },
+  {
+   "id": "oi6geiye6s",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Reads as a general trait rather than a specific act; MS was possible."
+  },
+  {
+   "id": "h6qtadz4ay",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing reports to a set method."
+  },
+  {
+   "id": "fm6e3bf8o0",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Interpersonal respect when dealing with people, but no particular relationship named; could be a trait."
+  },
+  {
+   "id": "b2n6djrqyw",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Finding problems in a process is noticing what is wrong; could be plain analysis (PA)."
+  },
+  {
+   "id": "q8atqsmjrm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content with tools."
+  },
+  {
+   "id": "hllkkrms0o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Gathering and presenting information to a set method."
+  },
+  {
+   "id": "iopfdqljc7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Running tests to a set method to measure failure rates; rule 5 says this is PA."
+  },
+  {
+   "id": "xodwbue4v1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known security techniques and tools."
+  },
+  {
+   "id": "mpc9ar27l6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales with no trust or ongoing relationship named."
+  },
+  {
+   "id": "d9otmo55ix",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Bringing together resources for organisations through institutional and network channels."
+  },
+  {
+   "id": "gi6gdo3gfz",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical, exercise-based therapy on the body; no relationship named."
+  },
+  {
+   "id": "my95i8hloo",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Setting goals and boundaries is setting objectives; could also be problem framing (MS)."
+  },
+  {
+   "id": "x8xjrkaqqf",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on the body."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 25.6,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0862676
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

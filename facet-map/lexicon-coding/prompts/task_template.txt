@@ -1,0 +1,16 @@
+# Guide
+
+{guide}
+
+# Your task
+
+Code each concept below under the guide. Return one entry per concept, in the order given, with:
+- id: the concept's id, copied exactly
+- facet: PA, ES, SP, MS, CC, CD, EW, NH, or "-" (no facet)
+- facet2: a second facet code, or "" for none ("" when facet is "-")
+- conf: H, M or L
+- note: the reason, in 20 words or fewer
+
+# Concepts
+
+{concepts}

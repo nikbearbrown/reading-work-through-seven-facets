@@ -1,0 +1,199 @@
+{
+ "batch": 15,
+ "codes": [
+  {
+   "id": "z83cabeb9c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and coordinating work toward objectives; coordination across people, but could be PA method."
+  },
+  {
+   "id": "ey47ubziw1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual layouts, imagery and typography to known design methods."
+  },
+  {
+   "id": "rvfmi2kur5",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting long-term goals and strategy for an organisation; strategy is EW."
+  },
+  {
+   "id": "uufvn4ie3x",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing interfaces to known design methods; building to method."
+  },
+  {
+   "id": "oex3i29zws",
+   "facet": "ES",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Fabricating and installing piping is hands-on; design and inspection draw on known methods."
+  },
+  {
+   "id": "egr0a7yj0j",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Bodily exercise against resistance; coaching mention is optional, not the core."
+  },
+  {
+   "id": "rmkqenma3p",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Reading gauges on equipment is sensory work on physical world; could be checking."
+  },
+  {
+   "id": "j4z1cx6ndx",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on conducting of physical tests on patients with equipment."
+  },
+  {
+   "id": "iez1uaa2ih",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and monitoring resources to a known method; forecasting demand."
+  },
+  {
+   "id": "r988qdft8n",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on teeth by scaling and polishing."
+  },
+  {
+   "id": "gbsppteik8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Applying policies, training and technical controls; could be CD or MS. Best call PA."
+  },
+  {
+   "id": "uclexd8uv3",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Checking data constraints and transformations is verification."
+  },
+  {
+   "id": "x76mwrjain",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cutting of meat, poultry or fish."
+  },
+  {
+   "id": "hty63xrb26",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods and tools."
+  },
+  {
+   "id": "q79kcfioa9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Knowing and producing a language register; rule-and-domain knowledge."
+  },
+  {
+   "id": "z40m891ema",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rewriting programs to known optimisation methods; not causal finding per definition."
+  },
+  {
+   "id": "rb9mtm72hn",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Reviewing and clarifying records for accuracy and completeness is checking."
+  },
+  {
+   "id": "zx75pipfs3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Managing building systems for reliability; method knowledge, could be ES or MS. Best call PA."
+  },
+  {
+   "id": "r3o7e1rj3e",
+   "facet": "ES",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Hands-on cleanings and exams; patient teaching adds a relational element."
+  },
+  {
+   "id": "we8v3g23ch",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading technical drawings to known conventions."
+  },
+  {
+   "id": "hpc0bjl1lu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading technical drawings to known conventions."
+  },
+  {
+   "id": "s2hhggpxcw",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Patrolling and boarding vessels is physical presence; enforcement judgement also plausible. Best call ES."
+  },
+  {
+   "id": "or91a4q1dx",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Collecting and submitting records to a set method; checking is a secondary act."
+  },
+  {
+   "id": "hhbtqq3c7x",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counselling individuals and couples; trust-based therapeutic relationship."
+  },
+  {
+   "id": "y83erk8o1r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Predicting cost to a known estimating method; modelling, not causal."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.5,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030667800000000002
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

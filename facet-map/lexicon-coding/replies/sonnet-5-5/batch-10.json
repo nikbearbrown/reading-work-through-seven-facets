@@ -1,0 +1,199 @@
+{
+ "batch": 10,
+ "codes": [
+  {
+   "id": "i2az7uj6oe",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and carrying out quality checks; checking is MS."
+  },
+  {
+   "id": "an5f1wkslh",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining strategy and objectives is EW per rule 8."
+  },
+  {
+   "id": "so9a2ryg3c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change through norms and institutions is CD."
+  },
+  {
+   "id": "snkq2fzg6e",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Reviewing a contract against needs or law is checking; could be PA."
+  },
+  {
+   "id": "aciqe7t4nw",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Ethical duty of withholding or disclosing; could be '-' as a habit or SP."
+  },
+  {
+   "id": "jnut7g5uci",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing written communication to known conventions; not particular-person relationship."
+  },
+  {
+   "id": "hcxk1prurk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on painting, papering and arranging materials in physical space."
+  },
+  {
+   "id": "opqo30ewyl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on packaging with heat equipment on physical items."
+  },
+  {
+   "id": "v313jsqx2s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing promotional content with known platform tools; marketing to method."
+  },
+  {
+   "id": "e4v06p95c7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Planning to known risk method; could be EW or MS. PA by default."
+  },
+  {
+   "id": "bzumolh62w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building an interface to known design methods and rules."
+  },
+  {
+   "id": "r7lpnxmxrl",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Preparing records to set method; also reviewing them, which is checking."
+  },
+  {
+   "id": "y5z1tl7euy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing ads to known methods and platform tools."
+  },
+  {
+   "id": "yj7kld6kci",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on servicing and repair of vehicles."
+  },
+  {
+   "id": "vvrl1yaqdd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Calculation from activity data and factors to a known method."
+  },
+  {
+   "id": "zkolcng2pi",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles and refrigeration equipment to move goods."
+  },
+  {
+   "id": "db9b71y3ro",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing documents with known software tools."
+  },
+  {
+   "id": "xf09syrc3y",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Identifying and controlling threats; method-based, though could be MS or EW."
+  },
+  {
+   "id": "nwq0qkktaq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code to known secure-coding rules."
+  },
+  {
+   "id": "k4il6d3l0u",
+   "facet": "MS",
+   "facet2": "CD",
+   "conf": "L",
+   "note": "Ensuring adherence is checking; also works through organisational policy."
+  },
+  {
+   "id": "y6nnymqmh6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Driving a vehicle underground; operating equipment."
+  },
+  {
+   "id": "fzmto408su",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using a software tool to summarise data; spreadsheet work is PA."
+  },
+  {
+   "id": "kbm35o1ym2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods and tools."
+  },
+  {
+   "id": "joezeqt05u",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Martial art is bodily practice; definition is thin."
+  },
+  {
+   "id": "ogt8lrbjfc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Publishing and versioning APIs with known tools; monitoring is minor."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.3,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0298038
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

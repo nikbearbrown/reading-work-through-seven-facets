@@ -1,0 +1,199 @@
+{
+ "batch": 11,
+ "codes": [
+  {
+   "id": "axe7jcxa6b",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Care and emotional support for particular patients and families."
+  },
+  {
+   "id": "gdfpw7vyrc",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Overseeing and evaluating suppliers is checking; selecting could also mean CD or EW. Not settled."
+  },
+  {
+   "id": "bh53jfisdj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Finding candidates to a known method; approaching them is transactional, not a relationship."
+  },
+  {
+   "id": "ht2wlmar11",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on the body: placing and running an IV line."
+  },
+  {
+   "id": "o6zctkbed3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Disputed-payment handling reads as procedural; no trust named. Mediation reading would make it SP."
+  },
+  {
+   "id": "v716ee80n4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building interactive sites with known design and web methods."
+  },
+  {
+   "id": "jr2nlrschs",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing parallel software to known programming methods."
+  },
+  {
+   "id": "djno840jsm",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating equipment to lift and move loads."
+  },
+  {
+   "id": "ya453qelec",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Checking shipments for damage and conformity is inspection."
+  },
+  {
+   "id": "axnlkb7htl",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular people; definition names no hands-on sailing by the instructor."
+  },
+  {
+   "id": "u3kq2ln0y0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing prescriptions in software to a set procedure; clinical field doesn't change the act."
+  },
+  {
+   "id": "zd8butfvut",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapy and training for particular people with hearing loss."
+  },
+  {
+   "id": "fxyswjz96r",
+   "facet": "SP",
+   "facet2": "CC",
+   "conf": "M",
+   "note": "Treatment of particular patients; assessing their difficulties is diagnosis, a distinct second capacity."
+  },
+  {
+   "id": "be8z2gkvxc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual content using known design methods."
+  },
+  {
+   "id": "ewf1nb7uzl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical procedure placing a needle in the body under imaging guidance."
+  },
+  {
+   "id": "povysqyg4w",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on teeth."
+  },
+  {
+   "id": "bxl9tjsu5g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Sorting and routing mail to set rules; physical handling is minor."
+  },
+  {
+   "id": "seeljv809d",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Guidance helping particular people make career choices, close to counselling."
+  },
+  {
+   "id": "m0skxwolr3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using software and auction tools to a known method."
+  },
+  {
+   "id": "oozzdioit7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis that names no cause, experiment or counterfactual."
+  },
+  {
+   "id": "mkkre3uwga",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on airway procedure on a patient."
+  },
+  {
+   "id": "jjtseh98ty",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical processing of plant material with solvent or CO2 equipment."
+  },
+  {
+   "id": "d585rvfjpc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Interface design using known responsive methods."
+  },
+  {
+   "id": "gk4ii6y37r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Machining parts with tools and lathes."
+  },
+  {
+   "id": "tc9h7860sa",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on joining of physical cables."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 24.7,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.07465559999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

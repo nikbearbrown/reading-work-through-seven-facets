@@ -1,0 +1,199 @@
+{
+ "batch": 13,
+ "codes": [
+  {
+   "id": "u2jkowkfye",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating content between languages is producing/translating to known method; rule 1."
+  },
+  {
+   "id": "qq7az5jyor",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Arranging bookings, itineraries, visas is transactional service to known procedures, not a particular relationship."
+  },
+  {
+   "id": "cvw7k70io9",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change of shared values and behaviours; institutional work."
+  },
+  {
+   "id": "x352fxyh45",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Risk identification and control to known frameworks; could be MS, but no checking act named."
+  },
+  {
+   "id": "uvzu3z28qp",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Motivational trait naming no act."
+  },
+  {
+   "id": "r8kn0vxljj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Building game rules and systems; design/production to known craft."
+  },
+  {
+   "id": "bc9knehyg2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning, shooting, editing programmes: production to known methods; camera work not central."
+  },
+  {
+   "id": "l507rs9zfn",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical fastening of cargo on vehicles."
+  },
+  {
+   "id": "ao8aj57ya9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing maps by known cartographic conventions; building to method."
+  },
+  {
+   "id": "i2hmsmvh4a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Studying learner characteristics to fit instruction; analysis to method, not a particular relationship."
+  },
+  {
+   "id": "lwi6xz3o2t",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical treatment through guided movement; therapeutic relationship not named."
+  },
+  {
+   "id": "hi05l4ukjq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on pouring and trimming of physical materials."
+  },
+  {
+   "id": "sul2js0p68",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Digital editing to known methods and tools."
+  },
+  {
+   "id": "jq9pnw9x8r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Planning and applying controls to known methods; not checking or causal; could be MS."
+  },
+  {
+   "id": "ie3ky4o9l0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data cleaning and reshaping to known methods; rule 6 data work is PA."
+  },
+  {
+   "id": "su5wnn7gne",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating equipment; setting up and running machines."
+  },
+  {
+   "id": "zbpnwo0rf3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing layouts and artwork to known craft methods."
+  },
+  {
+   "id": "l39uixm3x0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Advising clients is service; no ongoing trust named, though could be SP."
+  },
+  {
+   "id": "amuzox4pgm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Encoding data visually to known conventions."
+  },
+  {
+   "id": "varb8cbvw3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Running a farm business mixes planning, finances, labour; no single other act named; default PA."
+  },
+  {
+   "id": "r4rp67mbb0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing media content to known methods, idea to product."
+  },
+  {
+   "id": "w0dzpselbw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Collecting, validating, storing readings to set procedure; validation routine, not oversight."
+  },
+  {
+   "id": "bzu9711vdy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and organising catalogue content to known method."
+  },
+  {
+   "id": "n97b7f7wad",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Researching and writing a report to a regulatory template; assessment to method."
+  },
+  {
+   "id": "gy9xxt2ynh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using algorithms and code to generate designs; building with tools."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.9,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0300618
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "batch": 3,
+ "codes": [
+  {
+   "id": "u9lvovjv7p",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Generating and testing new ideas; no other facet named. Could be MS (framing), but PA by default."
+  },
+  {
+   "id": "alkq3wmgp5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using software and scripts to run finance tasks to known methods."
+  },
+  {
+   "id": "kut5s14k79",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork toward a shared goal: CD at medium confidence per rule 7."
+  },
+  {
+   "id": "jklg8c984x",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Monitoring for signs of injury and warning surgeon is watching for anomalies; also equipment/sensor use."
+  },
+  {
+   "id": "syt4e7l62v",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapeutic work supporting particular people's emotional health; relationship carries the work."
+  },
+  {
+   "id": "mlkbn5wox3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical emergency procedure on a body."
+  },
+  {
+   "id": "roimjkavj1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing and maintaining documents to a known method."
+  },
+  {
+   "id": "oz39xhtj91",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Defining a brand promise is setting direction; could be PA marketing method. Best call EW."
+  },
+  {
+   "id": "q30r29eun4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on tissue with needle and thread."
+  },
+  {
+   "id": "q6he1cwe1i",
+   "facet": "ES",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Hands-on rehabilitation of the body; ongoing therapeutic relationship with patients."
+  },
+  {
+   "id": "jc0wllogrr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying a known assessment procedure to data; clinical procedure is PA per rule 1."
+  },
+  {
+   "id": "g32rgj6uc5",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A tendency or trait; no distinct act named."
+  },
+  {
+   "id": "ipfsxmf9ys",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Selecting, organising and presenting material: building to a known method."
+  },
+  {
+   "id": "o0bkdduxor",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing copy with known tools."
+  },
+  {
+   "id": "cv3d24xm4v",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Care for grieving particular people."
+  },
+  {
+   "id": "l4yp5azrbp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting up and operating equipment."
+  },
+  {
+   "id": "xramob4558",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying a short validated tool to a known method."
+  },
+  {
+   "id": "rqhxwxpej4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing written interface text to known conventions."
+  },
+  {
+   "id": "qrnkinzz01",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Designing movement sequences is building/creating; no other facet named, though body-based."
+  },
+  {
+   "id": "h6mztjfv7b",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Estimating cash flows is modelling to a known method; no cause or counterfactual named."
+  },
+  {
+   "id": "t8vokn2xgs",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing a document to a set format."
+  },
+  {
+   "id": "lmnl567ljy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Composing and arranging music is building to known methods; creative but no other facet named."
+  },
+  {
+   "id": "sday7dmv3r",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Creating and refining flavours to known methods; taste is sensory work."
+  },
+  {
+   "id": "ihoes4l8q2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and operating software tools and systems."
+  },
+  {
+   "id": "jwu8ona3vz",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Institutional outreach and admissions work; transactional, not particular-person relationship, so CD."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.6,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.029995799999999996
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

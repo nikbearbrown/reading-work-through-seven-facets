@@ -1,0 +1,199 @@
+{
+ "batch": 21,
+ "codes": [
+  {
+   "id": "gv5aomo77r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Finding position and steering a vessel at sea; operating vehicle on physical world. Could be PA method."
+  },
+  {
+   "id": "d46bq5u2my",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical clinical procedure on bodies."
+  },
+  {
+   "id": "bmmxhtlvs2",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Monitoring supplier quality is checking; setting requirements is method-based."
+  },
+  {
+   "id": "xq6qu2qcae",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on installation of cables and devices."
+  },
+  {
+   "id": "mli7805zvm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building digital rigs to a known method; not physical."
+  },
+  {
+   "id": "ycn2mm67g2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known tools and methods."
+  },
+  {
+   "id": "k2ayt41ale",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A trait: trust in oneself; names no act."
+  },
+  {
+   "id": "dvyts3is91",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Managing food service operations to known methods; could be CD, but no coordination across groups named."
+  },
+  {
+   "id": "ztbqyvr0s2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and running paid ads with platform tools; transactional method."
+  },
+  {
+   "id": "yw2egk4m94",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating and adapting to known conventions."
+  },
+  {
+   "id": "t4shhq3mff",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code in a known language and tool."
+  },
+  {
+   "id": "dtlvf3ey43",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known security tools and controls."
+  },
+  {
+   "id": "li5t3yuk17",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining long-term purpose and positioning is strategy, setting objectives."
+  },
+  {
+   "id": "ypam152p4c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work finding and defusing devices."
+  },
+  {
+   "id": "lpcilh3rqk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and overseeing dispatch to known process; logistics method."
+  },
+  {
+   "id": "f514s143d0",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Quality control through reviews and testing is checking."
+  },
+  {
+   "id": "isgys6o9f0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Typing input to a known method; speed and accuracy, no other facet."
+  },
+  {
+   "id": "z5kqswzgmy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on therapy on the body with exercises and biofeedback."
+  },
+  {
+   "id": "he4tfuedsk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical separation of materials with water."
+  },
+  {
+   "id": "e41wx7aie8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content to known platform methods."
+  },
+  {
+   "id": "n5ny10lu9r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure implanting on an animal."
+  },
+  {
+   "id": "jqwk9m8qss",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing, testing and building to regulatory method."
+  },
+  {
+   "id": "g0juzcckj3",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Polite behaviour is a habit; not clearly an act of any facet."
+  },
+  {
+   "id": "lvlyhbur7j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Running paid ads with platform tools."
+  },
+  {
+   "id": "prurki4ppc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code in a known language."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.0,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0291578
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

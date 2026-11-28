@@ -1,0 +1,199 @@
+{
+ "batch": 19,
+ "codes": [
+  {
+   "id": "s1czmc42wp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "f4pwxnygi1",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Inspecting system behaviour from evidence is checking and anomaly-watching; no cause-finding is named."
+  },
+  {
+   "id": "cwe2s6tnyg",
+   "facet": "ES",
+   "facet2": "SP",
+   "conf": "L",
+   "note": "Mostly hands-on clinical care; care counts as SP, but newborns limit trust. Rules don't settle this."
+  },
+  {
+   "id": "j1u1gihs5z",
+   "facet": "PA",
+   "facet2": "SP",
+   "conf": "L",
+   "note": "Assessment uses standard measures; interviews involve a particular person; no cause named, so not CC."
+  },
+  {
+   "id": "akpvn12n13",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "An organisation-wide HR function working through institutional processes."
+  },
+  {
+   "id": "ybsy8ezsaf",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Workplace conduct trait; names no distinct act."
+  },
+  {
+   "id": "a3xx71mj8w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Systematic extraction and analysis of information using a known method."
+  },
+  {
+   "id": "b2h7n09yjc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing machine instructions in a known code."
+  },
+  {
+   "id": "eoa2dv3h9x",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on a body using equipment."
+  },
+  {
+   "id": "ukkzhjgb9c",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known frameworks."
+  },
+  {
+   "id": "oh9hoamuts",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Carrying out a step of an established care process."
+  },
+  {
+   "id": "scnorb90o8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and using specific cloud tools."
+  },
+  {
+   "id": "qp9g31370v",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on vehicle maintenance with equipment."
+  },
+  {
+   "id": "jd46qygwob",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical lifting and handling equipment with patients."
+  },
+  {
+   "id": "gz3ybd6jjz",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counselling particular students."
+  },
+  {
+   "id": "tf0qfj7tkw",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Audits and inspections to check supplier quality."
+  },
+  {
+   "id": "wtalx4mqbo",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on materials."
+  },
+  {
+   "id": "fcn0sg2ytx",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Designing to known engineering methods; also operating physical equipment."
+  },
+  {
+   "id": "kf00e1n2od",
+   "facet": "EW",
+   "facet2": "PA",
+   "conf": "L",
+   "note": "Weighs ESG values against return; could be routine method. Rules unclear."
+  },
+  {
+   "id": "i71ujs2p1s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Scheduling and forecasting to known methods."
+  },
+  {
+   "id": "j6lwkq5kwl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing to known requirements and engineering methods."
+  },
+  {
+   "id": "pdqd1zdbm6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "k4stuct7vk",
+   "facet": "MS",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Spotting fraud means watching for anomalies; setting up controls applies known methods."
+  },
+  {
+   "id": "jh0k0hbu0d",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular patients and families."
+  },
+  {
+   "id": "k0358zebce",
+   "facet": "EW",
+   "facet2": "PA",
+   "conf": "L",
+   "note": "Setting goals and deciding what to teach; could be routine design. Rules unclear."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 23.5,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0850436
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

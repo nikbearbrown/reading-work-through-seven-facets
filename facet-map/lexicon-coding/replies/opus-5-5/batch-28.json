@@ -1,0 +1,199 @@
+{
+ "batch": 28,
+ "codes": [
+  {
+   "id": "q57gehopyn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Guiding newcomers through set steps; no named trust or ongoing relationship, so not SP. Judgement call."
+  },
+  {
+   "id": "q457alm8re",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Coaching particular clients through behaviour change via ongoing supportive conversations."
+  },
+  {
+   "id": "psgmej2f93",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Identifying and controlling risks is close to watching for problems; could be PA. Unsettled."
+  },
+  {
+   "id": "z37uxoynx1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known optimisation techniques to queries; no cause-finding named."
+  },
+  {
+   "id": "irydpvx389",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Technical building to known methods; definition very brief."
+  },
+  {
+   "id": "ev74bf3h3g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Classifying records against a known coding scheme."
+  },
+  {
+   "id": "tqx9jexzw3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional advice and sales using product knowledge; no trust or relationship named."
+  },
+  {
+   "id": "bshzmdl45a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building with known cloud tools and services."
+  },
+  {
+   "id": "wpao4gtt54",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Format conversion using known tools."
+  },
+  {
+   "id": "zph9nlj4oh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Clinical assessment using standard interviews and screening tools; known procedure."
+  },
+  {
+   "id": "k13xxdj722",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing or reading technical drawings to known conventions."
+  },
+  {
+   "id": "s3rphwj2ud",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Handling requests by applying privacy rules; procedural."
+  },
+  {
+   "id": "hgakunv2dr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Technical drawing to known garment conventions."
+  },
+  {
+   "id": "shmkvde2bg",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising data with a known software tool."
+  },
+  {
+   "id": "yeo5zlg9b0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Gap analysis to a known method for planning training."
+  },
+  {
+   "id": "drtx3fyceq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Administrative summoning and scheduling under court rules."
+  },
+  {
+   "id": "nqclhy4oqs",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on welding with equipment in physical conditions."
+  },
+  {
+   "id": "ivzzs4ifm2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known legal rules to contract terms."
+  },
+  {
+   "id": "c4tsd6o757",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical shaping of material."
+  },
+  {
+   "id": "uqjw14p9ev",
+   "facet": "ES",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Close protection needs physical presence; security planning is a distinct method-based capacity."
+  },
+  {
+   "id": "nqjrl8n88z",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Checking whether a machine's outcomes and boundaries are right."
+  },
+  {
+   "id": "p08u5bg76s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Market data analysis; no cause or counterfactual named."
+  },
+  {
+   "id": "p8qmykc9gw",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Conformance and performance testing is verification/quality control."
+  },
+  {
+   "id": "yaztpt8bej",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing and maintaining device configurations with known tools."
+  },
+  {
+   "id": "ajeetx04pv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Collecting and analysing threat information; analysis to known methods."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 22.5,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0782036
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "batch": 19,
+ "codes": [
+  {
+   "id": "s1czmc42wp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "f4pwxnygi1",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Inspecting system behavior from logs and traces; checking/anomaly-watching, though could be PA tooling."
+  },
+  {
+   "id": "cwe2s6tnyg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on nursing procedures on critically ill newborns; no named ongoing relationship."
+  },
+  {
+   "id": "j1u1gihs5z",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Clinical evaluation using interviews and standard measures: known-method application."
+  },
+  {
+   "id": "akpvn12n13",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Organisational HR function working through institutional systems."
+  },
+  {
+   "id": "ybsy8ezsaf",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Conduct trait or habit; names no distinct act."
+  },
+  {
+   "id": "a3xx71mj8w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Systematic extraction and analysis to a known method."
+  },
+  {
+   "id": "b2h7n09yjc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing G-code to a known method; building to rules."
+  },
+  {
+   "id": "eoa2dv3h9x",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on clinical procedure with IV line and equipment."
+  },
+  {
+   "id": "ukkzhjgb9c",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known tools and frameworks."
+  },
+  {
+   "id": "oh9hoamuts",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Carrying out a planned step of a standard care process; could be SP, no relationship named."
+  },
+  {
+   "id": "scnorb90o8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using known cloud tools to store and process data."
+  },
+  {
+   "id": "qp9g31370v",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on work on wheels and vehicles."
+  },
+  {
+   "id": "jd46qygwob",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical lifting and moving of patients with equipment."
+  },
+  {
+   "id": "gz3ybd6jjz",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counselling particular students on development."
+  },
+  {
+   "id": "tf0qfj7tkw",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Audits, inspections and quality control of supplier parts: checking."
+  },
+  {
+   "id": "wtalx4mqbo",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical wrapping of goods."
+  },
+  {
+   "id": "fcn0sg2ytx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing and operating cooling systems with known engineering methods and tools."
+  },
+  {
+   "id": "kf00e1n2od",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Weighing ESG values against financial return in portfolio decisions."
+  },
+  {
+   "id": "i71ujs2p1s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known scheduling and forecasting methods to match staffing to demand."
+  },
+  {
+   "id": "j6lwkq5kwl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to known requirements and engineering methods."
+  },
+  {
+   "id": "pdqd1zdbm6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on suturing procedure on a body."
+  },
+  {
+   "id": "k4stuct7vk",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Controls plus spotting anomalous transactions: watching for anomalies."
+  },
+  {
+   "id": "jh0k0hbu0d",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular patients and families; relationship implied but not named."
+  },
+  {
+   "id": "k0358zebce",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Structuring courses to known pedagogic method; could be EW (deciding what is worth teaching)."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 19.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0402558
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

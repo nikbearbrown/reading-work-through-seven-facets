@@ -1,0 +1,199 @@
+{
+ "batch": 1,
+ "codes": [
+  {
+   "id": "v3cuopv3ef",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Searching records and databases with known methods; no cause, check or relationship named."
+  },
+  {
+   "id": "b06yv9nln6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Handling and navigating a vessel at sea is operating a vehicle physically."
+  },
+  {
+   "id": "pzftsisr6a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing images and walkthroughs with known tools and methods."
+  },
+  {
+   "id": "voxmwb8ban",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known technologies to a known method."
+  },
+  {
+   "id": "w49tfjhjw9",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Centres on checking claims before deciding; routine adjudication, not high-stakes ownership."
+  },
+  {
+   "id": "islil7fue7",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Checking text for errors is verification under rule 5."
+  },
+  {
+   "id": "z9o1drq4m4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Choosing and specifying materials within design practice applies domain knowledge."
+  },
+  {
+   "id": "humax3ssc0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional advising and screening; no trust or ongoing relationship named."
+  },
+  {
+   "id": "s36txc7rzo",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physically removing or treating plants on land; hands-on work on materials."
+  },
+  {
+   "id": "e61znnqfwb",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Configuring and patching devices is known method; monitoring adds anomaly watching."
+  },
+  {
+   "id": "awiyv5ych6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Cutting, fitting and sealing glass is hands-on physical work."
+  },
+  {
+   "id": "gxe2qfkmua",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Creating and managing identity applies known marketing methods; no other facet's act named."
+  },
+  {
+   "id": "yzx7utgq81",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known rules of writing."
+  },
+  {
+   "id": "swoghz2nu2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Fitting and repairing trim is hands-on physical work."
+  },
+  {
+   "id": "nxgs7upiiv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Interpreting map symbols and scale by known conventions."
+  },
+  {
+   "id": "my2u4mc16o",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A quality of cleverness; names no specific act a facet carries."
+  },
+  {
+   "id": "eu7pzt8yc7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Arranging documents to set templates and standards."
+  },
+  {
+   "id": "bkbalm9r73",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and publishing content to known practice; reviewing too vague for MS."
+  },
+  {
+   "id": "mt0t611gxy",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Teaching and mentoring particular people one to one or in small groups."
+  },
+  {
+   "id": "njlcvlg504",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Distinguishing intervention and causal explanation is causal reasoning itself."
+  },
+  {
+   "id": "w1aq63na2m",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Observability is watching systems for anomalies across layers."
+  },
+  {
+   "id": "ax65pgi63u",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Preparing regulatory documentation to required formats; field does not change the act."
+  },
+  {
+   "id": "tmqozvht84",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Specifying structures to engineering requirements applies known methods."
+  },
+  {
+   "id": "q7krwm5s5q",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Putting changes in place in work processes reads as organisational change; could be PA."
+  },
+  {
+   "id": "s8e0grtfer",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing app experience by known design methods; no other facet's act named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 20.6,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.081452
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

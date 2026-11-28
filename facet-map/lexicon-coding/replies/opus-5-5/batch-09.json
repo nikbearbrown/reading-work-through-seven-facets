@@ -1,0 +1,199 @@
+{
+ "batch": 9,
+ "codes": [
+  {
+   "id": "tmgks8isxz",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Caring for and teaching particular young children; the relationship carries the work."
+  },
+  {
+   "id": "ag3vzgxdjd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design that combines known instructional and UX methods; the definition names no other act."
+  },
+  {
+   "id": "n5hfz8pq8g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional negotiation is not SP under rule 4; no other facet's act is named. Guide doesn't settle it."
+  },
+  {
+   "id": "vzdpk860cj",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapy for particular people; the named interventions are established methods, so confidence is medium."
+  },
+  {
+   "id": "s14nnt0n9p",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Mounting and adjusting a mould in a machine is hands-on equipment work."
+  },
+  {
+   "id": "qrqmsx9knd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning space, equipment and services to known methods; coding the act, not the field."
+  },
+  {
+   "id": "kdr2xylcht",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis with known tools; no cause or experiment is named."
+  },
+  {
+   "id": "vd34jqks0j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Setting up and supporting IT systems by known procedures."
+  },
+  {
+   "id": "pz26rmdqty",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Turning spoken words into text, or the reverse: a known production method."
+  },
+  {
+   "id": "bbgdn40n5c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on processing of grapes, juice and wine; a physical procedure on materials."
+  },
+  {
+   "id": "pqt2ajoqzd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Matching resumes to set requirements is classification, not checking whether work is right."
+  },
+  {
+   "id": "od5cjk5y0z",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Driving vehicles is ES under rule 3."
+  },
+  {
+   "id": "rd9kj3ke0r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical procedure on the body."
+  },
+  {
+   "id": "dm8qwd9j0u",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Audits codes for accuracy and compliance: checking is MS."
+  },
+  {
+   "id": "z3cpi1yc3f",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on welding of materials."
+  },
+  {
+   "id": "rwmcsu5aze",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "The definition names building and keeping ongoing relationships with particular journalists."
+  },
+  {
+   "id": "q9sf1w77ej",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Acting on values about inclusion and rights; CD (norms) is also plausible. Guide doesn't settle it."
+  },
+  {
+   "id": "vh41ol2rut",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Engineering calculation done to established methods."
+  },
+  {
+   "id": "qyidg7zbc0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing news reports within a domain."
+  },
+  {
+   "id": "qg4095ukub",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known technologies."
+  },
+  {
+   "id": "n43rtz8a5l",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Making sure systems meet standards is verification; the governance side is not clearly named as a second act."
+  },
+  {
+   "id": "dob6za2tys",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Mapping data to find patterns; no cause or counterfactual is named."
+  },
+  {
+   "id": "x9n3rqkopo",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Supporting students' personal growth; this is institutional student-affairs work, so confidence is medium."
+  },
+  {
+   "id": "bq1135r6rn",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Examining controls to judge whether they work: an audit is MS."
+  },
+  {
+   "id": "gjzaap79p3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on installation work."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 21.8,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0774156
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

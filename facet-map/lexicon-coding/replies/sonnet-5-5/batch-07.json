@@ -1,0 +1,199 @@
+{
+ "batch": 7,
+ "codes": [
+  {
+   "id": "canygbhhr1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing content and ads to known marketing methods; not a trust relationship with particular people."
+  },
+  {
+   "id": "x548j4bk91",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Physical presence guiding guests; transactional service so not SP. Could be PA; best call ES."
+  },
+  {
+   "id": "it7tqv4mdp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning interactions to a known method; could be EW strategy, but it's channel planning."
+  },
+  {
+   "id": "p1mepec0j1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing records to a set method; not checking."
+  },
+  {
+   "id": "e23xcwkh9v",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Audit and inspection against rules to find hazards: checking."
+  },
+  {
+   "id": "dtn6n5nztb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting up and running scheduler tools to known method."
+  },
+  {
+   "id": "h9x8yk1sy1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on clinical procedure on bodies, administering drugs; monitoring is part but procedural."
+  },
+  {
+   "id": "yrn0spxwt7",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Using senses in the field on the physical world, watching and recording animals."
+  },
+  {
+   "id": "vt6xft6d62",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on structures, operating equipment."
+  },
+  {
+   "id": "ubbks6pmjn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering a system with known tools and rules."
+  },
+  {
+   "id": "jdzffpay1e",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on work on the body's tissue."
+  },
+  {
+   "id": "b3xoj87ea0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Configuring and operating systems; knowing tools and rules."
+  },
+  {
+   "id": "y80oj040jw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Logging and numbering items to a set procedure."
+  },
+  {
+   "id": "e7ikkvaim5",
+   "facet": "EW",
+   "facet2": "CD",
+   "conf": "M",
+   "note": "Setting product vision and strategy; also leading people across teams."
+  },
+  {
+   "id": "mo6witleai",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on arranging of food materials; visual craft by hand."
+  },
+  {
+   "id": "dv3hmet76q",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing and building layouts to known design rules."
+  },
+  {
+   "id": "z4lqfruwis",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating a patient's care across providers and services; institutional coordination."
+  },
+  {
+   "id": "m3082r7eyv",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Training and therapy for particular people with vision loss; teaching/coaching."
+  },
+  {
+   "id": "paspq84cye",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Choosing dishes by known criteria; applying domain knowledge."
+  },
+  {
+   "id": "rm2id4spt5",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork is CD at medium confidence."
+  },
+  {
+   "id": "z9ekven1de",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Long-term sourcing strategy aligned to goals; could be PA as a known method."
+  },
+  {
+   "id": "ohwq8eavw4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods on a platform."
+  },
+  {
+   "id": "t23fp45nbc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating between languages; a known method, not a relationship."
+  },
+  {
+   "id": "h8992wzklv",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical assistance moving a patient; judging help needed is secondary."
+  },
+  {
+   "id": "zu90aejpyi",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing images from a model using known tools."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.3,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.029599800000000002
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

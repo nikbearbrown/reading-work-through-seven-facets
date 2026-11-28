@@ -6,14 +6,15 @@ employer name or coder note is written.
 
   python3 build_facet_map.py --pilot <listings-pilot> --joined <joined.jsonl> --lexicon <lexicon checkout>
 """
-import argparse, collections, csv, glob, json, os, re, sys
+import argparse, collections, csv, glob, json, os, re, subprocess, sys
 from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FACETS = {"PA": "Pattern & Association", "ES": "Embodied & Sensorimotor", "SP": "Social & Personal",
           "MS": "Metacognitive & Supervisory", "CC": "Causal & Counterfactual", "CD": "Collective & Distributed",
           "EW": "Existential & Wisdom", "NH": "No clean home"}
-VERSION = "0.1.0"
+VERSION = "0.2.0"
+CODERS = ("sonnet-5-5", "opus-5-5")  # blind concept coders (lexicon-coding/)
 
 # Phrases added after the cue screen, from the plain-language examples in the kit README (2026-11-27).
 EXTRA = {"CC": [r"\binvestigat(e|ing) why\b", r"\bwhy (the |a )?(failure|defect|fault|issue|problem|incident)s? (recurs?|occurs?|escapes?|happens?)"],
@@ -136,6 +137,9 @@ def main():
         e["evidence"]["snapshot_postings_matched"] = post_hits[e["id"]]
 
     today = date.today().isoformat()
+    lex_commit = subprocess.run(["git", "-C", a.lexicon, "rev-parse", "--short=8", "HEAD"], capture_output=True, text=True).stdout.strip() or "unknown"
+    merged = os.path.join(HERE, "lexicon-coding", "merged.tsv")
+    coded = {r["id"]: r for r in csv.DictReader(open(merged), delimiter="\t")} if os.path.exists(merged) else {}
     meta = {"name": "Irreducibly Human facet map: posting phrases", "version": VERSION, "built": today,
             "licence": "CC BY 4.0 (data); patterns and scripts MIT", "facets": FACETS,
             "how_a_line_is_mapped": [
@@ -188,12 +192,21 @@ def main():
                 rec = {"facet": "PA", "candidates": [], "basis": "coder guide rule 6: a vendor or course certification is KNOW + PA"}
         elif kind in KIND_PA:
             rec = {"facet": "PA", "candidates": [], "basis": f"coder guide: knowing a {kind.replace('-', ' ')} is Pattern & Association"}
+        elif d["id"] in coded:
+            x = coded[d["id"]]
+            if x["decision"].startswith("contested:"):
+                rec = {"facet": "contested", "candidates": x["decision"].split(":", 1)[1].split("|"),
+                       "basis": f"blind coding: the two coders disagree ({CODERS[0]} {x[CODERS[0]]}, {CODERS[1]} {x[CODERS[1]]})"}
+            else:
+                rec = {"facet": x["decision"], "candidates": [], "basis": f"blind coding: {CODERS[0]} and {CODERS[1]} agree (concept guide v1)"}
         else:
             rec = {"facet": None, "candidates": [], "basis": "not yet mapped: needs independent coding"}
         lex.append({"id": d["id"], "preferred_name": d.get("preferred_name"), "kind": kind, "onet_element": elem, **rec})
     cnt = collections.Counter((r["kind"], r["facet"]) for r in lex)
     json.dump({"name": "Irreducibly Human facet map: lexicon layer", "version": VERSION, "built": today,
                "source": "Irreducibly Human Work Lexicon, https://github.com/nikbearbrown/irreducibly-human-work-lexicon",
+               "lexicon_commit": lex_commit,
+               "note": "facet '-' means the coders agreed the concept names no act a facet carries; 'contested' lists both coders' facets",
                "attribution": onet["attribution"], "entries": lex}, open(os.path.join(HERE, "lexicon-facets.json"), "w"), indent=1, ensure_ascii=False)
 
     # Summary for the README and the paper.
@@ -207,10 +220,10 @@ def main():
             "Postings by number of facets other than Pattern & Association found by phrases:", "",
             "| Facets | Postings | Share |", "|---|---|---|"]
     out += [f"| {k} | {kdist[k]:,} | {kdist[k] / n_post:.1%} |" for k in sorted(kdist)]
-    out += ["", "## Lexicon layer", "", "| Kind | Entries | PA | ES | SP | MS | CC | CD | EW | NH | Contested | Not yet mapped |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    out += ["", f"## Lexicon layer (lexicon commit {lex_commit})", "", "| Kind | Entries | PA | ES | SP | MS | CC | CD | EW | NH | No facet | Contested | Not yet mapped |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for kind in sorted({r["kind"] for r in lex}, key=lambda k: -sum(r["kind"] == k for r in lex)):
         rs = [r for r in lex if r["kind"] == kind]; c = collections.Counter(r["facet"] for r in rs)
-        out.append(f"| {kind} | {len(rs)} | " + " | ".join(str(c[f]) for f in ("PA", "ES", "SP", "MS", "CC", "CD", "EW", "NH")) + f" | {c['contested']} | {c[None]} |")
+        out.append(f"| {kind} | {len(rs)} | " + " | ".join(str(c[f]) for f in ("PA", "ES", "SP", "MS", "CC", "CD", "EW", "NH", "-")) + f" | {c['contested']} | {c[None]} |")
     open(os.path.join(HERE, "summary.md"), "w").write("\n".join(out) + "\n")
     print("\n".join(out))
 

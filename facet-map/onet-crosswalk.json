@@ -1,7 +1,7 @@
 {
  "name": "Irreducibly Human facet map: O*NET crosswalk",
- "version": "0.1.0",
- "built": "2026-11-27",
+ "version": "0.2.0",
+ "built": "2026-11-28",
  "attribution": "Element ids and names from the O*NET 30.2 database, USDOL/ETA, CC BY 4.0 (https://www.onetcenter.org/license_db.html). Facet assignments are this project's and are not endorsed by USDOL/ETA.",
  "abilities": [
   {

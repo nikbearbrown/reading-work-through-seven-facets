@@ -1,0 +1,199 @@
+{
+ "batch": 24,
+ "codes": [
+  {
+   "id": "nohrtfqkb7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying a known evaluation framework to company data; analysis to method, not weighing values."
+  },
+  {
+   "id": "d7urfz2hhb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing and executing documented test plans to a set method; producing tests is PA, not checking."
+  },
+  {
+   "id": "fyins3tz6o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Statistical modelling to known methods; no cause or counterfactual named."
+  },
+  {
+   "id": "n753kuxhfv",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical moving and securing of freight."
+  },
+  {
+   "id": "s5x2ee25w1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on instrument handling and patient preparation during surgery."
+  },
+  {
+   "id": "n8ihj4als1",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Working with outside organisations to keep support; stakeholder alignment is institutional work."
+  },
+  {
+   "id": "xiupcoba2m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building to known technical method and tool rules."
+  },
+  {
+   "id": "x5fnpmr8pm",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Establishing the facts of what happened is reconstruction; deciding resolution is secondary."
+  },
+  {
+   "id": "chya8hfm4m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing visual designs to known craft methods and tools."
+  },
+  {
+   "id": "ysg81p4vz1",
+   "facet": "CD",
+   "facet2": "SP",
+   "conf": "L",
+   "note": "Guiding team direction is CD; mentoring others is a distinct coaching capacity. Guide does not settle."
+  },
+  {
+   "id": "e2co6cr2s0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Risk assessment and control to known frameworks; could be MS or CD. Best call PA."
+  },
+  {
+   "id": "qpdq0k0dbj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building web elements to known methods and tools."
+  },
+  {
+   "id": "tz7ipk5s96",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork is CD at medium confidence per rule 7."
+  },
+  {
+   "id": "foom4y38p0",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Definition is vague; observability means monitoring machine behavior for anomalies, so MS."
+  },
+  {
+   "id": "dcu238b2o0",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Inspection is checking (MS); hands-on examination of vehicle is a physical act too."
+  },
+  {
+   "id": "bdzgbz9dry",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Recruiting and assessing candidates to known method; transactional on behalf of client, not named trust."
+  },
+  {
+   "id": "benjtuhjh1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales is not SP; product knowledge applied."
+  },
+  {
+   "id": "s9b2klic4m",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work cutting meat with tools."
+  },
+  {
+   "id": "mgqa6kj100",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising progress to a set report format."
+  },
+  {
+   "id": "f1qxsirpfn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing and publishing content and reports to known tools; replies are transactional."
+  },
+  {
+   "id": "pxvhwldzm8",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Structured non-coercive questioning of particular people to build accounts; rapport carries it, though not ongoing."
+  },
+  {
+   "id": "jt5tote9cr",
+   "facet": "SP",
+   "facet2": "CD",
+   "conf": "L",
+   "note": "Leading team and coaching staff names coaching; team management is also CD."
+  },
+  {
+   "id": "leu6zjs1w7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reconstructing how an event happened from evidence."
+  },
+  {
+   "id": "c6mr2nxzm3",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Working out what causes a problem is root-cause work."
+  },
+  {
+   "id": "zko5ukvqdy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on patient's body: drawing blood."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 14.0,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0309458
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

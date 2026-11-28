@@ -1,0 +1,199 @@
+{
+ "batch": 26,
+ "codes": [
+  {
+   "id": "ul70j17833",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a vessel; hands-on equipment/vehicle control."
+  },
+  {
+   "id": "dwli80bqlh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Administering and monitoring systems to known methods; monitoring is routine, not checking-focused."
+  },
+  {
+   "id": "im4b8pvk0p",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining long-term strategy; strategy is EW under rule 8."
+  },
+  {
+   "id": "bnylef8og4",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating a particular patient's physical, emotional needs for care; could be PA clinical procedure."
+  },
+  {
+   "id": "gejo2dg8b2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Legal drafting to known method; rule 1."
+  },
+  {
+   "id": "mgli64p2b6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to known accessibility standards; building to method."
+  },
+  {
+   "id": "ocy9gvs6bk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building programs to known method."
+  },
+  {
+   "id": "v2lrywem7h",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure on a body."
+  },
+  {
+   "id": "ww0gm8s6qt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and organising data to known schemas and methods."
+  },
+  {
+   "id": "pjgqggil05",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing persuasive text to known conventions."
+  },
+  {
+   "id": "wvu9e4r2lk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing layouts to design conventions."
+  },
+  {
+   "id": "l0jwqadljy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on construction with wood materials."
+  },
+  {
+   "id": "xq9g4ouati",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional sales, no trust relationship named; rule 4 excludes SP. Negotiation not clearly another facet."
+  },
+  {
+   "id": "zq3dwmyih3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing documents to a known format."
+  },
+  {
+   "id": "aa2ix4mtc5",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Reading and conveying meaning with people; no particular relationship named, but closest to interpersonal."
+  },
+  {
+   "id": "zva5cuwjey",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis with tools; no cause or counterfactual named (rule 6)."
+  },
+  {
+   "id": "nvodwxcih5",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on work on building materials."
+  },
+  {
+   "id": "wbm3a667jj",
+   "facet": "CC",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Diagnosing faults is CC; hands-on repair of machines is ES."
+  },
+  {
+   "id": "zuku9j3qd4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical containment procedures on materials; could be PA protocol."
+  },
+  {
+   "id": "z65i1huof4",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Organisational/community planning across groups for shocks; could be EW."
+  },
+  {
+   "id": "ctuf7ymnjc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Engineering to known methods and domain knowledge."
+  },
+  {
+   "id": "d8opmi1fio",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Finding cause of a departure; root-cause work."
+  },
+  {
+   "id": "isam351nfh",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on a body."
+  },
+  {
+   "id": "zhx1j34swl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building connections between systems to known methods."
+  },
+  {
+   "id": "cezarn1svy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on work on physical materials."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 9.9,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.029607800000000004
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

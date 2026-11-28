@@ -1,6 +1,6 @@
 # The facet map
 
-**Phrases and work concepts mapped to the seven Irreducibly Human facets, so that any job posting can be placed on the facets it shows.** A posting needs only one matching line to be placed on a facet. Every assignment names the phrase, or the rule, that made it. Version 0.1.0, built 2026-11-27.
+**Phrases and work concepts mapped to the seven Irreducibly Human facets, so that any job posting can be placed on the facets it shows.** A posting needs only one matching line to be placed on a facet. Every assignment names the phrase, or the rule, that made it. Version 0.2.0, built 2026-11-28.
 
 The map has three layers:
 
@@ -8,7 +8,8 @@ The map has three layers:
 |---|---|---|
 | [phrases.json](phrases.json) | Phrases in posting lines → facet. Each phrase is a case-insensitive regular expression with a plain-language gloss, its source, its status and its evidence. | 102 phrases |
 | [onet-crosswalk.json](onet-crosswalk.json) | O\*NET's 52 abilities, 35 skills and 33 knowledge areas → facet | 120 descriptors |
-| [lexicon-facets.json](lexicon-facets.json) | Every concept in the [Irreducibly Human Work Lexicon](https://github.com/nikbearbrown/irreducibly-human-work-lexicon) → facet, where a rule or the crosswalk settles it | 3,754 concepts, 3,051 mapped |
+| [lexicon-facets.json](lexicon-facets.json) | Every concept in the [Irreducibly Human Work Lexicon](https://github.com/nikbearbrown/irreducibly-human-work-lexicon) (commit `5a2b44df`) → facet, by crosswalk, rule or blind coding | 3,754 concepts: 3,685 with a facet, 12 with none, 57 contested |
+| [lexicon-coding/](lexicon-coding/README.md) | The blind coding of the 703 concepts no rule settled: frozen guide, prompts, both coders' codes and replies, agreement | 703 concepts, 2 coders |
 
 [summary.md](summary.md) has the counts. [map_facets.py](map_facets.py) applies the phrase layer to any posting.
 
@@ -62,13 +63,14 @@ Every concept records its `facet` and the `basis` for it:
 | **The author's proxies** among O\*NET skills | 11 skills: six Social & Personal (Social Perceptiveness, Coordination, Persuasion, Negotiation, Instructing, Service Orientation); four Metacognitive & Supervisory (Monitoring, Critical Thinking, Complex Problem Solving, Judgment and Decision Making); one Causal & Counterfactual (Systems Analysis). O\*NET measures performance, not the facet itself. |
 | **Proposed** (Claude Opus 5.5, 2026-11-27; to contest) | The other 24 O\*NET skills. For example: Troubleshooting is Causal & Counterfactual; Quality Control Analysis and Operations Monitoring are Metacognitive & Supervisory; Repairing is Embodied & Sensorimotor; Time Management has no clean home. |
 | **Coder-guide rules** | Knowledge areas, tools, platforms, libraries, languages, frameworks, standards and methods are Pattern & Association: knowing a domain or a tool. Professional licences (nursing, pharmacy, engineering, real estate, insurance) are Existential & Wisdom, as accountability markers (rule 6). Vendor and course certifications are Pattern & Association. Licences to drive or operate a vessel are Embodied & Sensorimotor. |
-| **Not yet mapped** | 688 lexicon skills and 15 non-O\*NET abilities. These need independent coding, as the posting lines had. |
+| **Blind coding** by Claude Sonnet 5.5 and Claude Opus 5.5 from a frozen [concept guide](lexicon-coding/CONCEPT-GUIDE.md) (2026-11-28) | The 688 lexicon skills and 15 non-O\*NET abilities that no rule settled. The coders agreed on 648 (92.2%, κ 0.88): 351 Pattern & Association, 141 Embodied & Sensorimotor, 41 Metacognitive & Supervisory, 37 Social & Personal, 32 Collective & Distributed, 18 Existential & Wisdom and 16 Causal & Counterfactual, with 12 naming no act. The other 55 are `contested`, with both coders' facets listed. See [agreement.md](lexicon-coding/agreement.md). |
 
 ## What it can't do yet
 
 - **Patterns don't read context.** "No human in the loop" was one reason a phrase had to be narrowed. Collaboration phrases fire on boilerplate, which is why Collective & Distributed reaches 80% of postings.
 - **Recall is low.** On the round-1 lines the phrases catch 27–75% of the lines coders gave each facet, depending on the facet and coder. A posting the map shows as Pattern & Association only may still show other facets to a reader.
 - **Most phrases are untested.** 82 of 102 matched fewer than two coded lines.
+- **The coded concepts rest on two Claude models** reading short definitions. Metacognitive & Supervisory is again where they split most (κ 0.69): Opus gave it to 86 concepts and Sonnet to 50.
 - **The concept rules are coarse.** "Knowing a domain is Pattern & Association" puts knowledge of psychology and of databases in the same place.
 
 ## Add or change a phrase

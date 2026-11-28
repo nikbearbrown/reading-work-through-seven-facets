@@ -1,0 +1,199 @@
+{
+ "batch": 18,
+ "codes": [
+  {
+   "id": "qq55sjjp3e",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Building and maintaining relationships with particular senior executives; trust and history carry the work."
+  },
+  {
+   "id": "a19c10mi46",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and running paid ads to known methods and tools."
+  },
+  {
+   "id": "shp7k2eln7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Maintaining records to a known procedure; accuracy is part, but the act is record production."
+  },
+  {
+   "id": "w1jmbwuvdp",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Running operations through staff and suppliers; coordination across groups. Could be PA; guide doesn't settle."
+  },
+  {
+   "id": "d5pgaqwsxl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Promotion and content to known marketing methods; no relationship or other act named."
+  },
+  {
+   "id": "yfwv4lzspx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Assessing risk and loss by known method; modelling, no cause or counterfactual named."
+  },
+  {
+   "id": "ce6c1rs0jk",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Temperament trait; names no act any facet carries."
+  },
+  {
+   "id": "gdzh66chlx",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Thorough checking that work is accurate and complete; checking is MS."
+  },
+  {
+   "id": "j8wsdvaon1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing a standard document summarising data to a known format."
+  },
+  {
+   "id": "b0q75im0ta",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing written scripts to known forms; creative but a building/writing act."
+  },
+  {
+   "id": "ty8an2d5rc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and supervising routes and schedules to known methods; operational planning."
+  },
+  {
+   "id": "gisypzf6gf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Generic conveying of information; nearest is PA (translating/producing). Guide doesn't settle."
+  },
+  {
+   "id": "t3qtfcj4cl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing and building secure systems to known methods and domain knowledge."
+  },
+  {
+   "id": "c2c1jv92du",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on the body."
+  },
+  {
+   "id": "ikmthn4x72",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Improving pages via testing to known methods; no cause or counterfactual named."
+  },
+  {
+   "id": "lbwvejax9o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Recording and relaying messages accurately; routine transactional task."
+  },
+  {
+   "id": "vnsmbans4v",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "First-line IT support by known procedure; transactional, no ongoing relationship named."
+  },
+  {
+   "id": "oqjr6z2wak",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying protocols and managing certificates and keys; tool and rule knowledge."
+  },
+  {
+   "id": "x5se053uo6",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating ambulances and services across groups; call-taking is secondary."
+  },
+  {
+   "id": "ur7un4m2hl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on growing and care of plants; physical work on materials."
+  },
+  {
+   "id": "ft7fc37o2d",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Building computer models to a known method; modelling is PA absent cause named."
+  },
+  {
+   "id": "s3n5ds6s5q",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Planning, monitoring and improving process steps; method-based, though monitoring could be MS."
+  },
+  {
+   "id": "d6c47g3ckz",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Auditing is checking accuracy and compliance."
+  },
+  {
+   "id": "hq2g370jgj",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Work-habit trait of initiative; names no specific act."
+  },
+  {
+   "id": "r24n38tdtv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Sorting and delivering mail by routine method; could involve walking but not central."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 13.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0306178
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

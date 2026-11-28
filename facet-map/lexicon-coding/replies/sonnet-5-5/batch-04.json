@@ -1,0 +1,199 @@
+{
+ "batch": 4,
+ "codes": [
+  {
+   "id": "lpt0v9ouhr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known financial controls to meet targets; no named decision-owning or causal act."
+  },
+  {
+   "id": "hheoc0urcl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Manual craft with the hands on a physical surface; could be read as PA production."
+  },
+  {
+   "id": "jpze7pqj3g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing digital images to a known method; digital, so not hands-on physical work."
+  },
+  {
+   "id": "ddvoxpkhp6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing and assembling documents to a known format."
+  },
+  {
+   "id": "tso1wtx8qe",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Cost data analysis and allocation by known accounting methods."
+  },
+  {
+   "id": "vivxc5g99i",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Identifying and measuring risk with known methods and domain knowledge."
+  },
+  {
+   "id": "p0rsziuazr",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cutting of physical material with tools."
+  },
+  {
+   "id": "fuaxn5v1v7",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Individualised help for particular learners; coaching/teaching a person."
+  },
+  {
+   "id": "hqymi9wcca",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating services into standard codes and preparing claims to a known method."
+  },
+  {
+   "id": "bt8p5jsa0c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Directing and coordinating forces across units; command decisions possible but coordination is the core."
+  },
+  {
+   "id": "ch3dy4qykj",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating powered tools on materials; hands-on."
+  },
+  {
+   "id": "p69ue6ggj9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reading and drawing to standard symbols; knowing a notation."
+  },
+  {
+   "id": "wg63b9wswc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Combining risk measures by known method; modelling, no cause or counterfactual named."
+  },
+  {
+   "id": "jrbj7k9am7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Investigating complaints to establish what happened; reconstructing events. Could be MS."
+  },
+  {
+   "id": "afgwin6zn7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to engineering methods and domain knowledge."
+  },
+  {
+   "id": "yzu8eoggb2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Generic use of channels; no particular relationship named. Best call PA, could be no facet."
+  },
+  {
+   "id": "k6v44yitma",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing interface designs using known tools and conventions."
+  },
+  {
+   "id": "hoqqec103u",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Presenting known information to groups; no particular relationship named. Could be ES for presence."
+  },
+  {
+   "id": "k5tlhu5agn",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on nursing care of newborn bodies; not a named ongoing relationship."
+  },
+  {
+   "id": "y8wzz8ajez",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Writing habit of economy; produces text, but borders on trait with no act."
+  },
+  {
+   "id": "inav67iamu",
+   "facet": "PA",
+   "facet2": "CC",
+   "conf": "L",
+   "note": "Period comparison is analysis (PA); investigating and explaining changes edges toward causes."
+  },
+  {
+   "id": "ud1kx8zgr6",
+   "facet": "PA",
+   "facet2": "CC",
+   "conf": "L",
+   "note": "Budget comparison is analysis (PA); explaining differences edges toward causes."
+  },
+  {
+   "id": "rzn1t3msf7",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating a switchover across groups with sequencing and readiness; could be PA planning."
+  },
+  {
+   "id": "ljshci25ww",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building low-level code to a known method and hardware knowledge."
+  },
+  {
+   "id": "vo3gm200qd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and logistics to a known method; coordination is within event logistics."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 19.0,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0413118
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

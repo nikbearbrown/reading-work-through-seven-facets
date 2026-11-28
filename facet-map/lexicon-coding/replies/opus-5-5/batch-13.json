@@ -1,0 +1,199 @@
+{
+ "batch": 13,
+ "codes": [
+  {
+   "id": "u2jkowkfye",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating content between languages; the guide lists translating as PA."
+  },
+  {
+   "id": "qq7az5jyor",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Administrative arranging to known procedures; not coordination across groups or institutions."
+  },
+  {
+   "id": "cvw7k70io9",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change of shared norms and behaviours is CD."
+  },
+  {
+   "id": "x352fxyh45",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Applying a risk-management framework; detecting anomalies would be MS, but the definition stresses assessment and control."
+  },
+  {
+   "id": "uvzu3z28qp",
+   "facet": "-",
+   "facet2": "",
+   "conf": "H",
+   "note": "A motivational trait; it names no act."
+  },
+  {
+   "id": "r8kn0vxljj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Building rules and content using known design methods; no other facet's act is named."
+  },
+  {
+   "id": "bc9knehyg2",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Producing programmes by known methods; shooting means operating camera equipment."
+  },
+  {
+   "id": "l507rs9zfn",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical fastening of cargo on vehicles."
+  },
+  {
+   "id": "ao8aj57ya9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing maps through known design conventions."
+  },
+  {
+   "id": "i2hmsmvh4a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Analysing audience characteristics by a set method; no relationship with particular people."
+  },
+  {
+   "id": "lwi6xz3o2t",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical treatment of bodies through guided movement; no trust or relationship named."
+  },
+  {
+   "id": "hi05l4ukjq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on pouring and trimming of gypsum materials."
+  },
+  {
+   "id": "sul2js0p68",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing edited images with known tools."
+  },
+  {
+   "id": "jq9pnw9x8r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and applying controls under a known risk method."
+  },
+  {
+   "id": "ie3ky4o9l0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Cleaning and reshaping data with known tools."
+  },
+  {
+   "id": "su5wnn7gne",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Operating equipment; the definition also names monitoring the machines."
+  },
+  {
+   "id": "zbpnwo0rf3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing layouts and artwork to known methods."
+  },
+  {
+   "id": "l39uixm3x0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional advisory service; no trust or ongoing relationship named, so not SP."
+  },
+  {
+   "id": "amuzox4pgm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Encoding data visually with known methods."
+  },
+  {
+   "id": "varb8cbvw3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Running a business by known methods; possibly EW, but the definition names no consequential decision or strategy."
+  },
+  {
+   "id": "r4rp67mbb0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Making content by known production methods."
+  },
+  {
+   "id": "w0dzpselbw",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Handling data by a set method; validating readings is a distinct checking act."
+  },
+  {
+   "id": "bzu9711vdy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organising and maintaining product information."
+  },
+  {
+   "id": "n97b7f7wad",
+   "facet": "CC",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Estimating the effects of a proposed project is counterfactual; written as a set-method report."
+  },
+  {
+   "id": "gy9xxt2ynh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building designs with algorithms and code to known methods."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 22.4,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0802956
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

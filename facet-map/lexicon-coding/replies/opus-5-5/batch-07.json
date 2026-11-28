@@ -1,0 +1,199 @@
+{
+ "batch": 7,
+ "codes": [
+  {
+   "id": "canygbhhr1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Promotion to known channel methods; community engagement is not a relationship with particular people."
+  },
+  {
+   "id": "x548j4bk91",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional service, so not SP; physical presence guiding guests fits ES best. Guide doesn't settle this."
+  },
+  {
+   "id": "it7tqv4mdp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning customer interactions to a known marketing method; no strategy ownership or particular relationships named."
+  },
+  {
+   "id": "p1mepec0j1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Documenting work to a set method is PA; it records checks but doesn't do them."
+  },
+  {
+   "id": "e23xcwkh9v",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Auditing against rules to find hazards and non-compliance is checking."
+  },
+  {
+   "id": "dtn6n5nztb",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Setting up jobs with a tool is PA; monitoring automated runs is a distinct supervisory act."
+  },
+  {
+   "id": "h9x8yk1sy1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Clinical procedure carried out on a patient's body; managing drugs is still part of the procedure."
+  },
+  {
+   "id": "yrn0spxwt7",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Using the senses on the physical world in the field; recording comes with the observing."
+  },
+  {
+   "id": "vt6xft6d62",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on structures and materials."
+  },
+  {
+   "id": "ubbks6pmjn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering a system with known tools and methods."
+  },
+  {
+   "id": "jdzffpay1e",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on the body."
+  },
+  {
+   "id": "b3xoj87ea0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Configuring and operating systems with known tools."
+  },
+  {
+   "id": "y80oj040jw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Logging and numbering items to a set procedure."
+  },
+  {
+   "id": "e7ikkvaim5",
+   "facet": "EW",
+   "facet2": "CD",
+   "conf": "M",
+   "note": "Owning product vision and strategy is EW; leading the responsible people is a distinct team act."
+  },
+  {
+   "id": "mo6witleai",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on arranging of physical food materials."
+  },
+  {
+   "id": "dv3hmet76q",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known design rules and craft to text layout."
+  },
+  {
+   "id": "z4lqfruwis",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Coordinating across providers and services."
+  },
+  {
+   "id": "m3082r7eyv",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapy and training for a particular person, so SP."
+  },
+  {
+   "id": "paspq84cye",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Balancing cost, nutrition and taste is applied domain know-how, not weighing values against each other."
+  },
+  {
+   "id": "rm2id4spt5",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork is CD at medium confidence."
+  },
+  {
+   "id": "z9ekven1de",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy-level purchasing decisions tied to long-term goals; sourcing knowledge alone would be PA."
+  },
+  {
+   "id": "ohwq8eavw4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known methods and platforms."
+  },
+  {
+   "id": "t23fp45nbc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating between languages; the video channel adds no other facet."
+  },
+  {
+   "id": "h8992wzklv",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Physically helping a patient move is ES; judging how much help they need is a distinct assessment."
+  },
+  {
+   "id": "zu90aejpyi",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing images from models with known tools."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 19.6,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0755316
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

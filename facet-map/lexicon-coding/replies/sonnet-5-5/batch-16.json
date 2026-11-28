@@ -1,0 +1,199 @@
+{
+ "batch": 16,
+ "codes": [
+  {
+   "id": "znthr4xllx",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Tracking availability and errors is watching for anomalies, which the guide treats as MS."
+  },
+  {
+   "id": "oxcah7mzgz",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Hands-on equipment setup on a patient; monitoring and adjusting is a distinct second capacity."
+  },
+  {
+   "id": "kwcwko7ozp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building models in CAD software to a known method."
+  },
+  {
+   "id": "js76dl80jf",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning and overseeing measures, people and procedures across an organisation; governance work."
+  },
+  {
+   "id": "kblgtvd61c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles is ES."
+  },
+  {
+   "id": "mf5p7pdwkr",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Controlling and monitoring privileged accounts; could be PA as tool use. Monitoring leans MS."
+  },
+  {
+   "id": "fl92xd5dwo",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis is PA; no cause or experiment named."
+  },
+  {
+   "id": "ppo11nahux",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code in a specific language to a known method."
+  },
+  {
+   "id": "c0kd1bmd4t",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and maintaining records to a known method."
+  },
+  {
+   "id": "ovrrog0mz2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical techniques of defence and restraint using the body."
+  },
+  {
+   "id": "f4r9a2sogw",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy and setting focus is EW under rule 8."
+  },
+  {
+   "id": "wrzt29u98s",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Partnership with particular families, relationship-based communication in education or care."
+  },
+  {
+   "id": "y2ac1u5au7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis to measure performance; no cause or experiment named."
+  },
+  {
+   "id": "zpv7859rnp",
+   "facet": "SP",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Caring for patients is SP; hands-on nursing care is ES. Guide does not settle which leads."
+  },
+  {
+   "id": "dlzr4a50wm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Encoding and decoding Morse to a known code; some sensory skill, but rule-based."
+  },
+  {
+   "id": "ds2v2gms4a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional tracking and collection to a known method."
+  },
+  {
+   "id": "bju3alutyw",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical handling of materials; rule compliance is secondary."
+  },
+  {
+   "id": "wbk6o1s30r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a patient's body."
+  },
+  {
+   "id": "nozav31cgp",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Tracing claims to sources is verification; could be PA or CC. Best call MS."
+  },
+  {
+   "id": "kp84ig38m5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing structures to known methods."
+  },
+  {
+   "id": "vyqnnqyzs1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on application to physical materials."
+  },
+  {
+   "id": "ecqh2a4ca4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing media to a known method."
+  },
+  {
+   "id": "a2ymv23g4x",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Organising a group toward shared work; teamwork is CD at medium confidence."
+  },
+  {
+   "id": "vg9kmdhvg3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional support applying known tools; not SP without ongoing relationship."
+  },
+  {
+   "id": "kbj9m1t62c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Engaging stakeholders across groups through suitable messages; alignment work."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0297738
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

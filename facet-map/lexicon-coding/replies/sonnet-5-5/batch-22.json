@@ -1,0 +1,199 @@
+{
+ "batch": 22,
+ "codes": [
+  {
+   "id": "ky1xl14a44",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Lab measurement of samples is hands-on procedure; could be PA (known method). Best call ES."
+  },
+  {
+   "id": "k1k1pijmlc",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Ranking by long-term aims is deciding what is worth doing; strategy/objectives."
+  },
+  {
+   "id": "j00qlfnypq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a truck is vehicle operation."
+  },
+  {
+   "id": "qrp6flp31z",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building and using software tools to a known method."
+  },
+  {
+   "id": "qbsb11tob5",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Assessing and controlling rule-breaking risk is checking-oriented; could be PA. Best call MS."
+  },
+  {
+   "id": "aye5u0w6at",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on work on physical materials and outdoor spaces."
+  },
+  {
+   "id": "cuus4vfi89",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising multiple sources into one picture is summarising."
+  },
+  {
+   "id": "k2u2agjae6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Brand-consumer interaction is transactional, not particular people; marketing method. Could be '-'."
+  },
+  {
+   "id": "tmgkousng8",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Watching for anomalies and suspicious activity is checking."
+  },
+  {
+   "id": "i4vule328g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual designs to a known method."
+  },
+  {
+   "id": "l15oar8hr9",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical stacking and securing of goods."
+  },
+  {
+   "id": "mqvz3eew6h",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing and distributing content in known formats."
+  },
+  {
+   "id": "ez5yl3a053",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Classifying waste by measured properties to a known method; lab handling possible."
+  },
+  {
+   "id": "qxmxb2pd9w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building digital products to known design methods."
+  },
+  {
+   "id": "ipnoi8cnbl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis is PA; no cause or experiment named."
+  },
+  {
+   "id": "qh2ipycdo7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Understanding how malware works is reconstructing cause and mechanism."
+  },
+  {
+   "id": "j9h80du45m",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on clinical procedure on a patient's body."
+  },
+  {
+   "id": "fdlki9ovdk",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "L",
+   "note": "Sensory and equipment search of physical world; detection resembles watching for anomalies."
+  },
+  {
+   "id": "ibcb5hcegy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known pricing models; financial method."
+  },
+  {
+   "id": "v9eefyu589",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Bodily performance relying on strength and balance."
+  },
+  {
+   "id": "ygv0c1sw96",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Modelling from past results; no counterfactual named."
+  },
+  {
+   "id": "zm7sxsrys1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on gathering and preserving of physical evidence; could be PA."
+  },
+  {
+   "id": "sg1xfslxld",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "A trait of learning speed; names no act of a facet."
+  },
+  {
+   "id": "rhsdk9dz6z",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis for patterns is PA; no cause named."
+  },
+  {
+   "id": "sp5rc8npa7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional service, no ongoing relationship named; could be SP de-escalation."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0299198
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

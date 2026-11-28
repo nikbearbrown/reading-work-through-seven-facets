@@ -1,0 +1,704 @@
+id	name	kind	facet	facet2	conf	note
+rgmb82njzm	.NET development	skill	PA		H	Building software with known platform tools and languages; rule 1 field-agnostic PA.
+cw49d7xovz	360 campaigns	skill	PA		M	Planning a campaign to a known marketing method.
+kwcwko7ozp	3D solid and surface modeling	skill	PA		H	Building models in CAD software to a known method.
+q79kcfioa9	Academic English	skill	PA		M	Command of a known language register; names a domain, not a clear act.
+shp7k2eln7	Academic record-keeping	skill	PA		H	Maintaining records to set procedures; accuracy alone does not name a review act.
+y80oj040jw	Accessioning	skill	PA		H	Logging and numbering items to a set procedure.
+ds2v2gms4a	Accounts receivable management	skill	PA		H	Routine financial procedure for tracking invoices and collecting what customers owe.
+yegnhni99h	Adaptability	ability	-		M	A general trait that names no specific act.
+zko5ukvqdy	Administering blood tests	skill	ES		H	Hands-on physical procedure on patients: drawing and preparing blood samples.
+ey47ubziw1	Advertising design	skill	PA		H	Producing visual layouts to known design methods.
+nqjrl8n88z	Agent evaluation	skill	MS		M	Checking whether a machine's outcomes and boundaries are right.
+irydpvx389	Agent tool use	skill	PA		M	Technical building to known methods; definition very brief.
+o0bkdduxor	AI copywriting	skill	PA		H	Producing copy with known tools.
+mzkgkg9ifg	AI governance	skill	CD		H	Governance: defining institutional policies and approval conditions.
+mnys3u3va3	Algorithm analysis	skill	MS	PA	M	Reasoning about correctness is checking; complexity analysis applies known methods.
+eb0wn0y0au	Allergen labelling	skill	PA		H	Applies known legal rules to declare allergens; producing to a set method.
+q9sf1w77ej	Allyship	skill	EW		L	Acting on values about inclusion and rights; CD (norms) is also plausible. Guide doesn't settle it.
+ppo11nahux	AMX programming	skill	PA		H	Writing programs in a known language and system.
+ir4834pgff	Android app development	skill	PA		H	Building software to known methods and tools.
+ukkzhjgb9c	Android UI development	skill	PA		H	Building software with known frameworks.
+ecqh2a4ca4	Animated explainer video production	skill	PA		H	Producing content to a known method.
+x8xjrkaqqf	Anma massage	skill	ES		H	Hands-on physical procedure on the body.
+bzumolh62w	API design	skill	PA		H	Building a software interface to known methods and conventions.
+ogt8lrbjfc	API management	skill	PA		M	Applying known tools and procedures to run APIs; monitoring is incidental.
+znthr4xllx	Application monitoring	skill	MS		H	Watching a running system for errors and anomalies is checking work.
+zu90aejpyi	Architectural rendering	skill	PA		H	Producing images from models with known tools.
+pzftsisr6a	Architectural visualization	skill	PA		H	Producing images and walkthroughs with known tools and methods.
+tyrb602g6y	Arranging catering	skill	PA		M	Event logistics to a known method.
+vo3gm200qd	Arranging conferences	skill	PA		M	Planning event logistics to a known method; it names no institutional coordination.
+we8v3g23ch	As-built drawings	skill	PA		H	Preparing or reading technical drawings to known conventions.
+hpc0bjl1lu	Assembly drawing	skill	PA		H	Preparing or reading technical drawings to known conventions.
+bnylef8og4	Assessing patient needs	skill	MS	SP	L	Evaluating needs is assessment; patient relationship possibly SP. Guide unclear between PA, MS and SP.
+mhz7f3lsy1	Asthma education	skill	SP		M	Teaching particular patients and caregivers to manage their condition.
+gdzh66chlx	Attention to detail	ability	MS		M	Definition names checking that work is accurate and complete, which is MS. Partly a trait.
+d6c47g3ckz	Auditing	skill	MS		H	Examining records and systems for accuracy and compliance is checking.
+b3ponnfgfv	Auditing inpatient coding	skill	MS		H	Auditing others' coding for accuracy and compliance.
+dm8qwd9j0u	Auditing outpatient coding	skill	MS		H	Audits codes for accuracy and compliance: checking is MS.
+zd8butfvut	Aural rehabilitation	skill	SP		M	Therapy and training for particular people with hearing loss.
+vzdpk860cj	Autism therapy	skill	SP		M	Therapy for particular people; the named interventions are established methods, so confidence is medium.
+a9sbyr46z1	Auto glass installation and repair	skill	ES		H	Hands-on removal and bonding of vehicle glass.
+cezarn1svy	Automotive detailing	skill	ES		H	Hands-on cleaning and polishing of a vehicle.
+pgdna467wt	Aviation medical examination	skill	MS	ES	M	Deciding whether someone meets set standards is checking. A physical examination is the hands-on second capacity.
+scnorb90o8	AWS big data	skill	PA		H	Knowing and using specific cloud tools.
+ft1f82qoac	AWS networking	skill	PA		H	Knowing and applying cloud networking tools and services.
+bshzmdl45a	AWS serverless	skill	PA		H	Building with known cloud tools and services.
+dtlvf3ey43	Azure Security	skill	PA		H	Applying known platform security services and controls.
+hty63xrb26	Back-end development	skill	PA		H	Building software to known methods.
+z3g31q33r8	Balafon	skill	ES		M	Playing a percussion instrument with mallets is a bodily, sensorimotor act.
+sa8c6ibu44	Balloon modelling	skill	ES		H	Manual shaping of physical material by hand.
+kt2njukdr4	Banner advertising	skill	PA		H	Producing and managing ads to known methods.
+bt8p5jsa0c	Battle management	skill	CD	EW	M	Coordinating forces across units; directing an operation involves consequential decisions under stakes.
+h8992wzklv	Bed mobility	skill	ES	MS	M	Physically helping a patient move is ES; judging how much help they need is a distinct assessment.
+cv3d24xm4v	Bereavement care	skill	SP		H	Care and support for particular grieving people.
+jfqj25il68	Blast radius analysis	skill	CC		M	Estimates what a failure or action would affect, which is counterfactual.
+ljshci25ww	Board support package	skill	PA		H	Building low-level software to known technical methods.
+r87rnj12pg	Body contouring	skill	ES		H	Physical cosmetic procedures performed on bodies.
+ii8017l1zt	Brand communication	skill	PA		H	Producing consistent content to a known method.
+oz39xhtj91	Brand positioning	skill	EW		L	Defining a brand promise reads as strategy, though it could also be method-based marketing.
+li5t3yuk17	Brand strategy	skill	EW		M	Strategy: deciding a brand's long-term purpose and positioning.
+gxe2qfkmua	Branding	skill	PA		M	Creating and managing identity applies known marketing methods; no other facet's act named.
+l39uixm3x0	Bridal consulting	skill	PA		M	Transactional advisory service; no trust or ongoing relationship named, so not SP.
+kcp0rea4hd	Broadcast programming	skill	PA		L	Scheduling content to station practice; choosing what to broadcast might suggest EW, but stakes aren't named.
+tqx9jexzw3	Budtending	skill	PA		M	Transactional advice and sales using product knowledge; no trust or relationship named.
+l0jwqadljy	Building crates and skids	skill	ES		H	Hands-on construction with materials.
+b2n6djrqyw	Business process analysis	skill	MS		L	Finding problems in a process is noticing what is wrong; could be plain analysis (PA).
+uoxx4n4fl1	Butchering	skill	ES		H	Hands-on cutting of physical material.
+tc9h7860sa	Cable splicing	skill	ES		H	Hands-on joining of physical cables.
+ewrib5426u	Caesarean section	skill	ES		H	Physical surgical procedure on a body.
+bh53jfisdj	Candidate sourcing	skill	PA		M	Finding candidates to a known method; approaching them is transactional, not a relationship.
+jjtseh98ty	Cannabis and hemp extraction	skill	ES		M	Physical processing of plant material with solvent or CO2 equipment.
+ur7un4m2hl	Cannabis cultivation	skill	ES		M	Hands-on physical care, harvest and curing of plants.
+iez1uaa2ih	Capacity management	skill	PA		L	Resource planning to a known method; 'monitoring' arguably MS, but no anomaly-checking is named.
+j4z1cx6ndx	Cardiac stress testing	skill	ES		M	Hands-on test procedure on patients' bodies; otherwise a set testing method.
+v2lrywem7h	Cardiac valve repair	skill	ES		H	Hands-on surgical procedure on the body.
+mlkbn5wox3	Cardiopulmonary resuscitation	skill	ES		H	Hands-on physical procedure on a body.
+v0acf8nnh1	Cardiovascular coding	skill	PA		H	Classifying records with a standard coding scheme.
+z4lqfruwis	Care coordination	skill	CD		H	Coordinating across providers and services.
+ao8aj57ya9	Cartographic design	skill	PA		H	Producing maps through known design conventions.
+nr9nocn8r3	Case analysis	skill	PA		L	Reasoned analysis using domain method. No cause, check or owned decision is named. Could arguably be MS framing.
+e9497o6o3v	Casualty movement	skill	ES		H	Physically moving and transporting people.
+njlcvlg504	Causal reasoning	ability	CC		H	Distinguishing intervention and causal explanation is causal reasoning itself.
+c4t9cpgtn7	Change agility	skill	-		L	Adaptability reads as a disposition naming no specific act; guide doesn't clearly settle it.
+qvfxi4tty4	Change management planning	skill	CD		H	Organisational change and stakeholder engagement work through institutions.
+lq0kalzltd	Changing oil	skill	ES		H	Hands-on mechanical procedure on a vehicle or machine.
+rywn4mucmx	Channel sales	skill	PA		M	Sales through partners. No coordination, governance or trust named.
+chya8hfm4m	Character art	skill	PA		H	Producing visual designs; the definition names no other facet's act.
+j95dttpz2w	Chip design	skill	PA	MS	M	Designing to known methods; verifying the circuits is a distinct checking act.
+qrnkinzz01	Choreography	skill	PA		L	Designing movement sequences; the definition names design, not bodily performance. Unclear call.
+tmqozvht84	Civil engineering design	skill	PA		H	Specifying structures to engineering requirements applies known methods.
+w49tfjhjw9	Claim processing	skill	MS		M	Centres on checking claims before deciding; routine adjudication, not high-stakes ownership.
+fyins3tz6o	Claims modeling	skill	PA		H	Statistical modelling to a known actuarial method; no cause or counterfactual is named.
+aciqe7t4nw	Client confidentiality	skill	EW		L	Ethical duty of discretion; could be rule-following PA or a habit; guide doesn't settle it.
+rb9mtm72hn	Clinical documentation improvement	skill	MS		H	Reviewing records for accuracy and completeness is checking.
+z4t6jz6jpg	Clinical laboratory phlebotomy	skill	ES		H	Hands-on procedure on patients' bodies: drawing blood.
+ycn2mm67g2	Cloud-native development	skill	PA		H	Building software with known tools and platforms.
+b2h7n09yjc	CNC programming	skill	PA		H	Writing machine instructions in a known code.
+kut5s14k79	Collaboration	skill	CD		M	Plain teamwork toward a shared goal; rule 7 gives medium confidence.
+psbb6fbfk4	Color matching	skill	ES		M	Rests on using the senses to judge physical colour against a reference.
+z9o1drq4m4	Color, material and finish design	skill	PA		M	Choosing and specifying materials within design practice applies domain knowledge.
+ekceelb9fw	Commercial loan documentation	skill	PA	MS	M	Preparing legal documents is PA; reviewing them is a distinct checking act.
+gisypzf6gf	Communication	skill	PA		M	General conveying of information; no particular relationship or other facet act named.
+iaqjm89hh8	Community advocacy	skill	CD		M	Helping a community influence decisions works through institutions and policy processes, not particular relationships.
+h2ucxi6cxx	Compiler development	skill	PA		H	Building software to known methods and domain knowledge.
+x5fnpmr8pm	Complaint investigation	skill	CC		L	Establishing facts means reconstructing what happened. Deciding the resolution could be EW, but the stakes are unclear.
+qbsb11tob5	Compliance risk management	skill	MS	CD	L	Spotting and controlling rule-breaking risk is checking; it also touches institutional governance. Rules don't fully settle this.
+gy9xxt2ynh	Computational design	skill	PA		H	Building designs with algorithms and code to known methods.
+y8wzz8ajez	Concision	skill	PA		M	Producing clear, economical writing; a skill with an act, not a trait.
+hoqqec103u	Conducting tours	skill	PA	ES	L	Presenting information is PA; physically leading groups on site may also need ES.
+hi05l4ukjq	Constructing dental study casts	skill	ES		H	Hands-on pouring and trimming of gypsum materials.
+k2u2agjae6	Consumer engagement	skill	PA		M	Brand-to-consumer interaction, not particular people; marketing method.
+ipfsxmf9ys	Content curation	skill	PA		M	Selecting and organising existing material is classifying and producing work.
+snkq2fzg6e	Contract review	skill	MS		H	Reviewing contract terms against needs or law is checking, so MS.
+wbm3a667jj	Copier troubleshooting	skill	CC	ES	H	Diagnosing faults is troubleshooting; fixing machines is hands-on.
+pjgqggil05	Copywriting	skill	PA		H	Producing persuasive text; no other facet named.
+povysqyg4w	Coronal polishing	skill	ES		H	Hands-on procedure on teeth.
+d3zbc9cgeu	Corporate communications	skill	PA		M	Producing organisational messages for audiences; transactional, not relationship-based.
+y83erk8o1r	Cost estimating	skill	PA		M	Estimating to known methods; no cause or change scenario is named.
+g351fd3uhq	Crane signaling	skill	ES		M	Physical presence and hand signals guiding a physical lift; could also be read as coordination.
+syt4e7l62v	Creative arts therapy	skill	SP		H	Therapeutic support for particular people's emotional and mental health.
+u9lvovjv7p	Creative problem-solving	skill	MS		L	No facet covers originality; testing ideas and framing problems fits MS best. Judgement call.
+yfwv4lzspx	Credit risk analysis	skill	PA		M	Risk estimation through established analysis; no cause or counterfactual act is clearly named.
+gkooziad4f	Crestron programming	skill	PA		H	Writing control programs on a specific platform.
+rhsdk9dz6z	Crime analysis	skill	PA		M	Finding patterns in data; no causal reasoning named.
+dob6za2tys	Crime mapping	skill	PA		H	Mapping data to find patterns; no cause or counterfactual is named.
+dph0il9gp2	Crime scene investigation	skill	ES		M	Securing and collecting physical evidence on site is hands-on work; definition names no causal reconstruction.
+qayw96u2hz	Critical reflection	skill	MS		H	Examining one's own assumptions and work to improve it.
+vaxzb7mo9m	Cross-platform app development	skill	PA		H	Building software to known methods.
+fm6e3bf8o0	Cultural sensitivity	skill	SP		L	Interpersonal respect when dealing with people, but no particular relationship named; could be a trait.
+cvw7k70io9	Culture transformation	skill	CD		H	Organisational change of shared norms and behaviours is CD.
+nna0x6ic9d	Curriculum evaluation	skill	MS		H	Judging whether a curriculum meets its goals is checking.
+k0358zebce	Curriculum planning	skill	EW	PA	L	Setting goals and deciding what to teach; could be routine design. Rules unclear.
+it7tqv4mdp	Customer engagement planning	skill	PA		M	Planning customer interactions to a known marketing method; no strategy ownership or particular relationships named.
+im4b8pvk0p	Customer engagement strategy	skill	EW		M	Defining long-term strategy is EW under rule 8; customer relationships are not particular people.
+v059qbltq4	Customer experience strategy	skill	EW		M	Rule 8 puts strategy under EW: defining what the business wants and how.
+jxqim6aqgq	Customer insight	skill	PA		M	Analysing data and research; names no cause or owned decision.
+s00v9m81ez	Customer success	skill	SP		L	Getting customers to keep renewing suggests an ongoing relationship, but trust is not named. A borderline call.
+rzn1t3msf7	Cutover planning and management	skill	CD	MS	M	Coordinating the transition across parties; readiness checks are verification.
+tmdu8fhxhg	Cyber defense	skill	PA	MS	M	Applying security methods; detecting threats is watching for anomalies.
+t3qtfcj4cl	Cyber engineering	skill	PA		M	Designing and building secure systems to known engineering methods.
+xa9fefssz7	Cyber threat hunting	skill	MS		H	Watching for anomalies that automated tools missed: noticing something is wrong.
+ajeetx04pv	Cyber threat intelligence	skill	PA		M	Collecting and analysing threat information; analysis to known methods.
+n43rtz8a5l	Cybersecurity compliance	skill	MS		M	Making sure systems meet standards is verification; the governance side is not clearly named as a second act.
+fcn0sg2ytx	Data center cooling	skill	PA	ES	M	Designing to known engineering methods; also operating physical equipment.
+znkj1vnxbh	Data center design	skill	PA		M	Planning a facility to known engineering methods; no checking, causal or decision act named.
+zx75pipfs3	Data center facility management	skill	PA		L	Managing building systems to known practice; not clearly hands-on or checking.
+e5k66q2jzl	Data center operations	skill	ES	MS	M	Installing and maintaining equipment hands-on. Monitoring and incident response is a distinct checking capacity.
+m2b1i9wyd7	Data classification	skill	PA		H	Sorting data into set categories is classification.
+mtmkw6b12m	Data engineering	skill	PA		H	Building systems to known engineering methods.
+isgys6o9f0	Data entry (alphanumeric)	skill	PA		M	Routine input to a set method; typing is minor equipment use.
+ct5cj0dk4m	Data entry (numeric)	skill	ES		L	Fast, accurate keying is a motor skill; could also be routine PA production. Unsettled.
+pgwo2h5tp6	Data modeling	skill	PA		H	Building data representations to known methods.
+nozav31cgp	Data provenance	skill	MS		M	Tracing claims to their sources is verifying them.
+uclexd8uv3	Data validation	skill	MS		H	Checking data is verification under rule 5.
+amuzox4pgm	Data visualization	skill	PA		H	Encoding data visually with known methods.
+ubbks6pmjn	Data warehouse management	skill	PA		H	Administering a system with known tools and methods.
+ie3ky4o9l0	Data wrangling	skill	PA		H	Cleaning and reshaping data with known tools.
+dz5xjcq45r	Data-driven decision-making	skill	EW	PA	M	Making decisions is central; using analysed data is a second, distinct capacity.
+jqnx17j4zy	Database administration	skill	PA		H	Configuring and maintaining systems by known methods and tools.
+kp84ig38m5	Database design	skill	PA		H	Building database structures to known methods.
+m8l9rs4net	Deal shaping	skill	PA		M	Structuring commercial terms by known methods; no stakes or ethics named.
+f247pyw2ly	Dealing with enquiries	skill	PA		M	Transactional service, not SP under rule 4.
+x76mwrjain	Deboning	skill	ES		H	Hands-on cutting of meat, poultry or fish.
+zh5hk9g8gz	Deburring	skill	ES		H	A physical procedure on materials.
+hcxk1prurk	Decorating	skill	ES		M	Hands-on painting, papering and furnishing of physical spaces and items.
+ovrrog0mz2	Defensive tactics	skill	ES		H	Physical techniques for self-defence and restraining a subject.
+ri3r675sh1	Deflashing	skill	ES		H	Physical finishing procedure on moulded or cast parts.
+vt6xft6d62	Demolition	skill	ES		H	Hands-on physical work on structures and materials.
+r988qdft8n	Dental plaque removal	skill	ES		H	Physical scaling and polishing of teeth.
+c0kd1bmd4t	Dental records	skill	PA		H	Keeping records to an established procedure.
+bt632lzc9o	Design consultation	skill	PA		M	Advising on design choices applies domain knowledge. No trust or ongoing relationship is named.
+roimjkavj1	Design documentation	skill	PA		H	Producing records and specifications to known conventions.
+vd34jqks0j	Desktop management	skill	PA		M	Setting up and supporting IT systems by known procedures.
+d8opmi1fio	Deviation investigation	skill	CC		H	Finding the cause of a deviation is root-cause work; rule 6.
+u7ui1qw5um	Diagnostic analysis	skill	CC		H	Working out why something happened is finding causes.
+pz26rmdqty	Dictation	skill	PA		M	Turning spoken words into text, or the reverse: a known production method.
+mgli64p2b6	Digital accessibility	skill	PA		M	Design to known accessibility standards and methods.
+a19c10mi46	Digital advertising	skill	PA		H	Planning and running paid ads to known channel methods.
+yzu8eoggb2	Digital communications	skill	PA		M	Using known channels and tools; it names no trust or ongoing relationship.
+an5f1wkslh	Digital customer strategy	skill	EW		M	Defining business strategy for digital customers; strategy-setting is EW under rule 8.
+kns9ez1tsx	Digital fluency	skill	PA		M	Knowing tools and choosing among them; knowledge of tools.
+h27ahjbfu2	Digital journalism	skill	PA		M	Gathering and reporting news with known digital tools.
+a9jtam6w1r	Digital merchandising	skill	PA		H	Arranging and promoting products by known methods.
+hdbcz2nnh2	Digital skills	skill	PA		H	Knowing and using tools.
+mt0t611gxy	Discipleship	skill	SP		H	Teaching and mentoring particular people one to one or in small groups.
+o6zctkbed3	Dispute management	skill	PA		L	Disputed-payment handling reads as procedural; no trust named. Mediation reading would make it SP.
+a3xx71mj8w	Document exploitation	skill	PA		M	Systematic extraction and analysis of information using a known method.
+tnm02b9fyp	Driving	skill	ES		H	Operating a vehicle is hands-on work.
+nvodwxcih5	Drywall installation and repair	skill	ES		H	Hands-on physical work on building materials.
+dv5vi280tf	E-marketing	skill	PA		H	Producing promotion through known channels; transactional, not relational.
+fuaxn5v1v7	Educational therapy	skill	SP		H	Individualised help to particular learners, like teaching or coaching a person.
+a29bj9y2xt	Electrical diagnostics and repair	skill	CC	ES	H	Finding fault causes is CC; hands-on repair of equipment is ES.
+xq6qu2qcae	Electrical wiring	skill	ES		H	Hands-on installation work with physical materials.
+u3kq2ln0y0	Electronic prescribing	skill	PA		H	Producing prescriptions in software to a set procedure; clinical field doesn't change the act.
+mqvz3eew6h	Electronic publishing	skill	PA		H	Producing and distributing content in known formats.
+jnut7g5uci	Email etiquette	skill	PA		M	Writing email to known workplace conventions; nothing beyond PA is named.
+rvb4xaqyno	Embalming	skill	ES		H	Hands-on physical procedure on a body.
+l4yp5azrbp	Embroidery machine operation	skill	ES		H	Setting up and running physical equipment.
+kblgtvd61c	Emergency vehicle operations	skill	ES		H	Operating vehicles is hands-on work.
+vvrl1yaqdd	Emission calculations	skill	PA		H	Calculation to a known method using activity data and factors.
+ce6c1rs0jk	Emotional stability	ability	-		H	Temperament trait; names no act.
+rlkshw2yiw	Employee relations	skill	CD		M	Managing employer–workforce relations through institutional processes; not tied to particular people.
+jrbj7k9am7	Employee relations investigations	skill	CC		M	Establishing facts means reconstructing how an event happened. MS is also plausible.
+qdp11s2pja	Employer branding	skill	PA		M	Producing and promoting messaging using known marketing methods.
+k4il6d3l0u	Employment compliance	skill	MS	CD	M	Ensuring legal compliance is checking; operates through organisational governance and norms.
+x5se053uo6	EMS dispatch	skill	CD		M	Coordinating ambulances and emergency services across units; call-taking is procedural.
+or91a4q1dx	Encounter data management	skill	PA	MS	M	Collecting and submitting records by known rules; checking them is a distinct MS act.
+mkkre3uwga	Endotracheal suctioning	skill	ES		H	Hands-on airway procedure on a patient.
+isam351nfh	Endovascular aneurysm repair	skill	ES		H	Hands-on surgical procedure on the body.
+yaztpt8bej	Endpoint engineering	skill	PA		H	Designing and maintaining device configurations with known tools.
+e61znnqfwb	Endpoint management	skill	PA	MS	M	Configuring and patching devices is known method; monitoring adds anomaly watching.
+sshjgtnr54	Endpoint security	skill	PA		M	Applying known security tools; the definition names no detection or review act.
+is6rdg2nb3	Enema administration	skill	ES		H	Hands-on physical procedure on a patient's body.
+fbmyyojcj3	Engineering drawing	skill	PA		H	Producing or reading drawings to standard conventions.
+gx2ytxtkrx	Ensemble conducting	skill	CD	ES	L	Coordinating a group in real time through physical cues; the guide does not settle conducting.
+zhx1j34swl	Enterprise integration	skill	PA		H	Technical connection of systems to known methods; not institutional coordination.
+rd3adykyyr	Enterprise network security	skill	PA		M	Applying known security methods and tools. The definition doesn't name any checking or diagnosis.
+n97b7f7wad	Environmental impact statement preparation	skill	CC	PA	M	Estimating the effects of a proposed project is counterfactual; written as a set-method report.
+qyidg7zbc0	Environmental journalism	skill	PA		M	Producing news reports within a domain.
+ky1xl14a44	Enzyme analysis	skill	PA		M	Lab measurement to a known method; diagnosis is the purpose, not the act.
+j9h80du45m	Epinephrine administration	skill	ES		M	Hands-on clinical procedure on a patient's body.
+j6lwkq5kwl	Equipment design	skill	PA		H	Designing to known requirements and engineering methods.
+ctuf7ymnjc	Equipment engineering	skill	PA	ES	M	Engineering to known methods; installing and maintaining equipment is hands-on.
+oiowbvir6p	Ergonomic assessment	skill	MS		M	Evaluating and inspecting workstations for hazards is checking work.
+nohrtfqkb7	ESG analysis	skill	PA		M	Evaluating firms against established ESG frameworks; no checking, cause or value-weighing act is named.
+eg3xtq24wx	Esports management	skill	PA		L	Business and operations management; no coordination, governance or decision ownership named. Could arguably be CD.
+d5pgaqwsxl	Esports marketing	skill	PA		H	Promotion and sponsorship marketing using known methods; the field does not change the act.
+eub20prvvq	Estate valuation	skill	PA		H	Valuation to a known method. Rule 1, code the act.
+pfrqi7iiw7	Event sponsorship	skill	PA		L	Transactional partner management. CD is possible, but no institutional coordination is named.
+zm7sxsrys1	Evidence collection	skill	PA	ES	M	Documentation and preservation procedures; physical evidence handling is a second capacity.
+veknequ9pu	Examination of legal documents	skill	MS		H	Checking documents for accuracy, completeness and validity.
+fzmto408su	Excel PivotTables	skill	PA		H	Summarising data with a known software feature.
+shmkvde2bg	Excel PivotTables and PivotCharts	skill	PA		H	Summarising data with a known software tool.
+jk0b68hkct	Excision of skin lesions	skill	ES		H	Hands-on surgical procedure.
+uxc5mcnmd3	Executive presentations	skill	PA		M	Preparing and giving presentations; leaders own the decision, not the presenter.
+uqjw14p9ev	Executive protection	skill	ES	PA	M	Close protection needs physical presence; security planning is a distinct method-based capacity.
+qq55sjjp3e	Executive relationship management	skill	SP		M	Definition names building ongoing relationships with particular senior people; this is professional rather than care-based.
+bdzgbz9dry	Executive search	skill	PA		L	Recruiting follows a known method. Assessing candidates is not checking work; the guide does not settle this.
+jfngdt55mz	Experiential marketing	skill	PA		M	Marketing method; no specific relationship or other act named.
+fdlki9ovdk	Explosive detection	skill	MS	ES	M	Screening and inspecting for hidden threats; operating detection equipment and dogs.
+ypam152p4c	Explosives detection and disposal	skill	ES		H	Physically finding devices and making them safe by hand.
+n8ihj4als1	External stakeholder management	skill	CD		H	Working with outside organisations and keeping their support; stakeholder alignment.
+lvlyhbur7j	Facebook advertising	skill	PA		H	Running ads with known platform tools.
+v313jsqx2s	Facebook marketing	skill	PA		H	Producing promotion on a known platform with known tools.
+xghgcqr6jy	Facility maintenance	skill	ES		H	Hands-on upkeep and repair of building equipment and systems.
+wrzt29u98s	Family engagement	skill	SP		M	Partnership with particular families suggests an ongoing relationship built on trust.
+varb8cbvw3	Farm management	skill	PA		L	Running a business by known methods; possibly EW, but the definition names no consequential decision or strategy.
+p0rsziuazr	Filleting	skill	ES		H	Hands-on physical procedure on materials.
+lmnl567ljy	Film scoring	skill	PA		M	Composing and arranging to craft methods; no other facet is named.
+alkq3wmgp5	Finance automation	skill	PA		H	Applies known tools and scripts to routine finance tasks.
+oh51xzioea	Financial acumen	skill	PA	EW	M	Rests on knowing how finance works; also names making sound, consequential business choices.
+zva5cuwjey	Financial analytics	skill	PA		H	Data analysis with no cause or counterfactual named; rule 6.
+pts4mjn76g	Financial consolidation	skill	PA		H	Known accounting procedure.
+ygv0c1sw96	Financial forecasting	skill	PA		M	Modelling from past data; no change or counterfactual named.
+vivxc5g99i	Financial risk management	skill	PA		M	Applying known risk measurement and control methods; it names no decision ownership.
+hgakunv2dr	Flat sketching	skill	PA		H	Technical drawing to known garment conventions.
+sday7dmv3r	Flavor development	skill	PA	ES	L	Product development method; refining flavours likely depends on taste, though the definition doesn't say so.
+cf0cldbloe	Flight planning	skill	PA		H	Builds a plan by known method from weather, airspace and performance data.
+inav67iamu	Flux analysis	skill	CC		M	Investigating and explaining changes means finding their causes, beyond plain comparison.
+c4n1w9e67s	Food palatability evaluation	skill	ES		M	Judging food through taste, smell, texture and sight: sensory work.
+mo6witleai	Food plating and presentation	skill	ES		M	Hands-on arranging of physical food materials.
+acez55e1cs	Food preservation	skill	ES		M	Hands-on physical treatment of food materials: canning, drying, salting, pickling.
+gx7y9n0km8	Food procurement	skill	PA		M	Purchasing to known procedures; negotiation here is transactional.
+dvyts3is91	Food systems management	skill	PA		L	Running an operation by known practices; coordination (CD) not clearly named. Judgement call.
+mpc9ar27l6	Franchise sales	skill	PA		M	Transactional sales with no trust or ongoing relationship named.
+k4stuct7vk	Fraud prevention and detection	skill	MS	PA	M	Spotting fraud means watching for anomalies; setting up controls applies known methods.
+x352fxyh45	Fraud risk management	skill	PA		L	Applying a risk-management framework; detecting anomalies would be MS, but the definition stresses assessment and control.
+n753kuxhfv	Freight handling	skill	ES		H	Hands-on physical loading, moving and securing of freight.
+ya453qelec	Freight inspection	skill	MS		H	Checking shipments for damage and conformity is inspection.
+xq9g4ouati	Full-cycle sales	skill	PA		M	Transactional sales with no trust or relationship named, so not SP under rule 4.
+w1aq63na2m	Full-stack observability	skill	MS		M	Observability is watching systems for anomalies across layers.
+kbm35o1ym2	Full-stack software engineering	skill	PA		H	Building software to known methods across front and back end.
+xu2crck16y	Game art	skill	PA		H	Producing visual assets using known methods and tools.
+r8kn0vxljj	Game design	skill	PA		M	Building rules and content using known design methods; no other facet's act is named.
+jj1y0opj8n	Garment alterations	skill	ES		H	Hands-on sewing work on garments; fitting a customer is transactional, not SP.
+ali865tohc	General administrative and clerical tasks	skill	PA		H	Routine clerical work to known procedures.
+h9x8yk1sy1	General anaesthesia	skill	ES		M	Clinical procedure carried out on a patient's body; managing drugs is still part of the procedure.
+ft7fc37o2d	Geologic modelling	skill	PA		H	Building models to a known method; no cause or counterfactual is named.
+mrowqrn1dp	GIS mapping	skill	PA		H	Making and analysing maps with known GIS tools.
+awiyv5ych6	Glass installation	skill	ES		H	Cutting, fitting and sealing glass is hands-on physical work.
+pb9jup7p6r	Go-to-market strategy	skill	EW		M	Strategy: deciding positioning, pricing and channels; rule 8.
+m1nnmfjsv0	Goal setting	skill	EW		M	Rule 8 puts setting objectives under EW.
+g32rgj6uc5	Goal-oriented	ability	-		M	A tendency or habit rather than a specific act.
+he4tfuedsk	Gold panning	skill	ES		H	Hands-on physical work on materials.
+h8tb04y8ia	Government engagement	skill	CD	SP	M	Working through government institutions to inform policy. Building relationships with officials is a distinct second capacity.
+nnpo33gfsf	Greeting guests	skill	PA		L	Transactional welcome excluded from SP; no other facet clearly fits, so PA by default.
+z3cpi1yc3f	Groove welding	skill	ES		H	Hands-on welding of materials.
+wcem2h6zih	Groundskeeping and yard care	skill	ES		H	Hands-on outdoor physical work and equipment use.
+rm2id4spt5	Group work	skill	CD		M	Plain teamwork is CD at medium confidence.
+v9eefyu589	Gymnastics	skill	ES		H	Physical performance of the body.
+hheoc0urcl	Hand lettering	skill	ES		M	Drawing by hand on materials is a hands-on physical craft.
+q6he1cwe1i	Hand therapy	skill	ES		M	Physical rehabilitation of bodies; the definition does not mention a trusting relationship.
+khu10n7d7g	Hardware configuration management	skill	PA		M	Tracking versions and changes by set procedure; checking is not named.
+zuku9j3qd4	Hazardous material containment and control	skill	ES		M	Physically containing hazardous releases; hands-on procedures.
+bju3alutyw	Hazardous material handling	skill	ES		M	Physically storing and moving materials; following the rules is part of the same act.
+q457alm8re	Health and wellness coaching	skill	SP		H	Coaching particular clients through behaviour change via ongoing supportive conversations.
+qrqmsx9knd	Healthcare facilities planning	skill	PA		M	Planning space, equipment and services to known methods; coding the act, not the field.
+rvfmi2kur5	Healthcare strategy	skill	EW		H	Setting long-term goals and strategy is EW under rule 8.
+c4tsd6o757	Heat bending of wood	skill	ES		H	Hands-on physical shaping of material.
+k9f0ahmyf1	Heavy equipment operation	skill	ES		H	Operating heavy equipment.
+od5cjk5y0z	Heavy vehicle operation	skill	ES		H	Driving vehicles is ES under rule 3.
+t1845bgn6q	Hotel and restaurant management	skill	CD		L	Running organisational operations across staff and functions; the guide doesn't settle how to code management.
+ws2h68hqic	Hotel management	skill	CD		L	Overseeing an organisation's operations across staff and functions; management isn't clearly settled by the guide.
+ipnoi8cnbl	HR analytics	skill	PA		H	Data analysis that feeds decisions without owning them; no cause named.
+xiupcoba2m	HTML emails	skill	PA		H	Designing and coding to known technical constraints.
+jy5t5pwupo	HTML formatting	skill	PA		H	Applying markup tags to a known method.
+seav9a4lez	Human capital management integration	skill	PA		H	Technical systems integration to known methods.
+xue2oxixc6	Human factors engineering	skill	PA		M	Applying domain knowledge to design; no checking, cause or decision act named.
+voxmwb8ban	Hybrid mobile app development	skill	PA		H	Building software with known technologies to a known method.
+nqclhy4oqs	Hyperbaric welding	skill	ES		H	Hands-on welding with equipment in physical conditions.
+ev74bf3h3g	ICD coding	skill	PA		H	Classifying records against a known coding scheme.
+f2phqfe4e5	Ideation	skill	PA		L	No facet clearly covers generating ideas, so PA by default.
+j0ybg3llnc	Identity management	skill	PA		M	Administering identities and access to known rules; no review or audit act named.
+q8atqsmjrm	Image generation	skill	PA		H	Producing content with tools.
+g5ll2usbzr	Incident reporting	skill	PA		M	Producing a factual report to a set method; no causal reconstruction named.
+rs9ggylkfu	Influencing	skill	CD		L	Influence without formal authority suggests organisational work; no trust or relationship named for SP. Unsettled.
+i4vule328g	Infographics	skill	PA		H	Producing visual content to known design methods.
+bd8wbhizin	Information evaluation	skill	MS		H	Judging accuracy and reliability of information is checking.
+gbsppteik8	Information leak prevention	skill	PA	CD	L	Applying known controls; organisation-wide policies suggest CD. Primary facet unclear.
+bq1135r6rn	Information technology audit	skill	MS		H	Examining controls to judge whether they work: an audit is MS.
+seeljv809d	Information, advice and guidance	skill	SP		M	Guidance helping particular people make career choices, close to counselling.
+my2u4mc16o	Ingenuity	ability	-		M	A quality of cleverness; names no specific act a facet carries.
+w5pn5u48dh	Inpatient obstetric nursing	skill	SP	ES	M	Care of particular patients; labour and delivery involve hands-on physical procedures.
+jt5tote9cr	Inside sales management	skill	SP	CD	M	Coaching particular staff is SP; leading a team toward targets is a distinct team capacity.
+n71b651xn5	Instagram advertising	skill	PA		H	Producing and managing ads with known platform tools.
+e41wx7aie8	Instagram content creation	skill	PA		H	Producing content to known platform formats.
+canygbhhr1	Instagram marketing	skill	PA		M	Promotion to known channel methods; community engagement is not a relationship with particular people.
+m9s424jy6t	Interactive 3D	skill	PA		H	Producing digital content with known tools.
+qxmxb2pd9w	Interactive design	skill	PA		H	Building digital products to known design methods.
+l6oh8z1sgb	Interactive storytelling	skill	PA		M	Writing and designing branching narratives to known forms; a production act.
+qpdq0k0dbj	Interactive web content	skill	PA		H	Building web elements to known methods.
+v716ee80n4	Interactive web design	skill	PA		H	Building interactive sites with known design and web methods.
+prurki4ppc	Interactive web development	skill	PA		H	Writing code with known tools.
+ft6xjcgltn	Interdisciplinary collaboration	skill	CD		M	Teamwork across professions toward a shared goal.
+w4geod402w	Internal investigations	skill	CC	EW	M	Working out what happened in suspected misconduct is CC; recommending action on it is a consequential decision.
+ivzzs4ifm2	Interpreting contracts under English law	skill	PA		H	Applying known legal rules to contract terms.
+h80iveytxm	Interpreting law	skill	PA		M	Applying legal knowledge to a situation. Code the act, not the field.
+s1czmc42wp	Intradermal injection	skill	ES		H	Hands-on physical procedure on a body.
+jklg8c984x	Intraoperative neurophysiological monitoring	skill	MS	ES	M	Watches for signs of nerve injury during surgery; also operates electrical test equipment.
+ht2wlmar11	Intravenous hydration	skill	ES		H	Hands-on procedure on the body: placing and running an IV line.
+eoa2dv3h9x	Intravenous infusion	skill	ES		H	Hands-on procedure on a body using equipment.
+y7r5n6cczl	Investigating drug trafficking	skill	CC		M	Investigating reconstructs how trafficking happened. Surveillance and evidence gathering serve that reconstruction.
+pxvhwldzm8	Investigative interviewing	skill	SP		L	Non-coercive questioning of particular people rests on interpersonal handling. It could also be PA (structured method) or CC.
+j8wsdvaon1	Investigator's brochure	skill	PA		H	Writing and summarising a regulated document to a known format.
+m4rbaj4f3l	Invoice processing	skill	PA		M	Routine accounts payable procedure; the checking is part of a set method.
+oo0nr1tiif	IP address management	skill	PA		H	Administering network addressing by known methods.
+zoe33g6tco	Irrigation (agriculture)	skill	ES		H	Physical work on land and operating or maintaining irrigation equipment.
+d46bq5u2my	Irrigation (health)	skill	ES		H	Hands-on physical procedure on the body.
+pmjnab076s	IT security architecture	skill	PA		M	Designing security controls and systems to established methods and domain knowledge.
+y3zi3hsdf6	IT security documentation	skill	PA		H	Writing documents to set formats.
+siozurm3lm	JD Edwards CNC	skill	PA		H	Installing and configuring specific software to known methods.
+dtn6n5nztb	Job scheduling	skill	PA	MS	M	Setting up jobs with a tool is PA; monitoring automated runs is a distinct supervisory act.
+v2xhut8qdl	Jury instructions	skill	PA	MS	M	Drafting legal statements is PA; reviewing them is a distinct checking act.
+drtx3fyceq	Jury management	skill	PA		M	Administrative summoning and scheduling under court rules.
+d5v0dwpx4c	Juvenile rehabilitation	skill	SP		H	Counselling and supervising particular young people to change behaviour.
+lwi6xz3o2t	Kinesitherapy	skill	ES		M	Physical treatment of bodies through guided movement; no trust or relationship named.
+fmysag6ovk	Kinetic typography	skill	PA		H	Motion graphics production with known tools.
+h6qtadz4ay	KPI reporting	skill	PA		H	Producing reports to a set method.
+ikmthn4x72	Landing page optimization	skill	CC	PA	M	Testing changes to see their effect on conversion is experimentation. Page design work itself is PA.
+w3b92k0bn0	Landscape painting	skill	ES		L	Hands-on work with paint; the guide does not settle artistic production. Best call.
+aye5u0w6at	Landscaping and yard care	skill	ES	PA	M	Hands-on planting and maintenance; design is a distinct second capacity.
+u2jkowkfye	Language interpretation and translation	skill	PA		H	Translating content between languages; the guide lists translating as PA.
+xbnzpi95t0	Language teaching	skill	SP		M	Teaching learners counts as SP under rule 4. Particular people are implied, not stated.
+i2hmsmvh4a	Learner analysis	skill	PA		M	Analysing audience characteristics by a set method; no relationship with particular people.
+ag3vzgxdjd	Learner experience design	skill	PA		M	Design that combines known instructional and UX methods; the definition names no other act.
+oi6geiye6s	Learning agility	skill	-		L	Reads as a general trait rather than a specific act; MS was possible.
+noa3cr0ize	Life skills	skill	PA		L	Broad bundle of everyday practical know-how; no single act or facet clearly named.
+u8d4rbiuwn	Lighting design	skill	PA		H	Planning lighting using domain knowledge and known methods.
+ihoes4l8q2	Linux systems administration	skill	PA		H	Knowing and applying a technical tool domain.
+h6mztjfv7b	Liquidity forecasting	skill	PA		M	Financial modelling and estimation; names no explicit cause or counterfactual change.
+pe7v46ydhy	Livestreaming	skill	PA		M	Producing a broadcast with known tools. The definition names no relationship or physical skill.
+foom4y38p0	LLM observability	skill	MS		M	Observability means watching machine behaviour for anomalies. The definition is thin.
+l507rs9zfn	Load securement	skill	ES		H	Hands-on physical fastening of cargo on vehicles.
+ayfys0y242	Loan administration	skill	PA		H	Recording and paperwork done to a known procedure.
+pnzuc15c5j	Loan structuring	skill	PA		M	Financial skill that designs terms using known structuring methods.
+rtmy2yzpq1	Loan syndication	skill	CD		L	Coordinating a group of lenders is cross-institution work. It could also be a known financial procedure (PA).
+csb2nac37h	Log management	skill	PA		H	Collecting and analysing logs with tools; no cause named.
+jb38910wps	Logistics planning	skill	PA		M	Planning storage and movement with known methods; no cross-group coordination named.
+sno6247mi1	Logo design	skill	PA		H	Design production to known craft methods.
+k5tlhu5agn	Low risk neonatal nursing	skill	ES	SP	M	Hands-on nursing of newborn bodies; the definition also names care for particular infants.
+pcpzpx5lmm	Lymphedema management	skill	ES		M	Manual lymph drainage and compression are hands-on procedures on bodies.
+nprxj06a8r	Machine operation	skill	ES		H	Setting up and running machinery is operating equipment.
+r24n38tdtv	Mail distribution	skill	ES	PA	L	Physically sorting and delivering items. Sorting is also classification; the guide doesn't clearly settle which leads.
+bxl9tjsu5g	Mail processing	skill	PA		M	Sorting and routing mail to set rules; physical handling is minor.
+qh2ipycdo7	Malware analysis	skill	CC		M	Working out how malicious code works and what it causes.
+k99ngi7x73	Map production	skill	PA		H	Compiling and designing maps from data by known methods.
+nxgs7upiiv	Map reading	skill	PA		M	Interpreting map symbols and scale by known conventions.
+gv5aomo77r	Marine navigation	skill	ES	PA	M	Following a course means operating a vessel; plotting position uses known navigational methods.
+s2hhggpxcw	Maritime law enforcement	skill	ES		L	Patrolling and boarding vessels needs physical presence; enforcement could also read as a known procedure.
+sw8c3qk1m2	Marketing management	skill	CD	EW	M	Coordinating and overseeing organisational work; strategy is a distinct second capacity.
+f4r9a2sogw	Marketing strategy	skill	EW		H	Strategy: deciding where the business will focus to meet its goals.
+nrksbh186s	Masonry	skill	ES		H	Hands-on craft laying physical materials.
+jdzffpay1e	Massage	skill	ES		H	Hands-on physical procedure on the body.
+tws2xkl10q	Materials testing	skill	MS	ES	M	Checking materials meet a specification is quality control. Measurement is hands-on lab work.
+no3tp66b0r	Meal planning and preparation	skill	ES		M	Food preparation is hands-on work; planning is routine.
+s9b2klic4m	Meat cutting	skill	ES		H	Hands-on physical work on materials.
+d86tb3zsu0	Mechanical drafting	skill	PA		H	Producing technical drawings to known conventions.
+qhvqe6edu5	Media buying	skill	PA		M	Transactional negotiation and purchasing. No relationship named.
+r4rp67mbb0	Media production	skill	PA		M	Making content by known production methods.
+rwmcsu5aze	Media relations	skill	SP		M	The definition names building and keeping ongoing relationships with particular journalists.
+hqymi9wcca	Medical billing and coding	skill	PA		H	Classifying services into standard codes; a known procedure in a clinical field.
+jqwk9m8qss	Medical device development	skill	PA		M	Design and testing to set regulatory methods; no other facet's act is named.
+fl8a6jfvsu	Medical device sales	skill	PA		M	Transactional sales relying on product knowledge; no trust or ongoing relationship named.
+l2t1b5hgd3	Medical office skills	skill	PA		H	Clerical procedures; the medical setting does not change the facet.
+e103dsfem0	Medical photography	skill	ES		M	Operating camera equipment with physical presence at patients and specimens.
+eu7pzt8yc7	Medical record formatting	skill	PA		H	Arranging documents to set templates and standards.
+s3rphwj2ud	Medical records release	skill	PA		M	Handling requests by applying privacy rules; procedural.
+j1u1gihs5z	Mental health assessments	skill	PA	SP	L	Assessment uses standard measures; interviews involve a particular person; no cause named, so not CC.
+paspq84cye	Menu planning	skill	PA		M	Balancing cost, nutrition and taste is applied domain know-how, not weighing values against each other.
+fpiu9689bi	Merchandise management	skill	PA		M	Retail planning and pricing to a known method to meet set goals.
+ww0gm8s6qt	Metadata management	skill	PA		H	Creating and organising data descriptions to known methods.
+w0dzpselbw	Meter data management	skill	PA	MS	M	Handling data by a set method; validating readings is a distinct checking act.
+n5ny10lu9r	Microchipping	skill	ES		H	Hands-on implanting procedure on an animal.
+jnbv0d79jr	Mobile application design	skill	PA		H	Interface design using known methods and tools.
+r6evkrcg5x	Mobile UI design	skill	PA		H	Designing screens using known design conventions and tools.
+s8e0grtfer	Mobile UX design	skill	PA		M	Designing app experience by known design methods; no other facet's act named.
+s14nnt0n9p	Mold setting	skill	ES		H	Mounting and adjusting a mould in a machine is hands-on equipment work.
+swoghz2nu2	Moldings installation and maintenance	skill	ES		H	Fitting and repairing trim is hands-on physical work.
+i6hs4i5v7l	Mosaic art	skill	ES		M	Hands-on setting of physical pieces into a surface.
+fl0mme2six	Motion graphics	skill	PA		H	Producing design work with known tools.
+jr2nlrschs	Multi-core programming	skill	PA		H	Writing parallel software to known programming methods.
+d585rvfjpc	Multi-device design	skill	PA		H	Interface design using known responsive methods.
+flcu1xych1	Multichannel marketing	skill	PA		H	Marketing through known channels; production act.
+r1y15eavgh	Music instruction	skill	SP		M	Teaching others; particular learners implied but not explicit.
+wbk6o1s30r	Nasotracheal suctioning	skill	ES		H	Hands-on physical procedure on a patient's body.
+ewf1nb7uzl	Needle localization	skill	ES		H	Physical procedure placing a needle in the body under imaging guidance.
+cwe2s6tnyg	Neonatal intensive care nursing	skill	ES	SP	L	Mostly hands-on clinical care; care counts as SP, but newborns limit trust. Rules don't settle this.
+aa2ix4mtc5	Nonverbal communication	skill	SP	ES	L	Reading and conveying meaning with people, using body and senses; guide doesn't settle this.
+osw8xhiaxm	Nutrition care planning	skill	PA		M	Writing clinical plans to a known method; no relationship named.
+mh47qupg6x	Nutrition consulting	skill	PA		L	Advising on diet using domain knowledge; no trust or ongoing relationship named, so not SP.
+t31z5bfk2b	Nutrition diagnosis	skill	CC		L	Rule 6 lists diagnosis as CC, but definition stresses naming a problem, not finding its cause.
+oh9hoamuts	Nutrition intervention	skill	PA		M	Carrying out a step of an established care process.
+jc0wllogrr	Nutritional assessment	skill	PA		M	Applies a known clinical assessment procedure; names no cause-finding or checking.
+xramob4558	Nutritional screening	skill	PA		H	Applies a short validated tool, which is a known method.
+f4pwxnygi1	Observability	skill	MS		M	Inspecting system behaviour from evidence is checking and anomaly-watching; no cause-finding is named.
+q57gehopyn	Onboarding	skill	PA		L	Guiding newcomers through set steps; no named trust or ongoing relationship, so not SP. Judgement call.
+nef5zcgpal	Oncology sales	skill	PA		M	Sales in a domain. No relationship or trust named.
+x4z2f6ku0u	Online demonstration	skill	PA		M	Presenting with known remote tools.
+jq9pnw9x8r	Operational risk mitigation	skill	PA		M	Planning and applying controls under a known risk method.
+taiw4yzkww	Operationalizing AI	skill	PA	MS	M	Deployment and integration follow known methods; definition also names monitoring production models.
+y2ac1u5au7	Operations analytics	skill	PA		M	Data analysis to measure performance; no cause or counterfactual named.
+s5x2ee25w1	Ophthalmic surgical assisting	skill	ES		H	Hands-on instrument handling and physical support during surgery.
+ra5xiodpbn	Oral cancer screening	skill	MS	ES	M	Watching for abnormal signs, through a hands-on physical exam.
+so9a2ryg3c	Organizational culture change	skill	CD		H	Organisational change to shared norms and values; working through institutions is CD.
+n5btboalij	Organizational leadership	skill	EW	CD	M	Setting direction is EW; guiding people across an organisation adds CD.
+zpv7859rnp	Orthopaedic nursing	skill	SP		M	Caring for patients is SP under rule 4; the definition names no specific hands-on procedure.
+j00qlfnypq	Over-the-road driving	skill	ES		H	Operating a vehicle.
+tso1wtx8qe	Overhead cost analysis	skill	PA		H	Cost analysis and allocation to a known method; it names no cause or counterfactual.
+djno840jsm	Overhead crane operation	skill	ES		H	Operating equipment to lift and move loads.
+su5wnn7gne	Packaging machine operation	skill	ES	MS	M	Operating equipment; the definition also names monitoring the machines.
+wvu9e4r2lk	Page layout	skill	PA		H	Arranging elements to design conventions; production work.
+l15oar8hr9	Pallet building	skill	ES		H	Hands-on physical handling of materials.
+rrzqh6zhic	Patience	ability	-		M	A disposition of calm endurance; names no act.
+vvi21j5xkg	Patient coordination	skill	CD		M	Coordinating services and information across a care team.
+jh0k0hbu0d	Patient education	skill	SP		M	Teaching particular patients and families.
+jd46qygwob	Patient transfer	skill	ES		H	Physical lifting and handling equipment with patients.
+wpao4gtt54	PDF conversion	skill	PA		H	Format conversion using known tools.
+rceefsac3b	PDF generation	skill	PA		H	Producing files with software to a known method.
+z5kqswzgmy	Pelvic floor rehabilitation	skill	ES		M	Hands-on physical therapy on the body; no relationship is named, so not SP.
+benjtuhjh1	Pet insurance sales	skill	PA		M	Transactional sales with no trust or ongoing relationship named, so not SP (rule 4).
+r7lpnxmxrl	Pharmaceutical batch documentation	skill	PA	MS	M	Preparing records to set method; reviewing them is a distinct checking capacity.
+fkzcbz8lh3	Pharmacy operations	skill	PA		M	Running routine operations to known procedures; staffing does not make it cross-group coordination.
+sul2js0p68	Photo retouching	skill	PA		H	Producing edited images with known tools.
+wbofx399g8	Piano playing	skill	ES		H	Playing an instrument is hands-on, sensorimotor work.
+jpze7pqj3g	Pixel art	skill	PA		M	Digital image making to a known style; 'by hand' here isn't physical work on materials.
+afgwin6zn7	Plant design	skill	PA		H	Engineering design built to known methods.
+d04egvyo8m	Play therapy	skill	SP		H	Therapy with a particular child, where the relationship carries the work.
+rbg0r9t749	Plumbing drawing	skill	PA		H	Preparing or reading technical drawings to conventions.
+wvrwtap8yd	Plumbing plans examination	skill	MS		H	Reviewing plans for code compliance is checking.
+q0idp0h02o	Policy analysis	skill	CC		M	Estimates likely effects of policy alternatives, which is counterfactual reasoning.
+q60gtmjw9s	Policy research and analysis	skill	PA		L	Research and evidence synthesis; weighing options could suggest CC or CD, but none is named clearly.
+cou13tvs4x	Positive airway pressure	skill	ES		M	Applying equipment to patients' bodies; hands-on treatment procedure.
+k2fcjv8nsw	Power flow study	skill	PA		H	Engineering calculation to a set method under given conditions.
+ch3dy4qykj	Power tool operation	skill	ES		H	Operating equipment on physical materials.
+bbof3wb8ob	Powered industrial truck operation	skill	ES		H	Operating vehicles to move loads; rule 3 example.
+ovqzr0d4p1	Pre-sales engineering	skill	PA		M	Sales support and technical solution design to known methods; no trust or ongoing relationship named.
+v1596zg3wx	Presentation design	skill	PA		H	Producing visual materials using known design methods.
+r3o7e1rj3e	Preventive dental care	skill	ES	SP	M	Hands-on exams and cleanings; teaching patients oral hygiene is a distinct SP capacity.
+n5hfz8pq8g	Price negotiation	skill	PA		L	Transactional negotiation is not SP under rule 4; no other facet's act is named. Guide doesn't settle it.
+zbpnwo0rf3	Print design	skill	PA		H	Producing layouts and artwork to known methods.
+qx1zxjygen	Printed circuit board design	skill	PA		H	Building to a known method from a schematic.
+mf5p7pdwkr	Privileged access management	skill	PA	MS	M	Applying known access controls; monitoring privileged accounts is a distinct checking act.
+fr456cdv5u	Probability calibration	skill	MS		M	Checking predictions against outcomes to see if confidence is right.
+c6mr2nxzm3	Problem solving	skill	CC		M	Rests on working out what is causing the problem; the resolution follows from that.
+q7krwm5s5q	Process improvement	skill	CD		L	Putting changes in place in work processes reads as organisational change; could be PA.
+s3n5ds6s5q	Process management	skill	PA	MS	M	Planning and improving processes is PA. Monitoring the process is a distinct checking act.
+oex3i29zws	Process piping	skill	ES	MS	M	Fabricating and installing piping is hands-on; inspecting is a distinct checking act.
+v6zacfwhge	Product analysis	skill	MS		M	Examining quality and performance to judge fitness is an act of evaluation and checking.
+fl92xd5dwo	Product analytics	skill	PA		M	Data analysis with no cause or experiment named; it informs decisions but does not own them.
+bzu9711vdy	Product catalogue management	skill	PA		H	Organising and maintaining product information.
+e7ikkvaim5	Product leadership	skill	EW	CD	M	Owning product vision and strategy is EW; leading the responsible people is a distinct team act.
+i2az7uj6oe	Product quality assurance	skill	MS		H	Planning and running quality checks so the product meets requirements; checking is MS.
+zq3dwmyih3	Product requirements documentation	skill	PA		M	Writing documents to a known format; framing the 'why' only implied.
+vz3nkb9mr7	Product strategy	skill	EW		H	Strategy: deciding what the product should achieve and for whom.
+tu36v4sy7c	Production support	skill	CC	MS	M	Troubleshooting live problems finds causes; monitoring the live system is checking.
+s5lmgnd1je	Productivity management	skill	MS		L	Monitoring efficiency counts as checking; 'improving' could make it PA or CD. Guide doesn't settle it.
+ybsy8ezsaf	Professionalism	skill	-		M	Workplace conduct trait; names no distinct act.
+lpt0v9ouhr	Profitability management	skill	PA		L	Controlling to set targets using financial methods; it doesn't name setting objectives. EW is possible.
+l6wcns768h	Program evaluation	skill	MS		M	Judging whether a programme works and meets its goals is evaluation, which is MS.
+z40m891ema	Program optimization	skill	PA		H	Building improvements to known methods; no cause or checking act is named.
+m0skxwolr3	Programmatic media buying	skill	PA		H	Using software and auction tools to a known method.
+z83cabeb9c	Project management	skill	CD		M	Coordinating work toward objectives; coordination is CD, but group scope isn't stated, so medium.
+my95i8hloo	Project scoping	skill	EW		L	Setting goals and boundaries is setting objectives; could also be problem framing (MS).
+mgqa6kj100	Project status reporting	skill	PA		H	Summarising progress in regular reports to a set format.
+islil7fue7	Proofreading	skill	MS		H	Checking text for errors is verification under rule 5.
+ddvoxpkhp6	Proposal development	skill	PA		H	Producing documents to a known method.
+g6mzlifyu3	Proposal management	skill	CD		M	Coordinating a team, schedule and reviews to produce a bid.
+w1zri6d3wg	Proposal strategy	skill	EW		M	Strategy: deciding approach and positioning for a bid.
+pfp23xemlu	Protein characterization	skill	PA		M	Characterising proteins with standard analytical methods; no cause or experiment named.
+yzx7utgq81	Punctuation	skill	PA		H	Applying known rules of writing.
+kdr2xylcht	Python for data analysis	skill	PA		H	Data analysis with known tools; no cause or experiment is named.
+q12fvgzu4o	Qualitative data analysis	skill	PA		H	Thematic analysis is classifying and summarising. No cause or experiment is named.
+sg1xfslxld	Quick learning	ability	PA		L	Taking in and applying new methods; close to a trait, but it names an act.
+e7mr0f9vmv	Rack elevation drawings	skill	PA		H	Producing or reading technical drawings to a known convention.
+rmkqenma3p	Reading gauges	skill	MS	ES	L	Reading gauges to check equipment is monitoring, but it also uses the senses on equipment. Rules don't settle which leads.
+kbdcdytq6a	Reading technical drawings	skill	PA		H	Interpreting drawings using known conventions.
+vu3qxyu8ov	Reading to children	skill	SP		L	Teaching particular children; the definition names no trust, so SP over PA is uncertain.
+p08u5bg76s	Real estate market analysis	skill	PA		H	Market data analysis; no cause or counterfactual named.
+humax3ssc0	Recruitment consulting	skill	PA		M	Transactional advising and screening; no trust or ongoing relationship named.
+zkolcng2pi	Refrigerated transport	skill	ES		M	Moving goods in refrigerated vehicles; operating vehicles/equipment is ES.
+ax65pgi63u	Regulatory CMC	skill	PA		M	Preparing regulatory documentation to required formats; field does not change the act.
+rtsyeenys6	Renewable energy sales	skill	PA		M	Transactional sales with no trust or relationship named, so not SP.
+hllkkrms0o	Reporting	skill	PA		H	Gathering and presenting information to a set method.
+gov0d8zbms	Resilience	ability	-		M	A trait of recovering from setbacks; names no act.
+z65i1huof4	Resilience planning	skill	CC	CD	L	Estimating performance under shocks is counterfactual; involves organisations. PA possible too.
+sp5rc8npa7	Resolving guest concerns	skill	PA		L	Transactional service with no trust or relationship named (rule 4); SP is a close alternative.
+d9otmo55ix	Resource mobilization	skill	CD		M	Bringing together resources for organisations through institutional and network channels.
+v046w359dh	Responsive teaching	skill	SP	MS	M	Teaching particular students; noticing in the moment what they need and adjusting is MS.
+xodwbue4v1	REST API security	skill	PA		H	Applying known security techniques and tools.
+w1jmbwuvdp	Restaurant management	skill	CD		L	General management of staff and operations; guide does not settle it. Coordinating people within an organisation fits CD best.
+id244h1e6v	Results-oriented	ability	-		M	A tendency or trait that names no act.
+tq6vfkwyq9	Retirement administration	skill	PA		H	Running plans with set procedures, calculations and records.
+iar9iwxac2	Return-to-work management	skill	CD		L	Coordinates employer, insurers and health providers; could be PA or SP; no trust named.
+gomxwo1cp5	Revising legal documents	skill	PA	MS	L	Editing documents is production. Correcting errors adds a checking element. Unclear whether MS should be primary.
+mli7805zvm	Rigging (computer animation)	skill	PA		H	Building digital controls to known animation methods.
+c8wpsdiotb	Risk adjustment coding	skill	PA		H	Classifying records into codes. A clinical setting doesn't change the act.
+wg63b9wswc	Risk aggregation	skill	PA		H	Combining risk measures by known method; modelling without cause or counterfactual.
+kdkvzqst2k	Risk awareness	skill	MS		L	Recognising hazards means noticing something wrong; likelihood/severity judgement could also suggest CC.
+xf09syrc3y	Risk management	skill	MS	EW	L	Identifying threats is noticing problems; controlling them involves consequential decisions; guide unclear which leads.
+e4v06p95c7	Risk management planning	skill	PA		L	Building a risk plan to a known method; could be EW deciding; definition leans procedural.
+f8yrj15jmk	Roof bolting	skill	ES		H	Hands-on physical installation in a mine or tunnel.
+ty8an2d5rc	Route management	skill	PA		M	Route planning and scheduling to known methods; supervising drivers is incidental here.
+e23xcwkh9v	Safety audits	skill	MS		H	Auditing against rules to find hazards and non-compliance is checking.
+axnlkb7htl	Sailing instruction	skill	SP		M	Teaching particular people; definition names no hands-on sailing by the instructor.
+n1iikcimhd	Sales presentation	skill	PA		M	Transactional persuasion. No trust or ongoing relationship named, so not SP.
+ihw2qwek3f	SAP technology consulting	skill	PA		H	Advising from technical knowledge of a known product domain.
+j6lsmpnya0	Scaffold building	skill	ES		H	Hands-on putting up and taking down physical structures.
+p69ue6ggj9	Schematic diagrams	skill	PA		H	Reading and producing diagrams with standard symbols.
+gz3ybd6jjz	School counseling	skill	SP		H	Counselling particular students.
+xes1w8d3wv	Scientific computing	skill	PA		H	Applying computational methods and tools. No counterfactual or cause is explicitly named.
+t8vokn2xgs	Scope statement	skill	PA		M	Writing a standard project document. The act is documenting, not owning the objectives.
+k6v44yitma	Screen design	skill	PA		H	Design produced to known methods and conventions.
+pqt2ajoqzd	Screening resumes	skill	PA		M	Matching resumes to set requirements is classification, not checking whether work is right.
+b0q75im0ta	Script writing	skill	PA		H	Producing written content to known structures and forms.
+b06yv9nln6	Seamanship	skill	ES		H	Handling and navigating a vessel at sea is operating a vehicle physically.
+x548j4bk91	Seating guests	skill	ES		L	Transactional service, so not SP; physical presence guiding guests fits ES best. Guide doesn't settle this.
+k13xxdj722	Section drawings	skill	PA		H	Producing or reading technical drawings to known conventions.
+nwq0qkktaq	Secure coding	skill	PA		M	Writing code to known secure practices; no checking or causal act named.
+js76dl80jf	Security management	skill	CD		L	Overseeing organisational measures, people and procedures fits institutional work; planning could arguably make it EW.
+ic97ot6pm9	Security operations	skill	MS		M	Monitoring and detection mean watching for anomalies, which is MS.
+k2ayt41ale	Self-confidence	ability	-		H	A trait; it names no act.
+hq2g370jgj	Self-starter	ability	-		M	Initiative is a work habit that names no specific act.
+vnsmbans4v	Service desk	skill	PA		M	First-line support is transactional service that follows a known procedure; it is not SP.
+vb3ht42xuh	Service level requirement	skill	PA		M	Defining and recording requirements to a standard method.
+hhbtqq3c7x	Sex therapy	skill	SP		H	Counselling particular individuals and couples.
+joezeqt05u	Shaolin kung fu	skill	ES		H	Martial art practice rests on bodily, sensorimotor skill.
+ul70j17833	Ship handling	skill	ES		H	Operating a vessel physically; rule 3 vehicle operation.
+lttufyejs0	Shipping and receiving	skill	ES	MS	M	Physically handling goods; checking incoming goods is a separate verification act.
+lpcilh3rqk	Shipping management	skill	PA		M	Planning logistics to known methods; no other facet's act is named.
+aeainj02qw	Shoulder surgery	skill	ES		H	Physical surgical procedure on the body.
+gjzaap79p3	Shower installation	skill	ES		H	Hands-on installation work.
+opqo30ewyl	Shrink wrapping	skill	ES		H	Physical packaging procedure using heat on materials.
+y6nnymqmh6	Shuttle car operation	skill	ES		H	Driving an underground haulage vehicle; vehicle operation is ES.
+pdqd1zdbm6	Simple interrupted suture	skill	ES		H	Hands-on physical procedure on a body.
+qcse7xh7on	Site reliability engineering	skill	PA		M	Applying software engineering methods to operations; no specific checking or causal act named.
+v3cuopv3ef	Skip tracing	skill	PA		M	Searching records and databases with known methods; no cause, check or relationship named.
+h2cjyjeoa7	Smartphone operation	skill	PA		L	Mostly knowing software tools rather than physical operation. Unclear whether a smartphone counts as equipment under rule 3.
+ztbqyvr0s2	Social media advertising	skill	PA		H	Planning and running ads with known platform methods.
+oozzdioit7	Social media analytics	skill	PA		H	Data analysis that names no cause, experiment or counterfactual.
+z2atmy7yji	Social media content creation	skill	PA		H	Producing content.
+bkbalm9r73	Social media content management	skill	PA		M	Planning and publishing content to known practice; reviewing too vague for MS.
+f1qxsirpfn	Social media management	skill	PA		M	Producing and publishing content and reports; replying to followers is not a relationship with particular people.
+zobx6cbtk7	Social media optimization	skill	PA		H	Producing content to a known marketing method.
+nxe5r570bd	Software architecture	skill	PA		M	Design to known methods; the definition names no other facet's act.
+yw2egk4m94	Software localization	skill	PA		H	Translating and adapting formats to known conventions.
+o1bclljhfa	Software quality assurance	skill	MS		H	Quality assurance: checking that software meets its requirements.
+f514s143d0	Software quality management	skill	MS		H	Quality control through reviews and testing is checking.
+iopfdqljc7	Software reliability testing	skill	PA		M	Running tests to a set method to measure failure rates; rule 5 says this is PA.
+ss273uzint	Software testing	skill	MS		L	Evaluating behaviour is checking, but designing test cases could be PA under rule 5.
+xdzjh8o7c2	Soil fertility treatment	skill	ES		M	Physically treating soil with materials; could be read as applied agronomic method (PA).
+my2r15ngyp	Spatial-temporal reasoning	ability	PA		L	Mental spatial manipulation; no facet clearly fits it; defaulted to PA as cognitive pattern work.
+cifv2by5mk	Specimen processing	skill	ES		M	Hands-on handling and preparing of physical clinical specimens.
+fxyswjz96r	Speech therapy	skill	SP	CC	M	Treatment of particular patients; assessing their difficulties is diagnosis, a distinct second capacity.
+axe7jcxa6b	Spiritual care	skill	SP		H	Care and emotional support for particular patients and families.
+rd9kj3ke0r	Splinting	skill	ES		H	Physical procedure on the body.
+dk62ws37y4	Sports journalism	skill	PA		H	Reporting and writing news; production act.
+z37uxoynx1	SQL tuning	skill	PA		H	Applying known optimisation techniques to queries; no cause-finding named.
+oqjr6z2wak	SSL/TLS security	skill	PA		H	Applying protocols and managing certificates using known technical rules.
+zcduq1duac	Stair and railing construction	skill	ES		H	Hands-on building and installation with materials.
+kbj9m1t62c	Stakeholder communication	skill	CD		M	Keeping stakeholder groups informed and engaged is coordination across groups.
+u7uo9jl0hd	Sterile technique	skill	ES		H	Hands-on handling of instruments, materials and patients.
+m2oxlvpoy1	Stormwater monitoring	skill	MS	ES	M	Checking runoff meets permit limits; physical field sampling is a distinct second capacity.
+xvm42di96q	Strategic decision-making	skill	EW		H	Strategy: owning long-term direction and weighing goals against risks.
+k1k1pijmlc	Strategic prioritization	skill	EW		H	Strategic ranking of what is worth doing for long-term aims.
+z9ekven1de	Strategic procurement	skill	EW		M	Strategy-level purchasing decisions tied to long-term goals; sourcing knowledge alone would be PA.
+egr0a7yj0j	Strength training	skill	ES	SP	M	Physical exercise against resistance; coaching others is a distinct SP capacity.
+wtalx4mqbo	Stretch wrapping	skill	ES		H	Hands-on physical work on materials.
+vh41ol2rut	Structural calculations	skill	PA		H	Engineering calculation done to established methods.
+bd1njmfufc	Structural detailing	skill	PA		H	Producing technical drawings to known standards.
+x9n3rqkopo	Student development	skill	SP		M	Supporting students' personal growth; this is institutional student-affairs work, so confidence is medium.
+jwu8ona3vz	Student recruitment	skill	PA		M	Transactional outreach and admissions; no trust or relationship named, so not SP.
+zph9nlj4oh	Substance abuse assessment	skill	PA		M	Clinical assessment using standard interviews and screening tools; known procedure.
+uvzu3z28qp	Success-driven	ability	-		H	A motivational trait; it names no act.
+tf0qfj7tkw	Supplier quality engineering	skill	MS		H	Audits and inspections to check supplier quality.
+bmmxhtlvs2	Supplier quality management	skill	MS		M	Monitoring how well suppliers meet quality requirements is checking; setting the requirements is secondary.
+s479attn3c	Surgical incision	skill	ES		H	Physical surgical procedure on the body.
+q30r29eun4	Surgical suturing	skill	ES		H	Hands-on procedure on tissue with needle and thread.
+psgmej2f93	Sustainability risk management	skill	MS		L	Identifying and controlling risks is close to watching for problems; could be PA. Unsettled.
+kf00e1n2od	Sustainable investment management	skill	EW	PA	L	Weighs ESG values against return; could be routine method. Rules unclear.
+c2c1jv92du	Swedish massage	skill	ES		H	Hands-on physical procedure on bodies.
+cuus4vfi89	Synthesizing information	skill	PA		H	Summarising and combining information.
+tou8ocnk8g	System implementation	skill	PA		M	Installing, configuring and testing to established methods.
+v2qchw97mc	System recovery	skill	PA		M	Restoring from backups follows known procedure; definition names no diagnosis of the cause.
+dwli80bqlh	Systems management	skill	PA	MS	M	Administering systems to known methods; monitoring performance adds a checking element.
+g0juzcckj3	Table etiquette	skill	PA		L	"Following known social rules; close to a trait (""-""). Judgement call."
+lbwvejax9o	Taking messages	skill	PA		H	Routine recording and routing of information.
+akpvn12n13	Talent management	skill	CD		M	An organisation-wide HR function working through institutional processes.
+a2ymv23g4x	Team leadership	skill	CD		M	Organising a group for shared work is teamwork, which the guide codes CD at medium confidence.
+crm3w31oq7	Team-oriented	ability	-		M	Names a preference or trait, not an act.
+tz7ipk5s96	Teamwork	skill	CD		M	Plain teamwork is CD at medium confidence (rule 7).
+ysg81p4vz1	Technical leadership	skill	EW	SP	M	Owning the team's technical direction and decisions; mentoring particular people is a distinct second capacity.
+p1mepec0j1	Technical record-keeping	skill	PA		H	Documenting work to a set method is PA; it records checks but doesn't do them.
+k8wsre0m9r	Technical writing	skill	PA		H	Producing written technical content.
+fgb46izjlv	Telecommunications equipment installation	skill	ES		H	Hands-on installation of physical equipment.
+dlzr4a50wm	Telegraphy	skill	ES		M	Operating telegraph equipment and sending and receiving Morse by hand and ear.
+btb285ynqv	Telephone etiquette	skill	PA		M	Following conventions in transactional calls; no relationship or trust is named.
+ttvro9fv4i	Television programming	skill	PA		L	Scheduling to known industry practice; choosing what airs could be EW. Unsettled.
+i77a6xif9h	Therapeutic interventions	skill	SP		L	Clinician treats a particular client, including counselling; could also be PA as applying planned treatments.
+e2co6cr2s0	Third party risk management	skill	MS		L	Assessing and controlling vendor risk is closest to audit and oversight. It could also be CD governance.
+gk4ii6y37r	Threading (manufacturing)	skill	ES		H	Machining parts with tools and lathes.
+tkhv6cm0yg	Thyroid biopsy	skill	ES		H	Hands-on physical procedure on a body.
+y8avl54v9o	Thyroid ultrasound	skill	ES	MS	M	Operating imaging equipment on the body; also looking out for abnormalities.
+qp9g31370v	Tire balancing and rotation	skill	ES		H	Hands-on vehicle maintenance with equipment.
+tccw7yyw7f	Tourism management	skill	PA		M	Running and promoting services using domain knowledge. No other facet's act is named.
+leu6zjs1w7	Traffic collision reconstruction	skill	CC		H	Reconstructing how an event happened from physical evidence.
+yeo5zlg9b0	Training and development needs assessment	skill	PA		M	Gap analysis to a known method for planning training.
+a2jaki06vt	Training material development	skill	PA		H	Producing teaching content; no particular learner relationship.
+tmgkousng8	Transaction monitoring	skill	MS		H	Watching for anomalies and suspicious activity.
+qq7az5jyor	Travel coordination	skill	PA		M	Administrative arranging to known procedures; not coordination across groups or institutions.
+zeqzu6mpby	Treatment planning	skill	PA		L	Clinical planning from an assessment by known method; setting goals could suggest EW. Borderline call.
+bc9knehyg2	TV production	skill	PA	ES	M	Producing programmes by known methods; shooting means operating camera equipment.
+t04g06uxlu	Twitter advertising	skill	PA		H	Running campaigns on a platform with known tools.
+om33zxs7ew	Twitter marketing	skill	PA		H	Producing promotional content using known platform methods.
+dv3hmet76q	Typography	skill	PA		H	Applying known design rules and craft to text layout.
+x7gx7a49pz	Unified endpoint management	skill	PA		H	Knowing and using IT tools to a known method.
+sixghka9vw	User experience design	skill	PA		M	Designing to known usability methods; no other facet's act named.
+xrhig81x22	User interface design	skill	PA		H	Building design to known methods.
+rqhxwxpej4	UX writing	skill	PA		H	Producing interface text to known usability practice.
+d7urfz2hhb	Validation protocols	skill	MS	PA	M	Verifying that equipment works as intended is MS; writing test plans to a set method is PA.
+ibcb5hcegy	Valuation of options	skill	PA		H	Applying known pricing models.
+w2wz06zqsr	Value proposition	skill	PA		M	Stating product benefits is marketing production to a known method.
+ud1kx8zgr6	Variance analysis	skill	CC		M	Explaining the differences from budget means finding why results diverged.
+dcu238b2o0	Vehicle inspection	skill	MS	ES	M	Inspection is checking (MS). Examining brakes, tyres and fluids hands-on is a distinct physical capacity.
+yj7kld6kci	Vehicle maintenance	skill	ES		H	Hands-on servicing and repair of vehicles.
+gdfpw7vyrc	Vendor management	skill	MS		L	Overseeing and evaluating suppliers is checking; selecting could also mean CD or EW. Not settled.
+lvhuz40oz5	Vendor payments	skill	PA		H	Processing payments by routine procedure.
+oxcah7mzgz	Ventilator management	skill	ES	MS	M	Setting up and operating equipment on a patient; monitoring and adjusting is a separate checking capacity.
+ekmw83clz8	Verbal and physical intervention	skill	SP	ES	H	De-escalation of a person in crisis is SP; safe physical holds are bodily acts.
+gi6gdo3gfz	Vestibular rehabilitation	skill	ES		M	Physical, exercise-based therapy on the body; no relationship named.
+y5z1tl7euy	Video advertising	skill	PA		H	Creating and running ads with known tools and channels.
+vt6ixbkzqu	Video marketing	skill	PA		H	Making promotional content with known marketing methods.
+t23fp45nbc	Video remote interpreting	skill	PA		H	Translating between languages; the video channel adds no other facet.
+r4pk7tmtns	Video-assisted thoracoscopic surgery	skill	ES		H	Hands-on surgical procedure using instruments and a camera.
+hyiokkty1d	Videoconferencing	skill	PA		M	Operating communication software and systems. Known tools, not physical work.
+m3082r7eyv	Vision rehabilitation	skill	SP		M	Therapy and training for a particular person, so SP.
+be8z2gkvxc	Visual storytelling	skill	PA		H	Producing visual content using known design methods.
+fs6373xpc6	Vocational rehabilitation counseling	skill	SP		H	Counseling particular people toward work goals.
+uufvn4ie3x	Voice UI design	skill	PA		H	Designing interfaces to a known method; no other facet's act is named.
+yx51ztocqi	Vulnerability assessment	skill	MS		M	Inspecting systems to find weaknesses is checking.
+umb2usakhd	Wainscot panelling	skill	ES		H	Hands-on fitting of physical materials.
+ez5yl3a053	Waste characterisation	skill	PA		M	Determining properties in order to classify; known testing methods.
+k9120963t9	Watchkeeping	skill	MS	ES	M	Monitoring navigation and safety for anomalies. Physical presence aboard the ship is needed.
+vyqnnqyzs1	Water-based pipe coating	skill	ES		H	Hands-on application of coatings to materials.
+ocy9gvs6bk	Web crawling	skill	PA		H	Building or running programs to a known method.
+qg4095ukub	Web development	skill	PA		H	Building software with known technologies.
+i8582a4ibj	Website optimization	skill	PA		M	Improving metrics using known techniques. No diagnosis or experiment is named.
+acn72xigji	Website wireframing	skill	PA		H	Producing layouts to a known design method.
+s36txc7rzo	Weed control	skill	ES		M	Physically removing or treating plants on land; hands-on work on materials.
+p8qmykc9gw	Wi-Fi test engineering	skill	MS		M	Conformance and performance testing is verification/quality control.
+yrn0spxwt7	Wildlife observation	skill	ES		M	Using the senses on the physical world in the field; recording comes with the observing.
+gejo2dg8b2	Will and testament preparation	skill	PA		H	Drafting a legal document to known form; rule 1.
+ohwq8eavw4	Windows software development	skill	PA		H	Building software with known methods and platforms.
+vg9kmdhvg3	Windows support	skill	CC		L	Solving users' problems implies troubleshooting; support is not SP. The definition does not name diagnosis outright.
+b3xoj87ea0	Windows systems administration	skill	PA		H	Configuring and operating systems with known tools.
+bbgdn40n5c	Winemaking	skill	ES		M	Hands-on processing of grapes, juice and wine; a physical procedure on materials.
+db9b71y3ro	Word processing	skill	PA		H	Producing documents with a known software tool.
+t4shhq3mff	Word VBA	skill	PA		H	Writing code with a known tool.
+on40gkkbwj	Workers' compensation claims	skill	PA		M	Processing claims through a known procedure; investigation not framed as finding causes.
+qrp6flp31z	Workflow automation	skill	PA		H	Building automated processes with software tools to known methods.
+injapalu4u	Workflow management	skill	CD		M	Coordinating steps and handoffs across an organisation.
+i71ujs2p1s	Workforce optimisation	skill	PA		M	Scheduling and forecasting to known methods.
+tmgks8isxz	Working with children aged 0-5	skill	SP		H	Caring for and teaching particular young children; the relationship carries the work.
+weh7we1w6p	Writing outlines	skill	PA		H	Organising writing to a standard planning method.
+vckpdr9vll	Youth mentoring	skill	SP		H	Ongoing guiding relationship with a particular young person.

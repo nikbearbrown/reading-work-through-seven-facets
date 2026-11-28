@@ -1,0 +1,199 @@
+{
+ "batch": 12,
+ "codes": [
+  {
+   "id": "z4t6jz6jpg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on patients' bodies."
+  },
+  {
+   "id": "pgwo2h5tp6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building data structures to a known method; modelling is PA."
+  },
+  {
+   "id": "z3g31q33r8",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Playing a physical instrument with hands and mallets."
+  },
+  {
+   "id": "c4t9cpgtn7",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Adapting to changing organisational priorities; could be trait '-'. Best call CD, low."
+  },
+  {
+   "id": "kdkvzqst2k",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Noticing hazards and judging likelihood/severity; could be CC or PA. Best call MS."
+  },
+  {
+   "id": "pmjnab076s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing controls and systems using known domain methods and tools."
+  },
+  {
+   "id": "r87rnj12pg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cosmetic procedures on bodies."
+  },
+  {
+   "id": "rtsyeenys6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales, not SP; applying product and domain knowledge."
+  },
+  {
+   "id": "zobx6cbtk7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content and applying known marketing methods."
+  },
+  {
+   "id": "ft1f82qoac",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing and operating networks with known tools and services."
+  },
+  {
+   "id": "m4rbaj4f3l",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Routine procedure; checking is part but process-driven, so PA."
+  },
+  {
+   "id": "r4pk7tmtns",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgery operating instruments on a body."
+  },
+  {
+   "id": "mhz7f3lsy1",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular patients and caregivers; education of individuals."
+  },
+  {
+   "id": "ayfys0y242",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Recording and tracking to a known procedure."
+  },
+  {
+   "id": "kcp0rea4hd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Selecting and scheduling content to known methods; could be EW."
+  },
+  {
+   "id": "jy5t5pwupo",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Marking up content with known tags."
+  },
+  {
+   "id": "rbg0r9t749",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading technical drawings to a known convention."
+  },
+  {
+   "id": "jb38910wps",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning to known methods; not coordination across groups per se."
+  },
+  {
+   "id": "fr456cdv5u",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Comparing confidence with outcomes checks one's own judgment."
+  },
+  {
+   "id": "qayw96u2hz",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Examining one's own assumptions and actions is self-checking."
+  },
+  {
+   "id": "g6mzlifyu3",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Overseeing team, schedule and reviews; coordination across people."
+  },
+  {
+   "id": "b3ponnfgfv",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Audit and review to check accuracy and compliance."
+  },
+  {
+   "id": "gkooziad4f",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing control programs to a known platform."
+  },
+  {
+   "id": "gov0d8zbms",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Trait of recovering from setbacks; names no act. Could be NH."
+  },
+  {
+   "id": "weh7we1w6p",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning writing by a known method; producing to structure."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.0,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0295178
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

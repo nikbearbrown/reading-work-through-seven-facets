@@ -1,0 +1,199 @@
+{
+ "batch": 16,
+ "codes": [
+  {
+   "id": "znthr4xllx",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Watching a running system for errors and anomalies is checking work."
+  },
+  {
+   "id": "oxcah7mzgz",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Setting up and operating equipment on a patient; monitoring and adjusting is a separate checking capacity."
+  },
+  {
+   "id": "kwcwko7ozp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building models in CAD software to a known method."
+  },
+  {
+   "id": "js76dl80jf",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Overseeing organisational measures, people and procedures fits institutional work; planning could arguably make it EW."
+  },
+  {
+   "id": "kblgtvd61c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles is hands-on work."
+  },
+  {
+   "id": "mf5p7pdwkr",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Applying known access controls; monitoring privileged accounts is a distinct checking act."
+  },
+  {
+   "id": "fl92xd5dwo",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis with no cause or experiment named; it informs decisions but does not own them."
+  },
+  {
+   "id": "ppo11nahux",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing programs in a known language and system."
+  },
+  {
+   "id": "c0kd1bmd4t",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Keeping records to an established procedure."
+  },
+  {
+   "id": "ovrrog0mz2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical techniques for self-defence and restraining a subject."
+  },
+  {
+   "id": "f4r9a2sogw",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "H",
+   "note": "Strategy: deciding where the business will focus to meet its goals."
+  },
+  {
+   "id": "wrzt29u98s",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Partnership with particular families suggests an ongoing relationship built on trust."
+  },
+  {
+   "id": "y2ac1u5au7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis to measure performance; no cause or counterfactual named."
+  },
+  {
+   "id": "zpv7859rnp",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Caring for patients is SP under rule 4; the definition names no specific hands-on procedure."
+  },
+  {
+   "id": "dlzr4a50wm",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Operating telegraph equipment and sending and receiving Morse by hand and ear."
+  },
+  {
+   "id": "ds2v2gms4a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Routine financial procedure for tracking invoices and collecting what customers owe."
+  },
+  {
+   "id": "bju3alutyw",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physically storing and moving materials; following the rules is part of the same act."
+  },
+  {
+   "id": "wbk6o1s30r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a patient's body."
+  },
+  {
+   "id": "nozav31cgp",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Tracing claims to their sources is verifying them."
+  },
+  {
+   "id": "kp84ig38m5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building database structures to known methods."
+  },
+  {
+   "id": "vyqnnqyzs1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on application of coatings to materials."
+  },
+  {
+   "id": "ecqh2a4ca4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content to a known method."
+  },
+  {
+   "id": "a2ymv23g4x",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Organising a group for shared work is teamwork, which the guide codes CD at medium confidence."
+  },
+  {
+   "id": "vg9kmdhvg3",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "L",
+   "note": "Solving users' problems implies troubleshooting; support is not SP. The definition does not name diagnosis outright."
+  },
+  {
+   "id": "kbj9m1t62c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Keeping stakeholder groups informed and engaged is coordination across groups."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 21.9,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0777596
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

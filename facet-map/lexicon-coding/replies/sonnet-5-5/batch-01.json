@@ -1,0 +1,199 @@
+{
+ "batch": 1,
+ "codes": [
+  {
+   "id": "v3cuopv3ef",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Searching records and databases by known method; locating is not causal diagnosis."
+  },
+  {
+   "id": "b06yv9nln6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Handling and navigating a vessel at sea is hands-on vehicle operation."
+  },
+  {
+   "id": "pzftsisr6a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing images and animations with known tools and methods."
+  },
+  {
+   "id": "voxmwb8ban",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known technologies and methods."
+  },
+  {
+   "id": "w49tfjhjw9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known rules to claims; checking is part of procedure, not audit of others."
+  },
+  {
+   "id": "islil7fue7",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Checking text for errors is review/quality control, though to set rules."
+  },
+  {
+   "id": "z9o1drq4m4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Specifying colours and materials in design; building to known domain knowledge."
+  },
+  {
+   "id": "humax3ssc0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional advising and placement; no named ongoing relationship, so not SP."
+  },
+  {
+   "id": "s36txc7rzo",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on work on land and plants, mechanical or chemical application."
+  },
+  {
+   "id": "e61znnqfwb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Configuring and patching devices with known tools and methods."
+  },
+  {
+   "id": "awiyv5ych6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cutting and fitting of physical materials."
+  },
+  {
+   "id": "gxe2qfkmua",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Creating identity to known methods; could be EW strategy, but definition names creation and management."
+  },
+  {
+   "id": "yzx7utgq81",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known rules of punctuation when writing."
+  },
+  {
+   "id": "swoghz2nu2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on fitting and repair of trim in buildings."
+  },
+  {
+   "id": "nxgs7upiiv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Interpreting map symbols and scale by known rules; domain knowledge."
+  },
+  {
+   "id": "my2u4mc16o",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "A trait (cleverness) naming no specific act; problem framing not explicitly stated."
+  },
+  {
+   "id": "eu7pzt8yc7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Arranging documents to given templates and standards."
+  },
+  {
+   "id": "bkbalm9r73",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning, publishing content by known method; reviewing is minor part."
+  },
+  {
+   "id": "mt0t611gxy",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Teaching and mentoring particular people, one to one or small groups."
+  },
+  {
+   "id": "njlcvlg504",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Distinguishing prediction from intervention and causal explanation is causal and counterfactual reasoning."
+  },
+  {
+   "id": "w1aq63na2m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying monitoring tools across layers; knowing tools; no cause-finding named."
+  },
+  {
+   "id": "ax65pgi63u",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing regulatory documentation to a known method and domain rules."
+  },
+  {
+   "id": "tmqozvht84",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing and specifying to engineering standards; known methods."
+  },
+  {
+   "id": "q7krwm5s5q",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Implementing changes to work processes is organisational change; could be PA method."
+  },
+  {
+   "id": "s8e0grtfer",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to known methods and domain knowledge; no named user relationship."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 11.5,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.03309
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

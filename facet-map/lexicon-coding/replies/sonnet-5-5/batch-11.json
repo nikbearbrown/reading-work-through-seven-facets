@@ -1,0 +1,199 @@
+{
+ "batch": 11,
+ "codes": [
+  {
+   "id": "axe7jcxa6b",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Supporting spiritual and emotional needs of particular patients and families; care relationship."
+  },
+  {
+   "id": "gdfpw7vyrc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Selecting and evaluating suppliers by known methods; could be CD, but no institutional coordination named."
+  },
+  {
+   "id": "bh53jfisdj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional finding and approaching of candidates; method-based recruiting work, not an ongoing relationship."
+  },
+  {
+   "id": "ht2wlmar11",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on clinical procedure inserting/administering fluids via IV line on a body."
+  },
+  {
+   "id": "o6zctkbed3",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Resolving disagreements between parties resembles mediation, but disputed payments suggest transactional handling; unsettled."
+  },
+  {
+   "id": "v716ee80n4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building/designing websites to known methods and tools."
+  },
+  {
+   "id": "jr2nlrschs",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing software to a known technical method."
+  },
+  {
+   "id": "djno840jsm",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating equipment to lift and move loads."
+  },
+  {
+   "id": "ya453qelec",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Inspection: checking shipments against documents for damage and count."
+  },
+  {
+   "id": "axnlkb7htl",
+   "facet": "SP",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Teaching particular people; sailing is also physical skill on water, but teaching leads."
+  },
+  {
+   "id": "u3kq2ln0y0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing prescriptions in software to a set procedure."
+  },
+  {
+   "id": "zd8butfvut",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapy and training for particular people with hearing loss; care relationship."
+  },
+  {
+   "id": "fxyswjz96r",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Treating individual patients as therapist; assessment is also method-based, but therapy relationship leads."
+  },
+  {
+   "id": "be8z2gkvxc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing visual content and design to known methods."
+  },
+  {
+   "id": "ewf1nb7uzl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on needle placement on a body under imaging guidance."
+  },
+  {
+   "id": "povysqyg4w",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on dental procedure on teeth."
+  },
+  {
+   "id": "bxl9tjsu5g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Routine sorting and routing to a known method; handling is physical but not body/equipment-centred."
+  },
+  {
+   "id": "seeljv809d",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Advising individuals on learning and career choices; guidance to particular people, though information-giving is partly PA."
+  },
+  {
+   "id": "m0skxwolr3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using tools and known methods to buy ads automatically."
+  },
+  {
+   "id": "oozzdioit7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis to measure performance; no cause or experiment named."
+  },
+  {
+   "id": "mkkre3uwga",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on clinical procedure clearing a patient's airway."
+  },
+  {
+   "id": "jjtseh98ty",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical processing of materials with solvents or CO2 equipment."
+  },
+  {
+   "id": "d585rvfjpc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing interfaces to known methods and tools."
+  },
+  {
+   "id": "gk4ii6y37r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on machining of parts using tools or lathe."
+  },
+  {
+   "id": "tc9h7860sa",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on joining of physical cables."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 12.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030611799999999998
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

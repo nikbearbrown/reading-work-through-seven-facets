@@ -1,0 +1,199 @@
+{
+ "batch": 21,
+ "codes": [
+  {
+   "id": "gv5aomo77r",
+   "facet": "ES",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Following a course means operating a vessel; plotting position uses known navigational methods."
+  },
+  {
+   "id": "d46bq5u2my",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on the body."
+  },
+  {
+   "id": "bmmxhtlvs2",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Monitoring how well suppliers meet quality requirements is checking; setting the requirements is secondary."
+  },
+  {
+   "id": "xq6qu2qcae",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on installation work with physical materials."
+  },
+  {
+   "id": "mli7805zvm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building digital controls to known animation methods."
+  },
+  {
+   "id": "ycn2mm67g2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known tools and platforms."
+  },
+  {
+   "id": "k2ayt41ale",
+   "facet": "-",
+   "facet2": "",
+   "conf": "H",
+   "note": "A trait; it names no act."
+  },
+  {
+   "id": "dvyts3is91",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Running an operation by known practices; coordination (CD) not clearly named. Judgement call."
+  },
+  {
+   "id": "ztbqyvr0s2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and running ads with known platform methods."
+  },
+  {
+   "id": "yw2egk4m94",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Translating and adapting formats to known conventions."
+  },
+  {
+   "id": "t4shhq3mff",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code with a known tool."
+  },
+  {
+   "id": "dtlvf3ey43",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known platform security services and controls."
+  },
+  {
+   "id": "li5t3yuk17",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy: deciding a brand's long-term purpose and positioning."
+  },
+  {
+   "id": "ypam152p4c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physically finding devices and making them safe by hand."
+  },
+  {
+   "id": "lpcilh3rqk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning logistics to known methods; no other facet's act is named."
+  },
+  {
+   "id": "f514s143d0",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Quality control through reviews and testing is checking."
+  },
+  {
+   "id": "isgys6o9f0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Routine input to a set method; typing is minor equipment use."
+  },
+  {
+   "id": "z5kqswzgmy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical therapy on the body; no relationship is named, so not SP."
+  },
+  {
+   "id": "he4tfuedsk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on materials."
+  },
+  {
+   "id": "e41wx7aie8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content to known platform formats."
+  },
+  {
+   "id": "n5ny10lu9r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on implanting procedure on an animal."
+  },
+  {
+   "id": "jqwk9m8qss",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design and testing to set regulatory methods; no other facet's act is named."
+  },
+  {
+   "id": "g0juzcckj3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Following known social rules; close to a trait (\"-\"). Judgement call."
+  },
+  {
+   "id": "lvlyhbur7j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Running ads with known platform tools."
+  },
+  {
+   "id": "prurki4ppc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing code with known tools."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 19.4,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0728876
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

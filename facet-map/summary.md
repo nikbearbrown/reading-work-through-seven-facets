@@ -1,4 +1,4 @@
-# Facet map summary (built 2026-11-27, version 0.1.0)
+# Facet map summary (built 2026-11-28, version 0.2.0)
 
 ## Posting phrases
 
@@ -25,22 +25,22 @@ Postings by number of facets other than Pattern & Association found by phrases:
 | 5 | 1,844 | 3.6% |
 | 6 | 133 | 0.3% |
 
-## Lexicon layer
+## Lexicon layer (lexicon commit 5a2b44df)
 
-| Kind | Entries | PA | ES | SP | MS | CC | CD | EW | NH | Contested | Not yet mapped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| credential | 859 | 817 | 6 | 0 | 0 | 0 | 0 | 36 | 0 | 0 | 0 |
-| skill | 723 | 14 | 4 | 7 | 7 | 2 | 0 | 0 | 1 | 0 | 688 |
-| knowledge | 550 | 550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| tool | 498 | 498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| platform | 219 | 219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| method | 219 | 219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| human-language | 158 | 158 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| library | 129 | 129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| standard | 115 | 115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| programming-language | 112 | 112 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| framework | 85 | 85 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ability | 67 | 14 | 33 | 0 | 1 | 0 | 0 | 0 | 2 | 2 | 15 |
-| markup-language | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| modeling-language | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| style-language | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Kind | Entries | PA | ES | SP | MS | CC | CD | EW | NH | No facet | Contested | Not yet mapped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| credential | 859 | 817 | 6 | 0 | 0 | 0 | 0 | 36 | 0 | 0 | 0 | 0 |
+| skill | 723 | 364 | 145 | 44 | 47 | 17 | 32 | 18 | 1 | 2 | 53 | 0 |
+| knowledge | 550 | 550 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| tool | 498 | 498 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| platform | 219 | 219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| method | 219 | 219 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| human-language | 158 | 158 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| library | 129 | 129 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| standard | 115 | 115 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| programming-language | 112 | 112 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| framework | 85 | 85 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ability | 67 | 15 | 33 | 0 | 2 | 1 | 0 | 0 | 2 | 10 | 4 | 0 |
+| markup-language | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| modeling-language | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| style-language | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

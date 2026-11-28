@@ -1,0 +1,199 @@
+{
+ "batch": 4,
+ "codes": [
+  {
+   "id": "lpt0v9ouhr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Controlling to set targets using financial methods; it doesn't name setting objectives. EW is possible."
+  },
+  {
+   "id": "hheoc0urcl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Drawing by hand on materials is a hands-on physical craft."
+  },
+  {
+   "id": "jpze7pqj3g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Digital image making to a known style; 'by hand' here isn't physical work on materials."
+  },
+  {
+   "id": "ddvoxpkhp6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing documents to a known method."
+  },
+  {
+   "id": "tso1wtx8qe",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Cost analysis and allocation to a known method; it names no cause or counterfactual."
+  },
+  {
+   "id": "vivxc5g99i",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known risk measurement and control methods; it names no decision ownership."
+  },
+  {
+   "id": "p0rsziuazr",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on materials."
+  },
+  {
+   "id": "fuaxn5v1v7",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Individualised help to particular learners, like teaching or coaching a person."
+  },
+  {
+   "id": "hqymi9wcca",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Classifying services into standard codes; a known procedure in a clinical field."
+  },
+  {
+   "id": "bt8p5jsa0c",
+   "facet": "CD",
+   "facet2": "EW",
+   "conf": "M",
+   "note": "Coordinating forces across units; directing an operation involves consequential decisions under stakes."
+  },
+  {
+   "id": "ch3dy4qykj",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating equipment on physical materials."
+  },
+  {
+   "id": "p69ue6ggj9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reading and producing diagrams with standard symbols."
+  },
+  {
+   "id": "wg63b9wswc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Combining risk measures by known method; modelling without cause or counterfactual."
+  },
+  {
+   "id": "jrbj7k9am7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Establishing facts means reconstructing how an event happened. MS is also plausible."
+  },
+  {
+   "id": "afgwin6zn7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Engineering design built to known methods."
+  },
+  {
+   "id": "yzu8eoggb2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Using known channels and tools; it names no trust or ongoing relationship."
+  },
+  {
+   "id": "k6v44yitma",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Design produced to known methods and conventions."
+  },
+  {
+   "id": "hoqqec103u",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Presenting information is PA; physically leading groups on site may also need ES."
+  },
+  {
+   "id": "k5tlhu5agn",
+   "facet": "ES",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Hands-on nursing of newborn bodies; the definition also names care for particular infants."
+  },
+  {
+   "id": "y8wzz8ajez",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing clear, economical writing; a skill with an act, not a trait."
+  },
+  {
+   "id": "inav67iamu",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Investigating and explaining changes means finding their causes, beyond plain comparison."
+  },
+  {
+   "id": "ud1kx8zgr6",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Explaining the differences from budget means finding why results diverged."
+  },
+  {
+   "id": "rzn1t3msf7",
+   "facet": "CD",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Coordinating the transition across parties; readiness checks are verification."
+  },
+  {
+   "id": "ljshci25ww",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building low-level software to known technical methods."
+  },
+  {
+   "id": "vo3gm200qd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning event logistics to a known method; it names no institutional coordination."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 24.0,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0848956
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

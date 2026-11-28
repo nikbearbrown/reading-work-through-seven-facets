@@ -1,0 +1,199 @@
+{
+ "batch": 8,
+ "codes": [
+  {
+   "id": "w4geod402w",
+   "facet": "CC",
+   "facet2": "EW",
+   "conf": "M",
+   "note": "Working out what happened in suspected misconduct is CC; recommending action on it is a consequential decision."
+  },
+  {
+   "id": "v046w359dh",
+   "facet": "SP",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Teaching particular students; noticing in the moment what they need and adjusting is MS."
+  },
+  {
+   "id": "pcpzpx5lmm",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Manual lymph drainage and compression are hands-on procedures on bodies."
+  },
+  {
+   "id": "tq6vfkwyq9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Running plans with set procedures, calculations and records."
+  },
+  {
+   "id": "h2ucxi6cxx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods and domain knowledge."
+  },
+  {
+   "id": "ic97ot6pm9",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Monitoring and detection mean watching for anomalies, which is MS."
+  },
+  {
+   "id": "nrksbh186s",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on craft laying physical materials."
+  },
+  {
+   "id": "btb285ynqv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Following conventions in transactional calls; no relationship or trust is named."
+  },
+  {
+   "id": "k9f0ahmyf1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating heavy equipment."
+  },
+  {
+   "id": "s00v9m81ez",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Getting customers to keep renewing suggests an ongoing relationship, but trust is not named. A borderline call."
+  },
+  {
+   "id": "w3b92k0bn0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Hands-on work with paint; the guide does not settle artistic production. Best call."
+  },
+  {
+   "id": "nprxj06a8r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting up and running machinery is operating equipment."
+  },
+  {
+   "id": "j95dttpz2w",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Designing to known methods; verifying the circuits is a distinct checking act."
+  },
+  {
+   "id": "l2t1b5hgd3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Clerical procedures; the medical setting does not change the facet."
+  },
+  {
+   "id": "s479attn3c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical surgical procedure on the body."
+  },
+  {
+   "id": "psbb6fbfk4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rests on using the senses to judge physical colour against a reference."
+  },
+  {
+   "id": "h2cjyjeoa7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Mostly knowing software tools rather than physical operation. Unclear whether a smartphone counts as equipment under rule 3."
+  },
+  {
+   "id": "yegnhni99h",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A general trait that names no specific act."
+  },
+  {
+   "id": "jk0b68hkct",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure."
+  },
+  {
+   "id": "ihw2qwek3f",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Advising from technical knowledge of a known product domain."
+  },
+  {
+   "id": "khu10n7d7g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Tracking versions and changes by set procedure; checking is not named."
+  },
+  {
+   "id": "d86tb3zsu0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing technical drawings to known conventions."
+  },
+  {
+   "id": "vb3ht42xuh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining and recording requirements to a standard method."
+  },
+  {
+   "id": "l6wcns768h",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Judging whether a programme works and meets its goals is evaluation, which is MS."
+  },
+  {
+   "id": "nxe5r570bd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design to known methods; the definition names no other facet's act."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 26.3,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.07884759999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

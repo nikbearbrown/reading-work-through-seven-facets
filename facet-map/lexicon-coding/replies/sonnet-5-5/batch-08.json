@@ -1,0 +1,199 @@
+{
+ "batch": 8,
+ "codes": [
+  {
+   "id": "w4geod402w",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Establishing facts of misconduct is reconstructing what happened; recommending action is secondary."
+  },
+  {
+   "id": "v046w359dh",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Adjusting to particular students' words and needs in the moment; teaching particular people."
+  },
+  {
+   "id": "pcpzpx5lmm",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on treatment such as manual lymph drainage and compression on bodies."
+  },
+  {
+   "id": "tq6vfkwyq9",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering plans to known rules and calculations; record-keeping."
+  },
+  {
+   "id": "h2ucxi6cxx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods; domain and tool knowledge."
+  },
+  {
+   "id": "ic97ot6pm9",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Monitoring and detection means watching for anomalies; response is secondary."
+  },
+  {
+   "id": "nrksbh186s",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on craft with bricks, stone and mortar."
+  },
+  {
+   "id": "btb285ynqv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional call handling to known conventions; no particular relationship named."
+  },
+  {
+   "id": "k9f0ahmyf1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating heavy machines; equipment operation is ES."
+  },
+  {
+   "id": "s00v9m81ez",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Ongoing customer relationship supports renewal, but could be transactional service (PA); judgement call."
+  },
+  {
+   "id": "w3b92k0bn0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "L",
+   "note": "Hands-on painting of the physical world; could be PA as producing to method."
+  },
+  {
+   "id": "nprxj06a8r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting up and running machinery is operating equipment."
+  },
+  {
+   "id": "j95dttpz2w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Specifying and laying out circuits to known methods; verification is part of it."
+  },
+  {
+   "id": "l2t1b5hgd3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Clerical scheduling, records and billing to known procedures."
+  },
+  {
+   "id": "s479attn3c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure cutting tissue."
+  },
+  {
+   "id": "psbb6fbfk4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Matching colour to a reference relies on sensory perception of the physical product."
+  },
+  {
+   "id": "h2cjyjeoa7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Knowing and using tools and features; touchscreen use is not hands-on in the ES sense."
+  },
+  {
+   "id": "yegnhni99h",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "General trait of adjusting; names no specific act any facet carries."
+  },
+  {
+   "id": "jk0b68hkct",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Surgical hands-on procedure on a body."
+  },
+  {
+   "id": "ihw2qwek3f",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Advising on technical SAP systems; knowing tools and domains."
+  },
+  {
+   "id": "khu10n7d7g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Tracking versions and settings to a known method; record-keeping."
+  },
+  {
+   "id": "d86tb3zsu0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing technical drawings to a known method, even by hand."
+  },
+  {
+   "id": "vb3ht42xuh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Defining and recording requirements to a method; could be CD, but no negotiation named."
+  },
+  {
+   "id": "l6wcns768h",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Evidence gathering and analysis is data analysis; judging goals is not named as causal; could be CC."
+  },
+  {
+   "id": "nxe5r570bd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing and building software structure to known methods."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.4,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030327800000000002
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

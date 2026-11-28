@@ -1,0 +1,199 @@
+{
+ "batch": 20,
+ "codes": [
+  {
+   "id": "znkj1vnxbh",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning a facility to known engineering methods; no checking, causal or decision act named."
+  },
+  {
+   "id": "dv5vi280tf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing promotion through known channels; transactional, not relational."
+  },
+  {
+   "id": "l6oh8z1sgb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing and designing branching narratives to known forms; a production act."
+  },
+  {
+   "id": "m2b1i9wyd7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Sorting data into set categories is classification."
+  },
+  {
+   "id": "v2qchw97mc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Restoring from backups follows known procedure; definition names no diagnosis of the cause."
+  },
+  {
+   "id": "lvhuz40oz5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Processing payments by routine procedure."
+  },
+  {
+   "id": "wvrwtap8yd",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reviewing plans for code compliance is checking."
+  },
+  {
+   "id": "flcu1xych1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Marketing through known channels; production act."
+  },
+  {
+   "id": "uxc5mcnmd3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Preparing and giving presentations; leaders own the decision, not the presenter."
+  },
+  {
+   "id": "y8avl54v9o",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Operating imaging equipment on the body; also looking out for abnormalities."
+  },
+  {
+   "id": "qcse7xh7on",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying software engineering methods to operations; no specific checking or causal act named."
+  },
+  {
+   "id": "nnpo33gfsf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional welcome excluded from SP; no other facet clearly fits, so PA by default."
+  },
+  {
+   "id": "kns9ez1tsx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Knowing tools and choosing among them; knowledge of tools."
+  },
+  {
+   "id": "f8yrj15jmk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical installation in a mine or tunnel."
+  },
+  {
+   "id": "veknequ9pu",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Checking documents for accuracy, completeness and validity."
+  },
+  {
+   "id": "g5ll2usbzr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing a factual report to a set method; no causal reconstruction named."
+  },
+  {
+   "id": "dk62ws37y4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reporting and writing news; production act."
+  },
+  {
+   "id": "c4n1w9e67s",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Judging food through taste, smell, texture and sight: sensory work."
+  },
+  {
+   "id": "fkzcbz8lh3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Running routine operations to known procedures; staffing does not make it cross-group coordination."
+  },
+  {
+   "id": "q60gtmjw9s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Research and evidence synthesis; weighing options could suggest CC or CD, but none is named clearly."
+  },
+  {
+   "id": "fbmyyojcj3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing or reading drawings to standard conventions."
+  },
+  {
+   "id": "dz5xjcq45r",
+   "facet": "EW",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Making decisions is central; using analysed data is a second, distinct capacity."
+  },
+  {
+   "id": "oo0nr1tiif",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering network addressing by known methods."
+  },
+  {
+   "id": "j0ybg3llnc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Administering identities and access to known rules; no review or audit act named."
+  },
+  {
+   "id": "a2jaki06vt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing teaching content; no particular learner relationship."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 22.6,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0803156
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

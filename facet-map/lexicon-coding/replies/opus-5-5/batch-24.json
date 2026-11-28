@@ -1,0 +1,199 @@
+{
+ "batch": 24,
+ "codes": [
+  {
+   "id": "nohrtfqkb7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating firms against established ESG frameworks; no checking, cause or value-weighing act is named."
+  },
+  {
+   "id": "d7urfz2hhb",
+   "facet": "MS",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Verifying that equipment works as intended is MS; writing test plans to a set method is PA."
+  },
+  {
+   "id": "fyins3tz6o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Statistical modelling to a known actuarial method; no cause or counterfactual is named."
+  },
+  {
+   "id": "n753kuxhfv",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical loading, moving and securing of freight."
+  },
+  {
+   "id": "s5x2ee25w1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on instrument handling and physical support during surgery."
+  },
+  {
+   "id": "n8ihj4als1",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Working with outside organisations and keeping their support; stakeholder alignment."
+  },
+  {
+   "id": "xiupcoba2m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing and coding to known technical constraints."
+  },
+  {
+   "id": "x5fnpmr8pm",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "L",
+   "note": "Establishing facts means reconstructing what happened. Deciding the resolution could be EW, but the stakes are unclear."
+  },
+  {
+   "id": "chya8hfm4m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual designs; the definition names no other facet's act."
+  },
+  {
+   "id": "ysg81p4vz1",
+   "facet": "EW",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Owning the team's technical direction and decisions; mentoring particular people is a distinct second capacity."
+  },
+  {
+   "id": "e2co6cr2s0",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Assessing and controlling vendor risk is closest to audit and oversight. It could also be CD governance."
+  },
+  {
+   "id": "qpdq0k0dbj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building web elements to known methods."
+  },
+  {
+   "id": "tz7ipk5s96",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork is CD at medium confidence (rule 7)."
+  },
+  {
+   "id": "foom4y38p0",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Observability means watching machine behaviour for anomalies. The definition is thin."
+  },
+  {
+   "id": "dcu238b2o0",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Inspection is checking (MS). Examining brakes, tyres and fluids hands-on is a distinct physical capacity."
+  },
+  {
+   "id": "bdzgbz9dry",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Recruiting follows a known method. Assessing candidates is not checking work; the guide does not settle this."
+  },
+  {
+   "id": "benjtuhjh1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales with no trust or ongoing relationship named, so not SP (rule 4)."
+  },
+  {
+   "id": "s9b2klic4m",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on materials."
+  },
+  {
+   "id": "mgqa6kj100",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising progress in regular reports to a set format."
+  },
+  {
+   "id": "f1qxsirpfn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing and publishing content and reports; replying to followers is not a relationship with particular people."
+  },
+  {
+   "id": "pxvhwldzm8",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Non-coercive questioning of particular people rests on interpersonal handling. It could also be PA (structured method) or CC."
+  },
+  {
+   "id": "jt5tote9cr",
+   "facet": "SP",
+   "facet2": "CD",
+   "conf": "M",
+   "note": "Coaching particular staff is SP; leading a team toward targets is a distinct team capacity."
+  },
+  {
+   "id": "leu6zjs1w7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reconstructing how an event happened from physical evidence."
+  },
+  {
+   "id": "c6mr2nxzm3",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rests on working out what is causing the problem; the resolution follows from that."
+  },
+  {
+   "id": "zko5ukvqdy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on patients: drawing and preparing blood samples."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 27.8,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0901236
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

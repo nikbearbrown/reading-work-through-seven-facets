@@ -1,0 +1,199 @@
+{
+ "batch": 14,
+ "codes": [
+  {
+   "id": "acez55e1cs",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical treatment of food materials: canning, drying, salting, pickling."
+  },
+  {
+   "id": "sa8c6ibu44",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Manual shaping of physical material by hand."
+  },
+  {
+   "id": "jj1y0opj8n",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on sewing work on garments; fitting a customer is transactional, not SP."
+  },
+  {
+   "id": "mzkgkg9ifg",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Governance: defining institutional policies and approval conditions."
+  },
+  {
+   "id": "bbof3wb8ob",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles to move loads; rule 3 example."
+  },
+  {
+   "id": "t31z5bfk2b",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "L",
+   "note": "Rule 6 lists diagnosis as CC, but definition stresses naming a problem, not finding its cause."
+  },
+  {
+   "id": "m2oxlvpoy1",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Checking runoff meets permit limits; physical field sampling is a distinct second capacity."
+  },
+  {
+   "id": "ws2h68hqic",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Overseeing an organisation's operations across staff and functions; management isn't clearly settled by the guide."
+  },
+  {
+   "id": "on40gkkbwj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Processing claims through a known procedure; investigation not framed as finding causes."
+  },
+  {
+   "id": "fs6373xpc6",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counseling particular people toward work goals."
+  },
+  {
+   "id": "a9jtam6w1r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Arranging and promoting products by known methods."
+  },
+  {
+   "id": "pb9jup7p6r",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy: deciding positioning, pricing and channels; rule 8."
+  },
+  {
+   "id": "mh47qupg6x",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Advising on diet using domain knowledge; no trust or ongoing relationship named, so not SP."
+  },
+  {
+   "id": "e7mr0f9vmv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing or reading technical drawings to a known convention."
+  },
+  {
+   "id": "k99ngi7x73",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Compiling and designing maps from data by known methods."
+  },
+  {
+   "id": "k8wsre0m9r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing written technical content."
+  },
+  {
+   "id": "crm3w31oq7",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Names a preference or trait, not an act."
+  },
+  {
+   "id": "kbdcdytq6a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Interpreting drawings using known conventions."
+  },
+  {
+   "id": "e103dsfem0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Operating camera equipment with physical presence at patients and specimens."
+  },
+  {
+   "id": "acn72xigji",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing layouts to a known design method."
+  },
+  {
+   "id": "wcem2h6zih",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on outdoor physical work and equipment use."
+  },
+  {
+   "id": "cou13tvs4x",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying equipment to patients' bodies; hands-on treatment procedure."
+  },
+  {
+   "id": "noa3cr0ize",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Broad bundle of everyday practical know-how; no single act or facet clearly named."
+  },
+  {
+   "id": "mnys3u3va3",
+   "facet": "MS",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Reasoning about correctness is checking; complexity analysis applies known methods."
+  },
+  {
+   "id": "t1845bgn6q",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Running organisational operations across staff and functions; the guide doesn't settle how to code management."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 23.4,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.08242359999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

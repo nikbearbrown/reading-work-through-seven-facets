@@ -1,0 +1,199 @@
+{
+ "batch": 3,
+ "codes": [
+  {
+   "id": "u9lvovjv7p",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "No facet covers originality; testing ideas and framing problems fits MS best. Judgement call."
+  },
+  {
+   "id": "alkq3wmgp5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applies known tools and scripts to routine finance tasks."
+  },
+  {
+   "id": "kut5s14k79",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Plain teamwork toward a shared goal; rule 7 gives medium confidence."
+  },
+  {
+   "id": "jklg8c984x",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Watches for signs of nerve injury during surgery; also operates electrical test equipment."
+  },
+  {
+   "id": "syt4e7l62v",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Therapeutic support for particular people's emotional and mental health."
+  },
+  {
+   "id": "mlkbn5wox3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "roimjkavj1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing records and specifications to known conventions."
+  },
+  {
+   "id": "oz39xhtj91",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Defining a brand promise reads as strategy, though it could also be method-based marketing."
+  },
+  {
+   "id": "q30r29eun4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on tissue with needle and thread."
+  },
+  {
+   "id": "q6he1cwe1i",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical rehabilitation of bodies; the definition does not mention a trusting relationship."
+  },
+  {
+   "id": "jc0wllogrr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applies a known clinical assessment procedure; names no cause-finding or checking."
+  },
+  {
+   "id": "g32rgj6uc5",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A tendency or habit rather than a specific act."
+  },
+  {
+   "id": "ipfsxmf9ys",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Selecting and organising existing material is classifying and producing work."
+  },
+  {
+   "id": "o0bkdduxor",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing copy with known tools."
+  },
+  {
+   "id": "cv3d24xm4v",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Care and support for particular grieving people."
+  },
+  {
+   "id": "l4yp5azrbp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Setting up and running physical equipment."
+  },
+  {
+   "id": "xramob4558",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applies a short validated tool, which is a known method."
+  },
+  {
+   "id": "rqhxwxpej4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing interface text to known usability practice."
+  },
+  {
+   "id": "qrnkinzz01",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Designing movement sequences; the definition names design, not bodily performance. Unclear call."
+  },
+  {
+   "id": "h6mztjfv7b",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Financial modelling and estimation; names no explicit cause or counterfactual change."
+  },
+  {
+   "id": "t8vokn2xgs",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing a standard project document. The act is documenting, not owning the objectives."
+  },
+  {
+   "id": "lmnl567ljy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Composing and arranging to craft methods; no other facet is named."
+  },
+  {
+   "id": "sday7dmv3r",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Product development method; refining flavours likely depends on taste, though the definition doesn't say so."
+  },
+  {
+   "id": "ihoes4l8q2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and applying a technical tool domain."
+  },
+  {
+   "id": "jwu8ona3vz",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional outreach and admissions; no trust or relationship named, so not SP."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 23.4,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0803036
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

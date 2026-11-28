@@ -1,0 +1,199 @@
+{
+ "batch": 25,
+ "codes": [
+  {
+   "id": "wbofx399g8",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Playing an instrument is bodily, sensorimotor skill with hands on a physical instrument."
+  },
+  {
+   "id": "y7r5n6cczl",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Investigation reconstructing how trafficking operates; surveillance and evidence tracing. Reconstructing events is CC."
+  },
+  {
+   "id": "h8tb04y8ia",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Working through institutions and government agencies; relationships are institutional rather than personal trust."
+  },
+  {
+   "id": "rtmy2yzpq1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Arranging syndicated loans follows known financial procedure; some coordination of lenders but method-driven."
+  },
+  {
+   "id": "xu2crck16y",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual assets to known methods and tools."
+  },
+  {
+   "id": "bd1njmfufc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing drawings to standard methods and codes; production to known method."
+  },
+  {
+   "id": "c8wpsdiotb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying coding rules to medical records; classification to a known method."
+  },
+  {
+   "id": "rd3adykyyr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Protecting networks applies known tools and rules; no checking or causal act named specifically."
+  },
+  {
+   "id": "qdp11s2pja",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Shaping and promoting messaging; communications production to known methods."
+  },
+  {
+   "id": "pgdna467wt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known medical standards in examinations; clinical procedure to a standard. Could be ES."
+  },
+  {
+   "id": "v6zacfwhge",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Examining a product to judge quality is evaluative checking; could be PA analysis. Best call MS."
+  },
+  {
+   "id": "zcduq1duac",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on building and installing of physical structures."
+  },
+  {
+   "id": "xa9fefssz7",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Watching for anomalies missed by automated tools; noticing something wrong."
+  },
+  {
+   "id": "xbnzpi95t0",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular learners; teaching a particular person is SP, though group instruction possible."
+  },
+  {
+   "id": "bt632lzc9o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Advising clients on design is domain knowledge; no ongoing trust named, so not SP."
+  },
+  {
+   "id": "zh5hk9g8gz",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on materials."
+  },
+  {
+   "id": "pe7v46ydhy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Operating broadcast tools to produce live content; tool knowledge, not physical-world sensorimotor work."
+  },
+  {
+   "id": "q12fvgzu4o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Data analysis to a known method; finding themes, no cause or experiment named."
+  },
+  {
+   "id": "vvi21j5xkg",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating across a care team; coordination across groups."
+  },
+  {
+   "id": "u7uo9jl0hd",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on handling of instruments and patients in a physical procedure."
+  },
+  {
+   "id": "om33zxs7ew",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing marketing content to known methods; transactional promotion, not particular relationships."
+  },
+  {
+   "id": "ii8017l1zt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing consistent messaging and content to known methods."
+  },
+  {
+   "id": "xes1w8d3wv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying computational methods and software; modelling is PA absent causal framing."
+  },
+  {
+   "id": "v1596zg3wx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing slide materials with known tools and design methods."
+  },
+  {
+   "id": "i8582a4ibj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known optimisation methods and tools; no cause-finding named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 11.3,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0307498
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

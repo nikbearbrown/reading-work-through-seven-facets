@@ -1,0 +1,199 @@
+{
+ "batch": 17,
+ "codes": [
+  {
+   "id": "ovqzr0d4p1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Technical solution design and product demos to known methods; transactional sales support, not trust relationship."
+  },
+  {
+   "id": "n5btboalij",
+   "facet": "CD",
+   "facet2": "EW",
+   "conf": "M",
+   "note": "Guiding people and setting direction across an organisation: institutional coordination plus setting objectives."
+  },
+  {
+   "id": "sno6247mi1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing a design artefact to known craft methods."
+  },
+  {
+   "id": "eg3xtq24wx",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Running operations of teams, tournaments and organisations: coordination through institutions."
+  },
+  {
+   "id": "w2wz06zqsr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Articulating benefits and comparisons to a known marketing method; producing a statement."
+  },
+  {
+   "id": "jnbv0d79jr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Designing screens and interactions to known design methods."
+  },
+  {
+   "id": "umb2usakhd",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on fitting of panels to walls; physical work on materials."
+  },
+  {
+   "id": "ewrib5426u",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure on a body."
+  },
+  {
+   "id": "vz3nkb9mr7",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Deciding what a product should achieve: strategy and setting objectives."
+  },
+  {
+   "id": "cw49d7xovz",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning multichannel campaigns to a known marketing method."
+  },
+  {
+   "id": "seav9a4lez",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Technical systems integration using tools and domain knowledge."
+  },
+  {
+   "id": "i77a6xif9h",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Clinician applies counselling and treatment to a particular client; could be PA procedure."
+  },
+  {
+   "id": "yx51ztocqi",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Finding and ranking weaknesses by known method; scanning, not checking work or causes."
+  },
+  {
+   "id": "q0idp0h02o",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating likely effects of policies and alternatives: estimating outcomes under change."
+  },
+  {
+   "id": "fmysag6ovk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing motion graphics to known craft methods."
+  },
+  {
+   "id": "i6hs4i5v7l",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on setting of pieces into a surface; physical craft with materials."
+  },
+  {
+   "id": "rceefsac3b",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing files from content to a known method, often automated."
+  },
+  {
+   "id": "jfngdt55mz",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Marketing method producing events and experiences; could be ES presence or CD. Defaulting to PA."
+  },
+  {
+   "id": "gx7y9n0km8",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Sourcing, buying and receiving to known procurement methods; transactional negotiation."
+  },
+  {
+   "id": "id244h1e6v",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A tendency or trait naming no specific act."
+  },
+  {
+   "id": "jfqj25il68",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Assessing impact of a failure or action: estimating what would happen under a change."
+  },
+  {
+   "id": "ekceelb9fw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Legal drafting and review applying a known procedure; review is of documents to set terms."
+  },
+  {
+   "id": "tyrb602g6y",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Organising event services to known methods; transactional arrangement."
+  },
+  {
+   "id": "rs9ggylkfu",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Persuading others without authority; organisational alignment, though not a defined particular relationship."
+  },
+  {
+   "id": "v0acf8nnh1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Assigning standard codes by known rules."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.8,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0302478
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

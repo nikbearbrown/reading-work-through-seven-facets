@@ -1,0 +1,199 @@
+{
+ "batch": 12,
+ "codes": [
+  {
+   "id": "z4t6jz6jpg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on procedure on patients' bodies: drawing blood."
+  },
+  {
+   "id": "pgwo2h5tp6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building data representations to known methods."
+  },
+  {
+   "id": "z3g31q33r8",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Playing a percussion instrument with mallets is a bodily, sensorimotor act."
+  },
+  {
+   "id": "c4t9cpgtn7",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Adaptability reads as a disposition naming no specific act; guide doesn't clearly settle it."
+  },
+  {
+   "id": "kdkvzqst2k",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Recognising hazards means noticing something wrong; likelihood/severity judgement could also suggest CC."
+  },
+  {
+   "id": "pmjnab076s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing security controls and systems to established methods and domain knowledge."
+  },
+  {
+   "id": "r87rnj12pg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical cosmetic procedures performed on bodies."
+  },
+  {
+   "id": "rtsyeenys6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales with no trust or relationship named, so not SP."
+  },
+  {
+   "id": "zobx6cbtk7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content to a known marketing method."
+  },
+  {
+   "id": "ft1f82qoac",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Knowing and applying cloud networking tools and services."
+  },
+  {
+   "id": "m4rbaj4f3l",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Routine accounts payable procedure; the checking is part of a set method."
+  },
+  {
+   "id": "r4pk7tmtns",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure using instruments and a camera."
+  },
+  {
+   "id": "mhz7f3lsy1",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular patients and caregivers to manage their condition."
+  },
+  {
+   "id": "ayfys0y242",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Recording and paperwork done to a known procedure."
+  },
+  {
+   "id": "kcp0rea4hd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Scheduling content to station practice; choosing what to broadcast might suggest EW, but stakes aren't named."
+  },
+  {
+   "id": "jy5t5pwupo",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying markup tags to a known method."
+  },
+  {
+   "id": "rbg0r9t749",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading technical drawings to conventions."
+  },
+  {
+   "id": "jb38910wps",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning storage and movement with known methods; no cross-group coordination named."
+  },
+  {
+   "id": "fr456cdv5u",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Checking predictions against outcomes to see if confidence is right."
+  },
+  {
+   "id": "qayw96u2hz",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Examining one's own assumptions and work to improve it."
+  },
+  {
+   "id": "g6mzlifyu3",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating a team, schedule and reviews to produce a bid."
+  },
+  {
+   "id": "b3ponnfgfv",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Auditing others' coding for accuracy and compliance."
+  },
+  {
+   "id": "gkooziad4f",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing control programs on a specific platform."
+  },
+  {
+   "id": "gov0d8zbms",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "A trait of recovering from setbacks; names no act."
+  },
+  {
+   "id": "weh7we1w6p",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organising writing to a standard planning method."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 22.2,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.07334760000000001
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

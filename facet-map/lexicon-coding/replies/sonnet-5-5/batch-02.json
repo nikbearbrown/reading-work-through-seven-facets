@@ -1,0 +1,199 @@
+{
+ "batch": 2,
+ "codes": [
+  {
+   "id": "nr9nocn8r3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Applying known analytic method to cases; no cause, checking or decision ownership named. Recommendations borderline EW/MS."
+  },
+  {
+   "id": "xvm42di96q",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "H",
+   "note": "Strategy: choosing long-term direction, weighing goals and risks; owning consequential decision."
+  },
+  {
+   "id": "n1iikcimhd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional persuasion to prospects; no ongoing relationship named, so not SP. Producing a presentation to method."
+  },
+  {
+   "id": "qx1zxjygen",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building a layout from schematic to known design rules and tools."
+  },
+  {
+   "id": "m9s424jy6t",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building interactive 3D content with known tools and methods."
+  },
+  {
+   "id": "h80iveytxm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying legal rules and domain knowledge to a situation; known-method legal skill is PA."
+  },
+  {
+   "id": "nef5zcgpal",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Sales to providers; transactional, no trust or ongoing relationship named; domain product knowledge."
+  },
+  {
+   "id": "hdbcz2nnh2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Using computers, software and online tools; knowing tools."
+  },
+  {
+   "id": "f247pyw2ly",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional customer service answering questions; not SP without trust or ongoing relationship."
+  },
+  {
+   "id": "e5k66q2jzl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on installing and maintaining equipment; monitoring and incident response secondary."
+  },
+  {
+   "id": "hyiokkty1d",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Operating conferencing software to hold meetings; tool use, not physical equipment work."
+  },
+  {
+   "id": "k9120963t9",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Monitoring navigation, machinery and safety for anomalies; also physical presence aboard."
+  },
+  {
+   "id": "gomxwo1cp5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Editing documents to correct errors and update terms by known method; error-correcting borderline MS."
+  },
+  {
+   "id": "n71b651xn5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and managing ads with a known platform's tools."
+  },
+  {
+   "id": "qhvqe6edu5",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Purchasing ad space; transactional negotiation with domain knowledge; no relationship named."
+  },
+  {
+   "id": "eub20prvvq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Valuing assets by known financial and legal procedure."
+  },
+  {
+   "id": "pfrqi7iiw7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Finding and managing sponsors; transactional, no trust named; could be CD or SP."
+  },
+  {
+   "id": "vaxzb7mo9m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods and tools."
+  },
+  {
+   "id": "tccw7yyw7f",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Planning, running and promoting services; general management, no named facet act; could be CD."
+  },
+  {
+   "id": "tws2xkl10q",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Hands-on measurement of materials; checking against a specification."
+  },
+  {
+   "id": "z2atmy7yji",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing content to known methods and tools."
+  },
+  {
+   "id": "x4z2f6ku0u",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Showing a product remotely with screen sharing; tool use and presenting."
+  },
+  {
+   "id": "rywn4mucmx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Selling through partners; partner relationships hint CD or SP but not named; default PA."
+  },
+  {
+   "id": "tkhv6cm0yg",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "o1bclljhfa",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Checks that software meets requirements: quality control is checking."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 11.2,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0308938
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

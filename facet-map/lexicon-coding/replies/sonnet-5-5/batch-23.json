@@ -1,0 +1,199 @@
+{
+ "batch": 23,
+ "codes": [
+  {
+   "id": "xdzjh8o7c2",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on treatment of soil with materials; physical procedure on materials. Could be PA knowledge."
+  },
+  {
+   "id": "taiw4yzkww",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Deploying and integrating models to known method; monitoring is part but build/deploy dominates."
+  },
+  {
+   "id": "s5lmgnd1je",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "L",
+   "note": "Monitoring and improving efficiency; closest to checking/monitoring. Could be PA or CD."
+  },
+  {
+   "id": "rlkshw2yiw",
+   "facet": "CD",
+   "facet2": "SP",
+   "conf": "L",
+   "note": "Employer-workforce relations via institutional processes; grievances involve particular people. Best call."
+  },
+  {
+   "id": "cf0cldbloe",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known method to weather and performance data to plan route and fuel."
+  },
+  {
+   "id": "tu36v4sy7c",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Troubleshooting live systems is finding causes; monitoring secondary."
+  },
+  {
+   "id": "tnm02b9fyp",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a motor vehicle is hands-on equipment operation."
+  },
+  {
+   "id": "w1zri6d3wg",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Deciding approach and positioning is strategy/setting objectives."
+  },
+  {
+   "id": "ct5cj0dk4m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Rote typing to a known method; keypad is physical but work is data production."
+  },
+  {
+   "id": "h27ahjbfu2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Gathering and reporting news with digital tools; producing to known method."
+  },
+  {
+   "id": "cifv2by5mk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical handling and preparation of specimens."
+  },
+  {
+   "id": "ttvro9fv4i",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Choosing and scheduling shows; could be EW strategy, but reads as scheduling to known method."
+  },
+  {
+   "id": "mrowqrn1dp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Making and analysing maps with tools; data analysis without cause."
+  },
+  {
+   "id": "d04egvyo8m",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Therapy with particular children; relationship and care carry the work."
+  },
+  {
+   "id": "sixghka9vw",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design to known methods and usability rules."
+  },
+  {
+   "id": "g351fd3uhq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physical presence and hand signals guiding equipment during a lift."
+  },
+  {
+   "id": "qvfxi4tty4",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change and stakeholder engagement are institutional work."
+  },
+  {
+   "id": "tou8ocnk8g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Installing, configuring, testing systems to known method."
+  },
+  {
+   "id": "d3zbc9cgeu",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Managing messaging across organisational audiences; institutional communication. Could be PA."
+  },
+  {
+   "id": "aeainj02qw",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure on the body."
+  },
+  {
+   "id": "pnzuc15c5j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing loan terms using financial rules and known methods."
+  },
+  {
+   "id": "r6evkrcg5x",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual design to known conventions."
+  },
+  {
+   "id": "j6lsmpnya0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical erection of structures with materials."
+  },
+  {
+   "id": "u8d4rbiuwn",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design and planning to known methods and domain knowledge."
+  },
+  {
+   "id": "pfp23xemlu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying standard lab methods to characterise; no cause or experiment named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.5,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030149799999999997
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "batch": 26,
+ "codes": [
+  {
+   "id": "ul70j17833",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a vessel physically; rule 3 vehicle operation."
+  },
+  {
+   "id": "dwli80bqlh",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Administering systems to known methods; monitoring performance adds a checking element."
+  },
+  {
+   "id": "im4b8pvk0p",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining long-term strategy is EW under rule 8; customer relationships are not particular people."
+  },
+  {
+   "id": "bnylef8og4",
+   "facet": "MS",
+   "facet2": "SP",
+   "conf": "L",
+   "note": "Evaluating needs is assessment; patient relationship possibly SP. Guide unclear between PA, MS and SP."
+  },
+  {
+   "id": "gejo2dg8b2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Drafting a legal document to known form; rule 1."
+  },
+  {
+   "id": "mgli64p2b6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Design to known accessibility standards and methods."
+  },
+  {
+   "id": "ocy9gvs6bk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building or running programs to a known method."
+  },
+  {
+   "id": "v2lrywem7h",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure on the body."
+  },
+  {
+   "id": "ww0gm8s6qt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and organising data descriptions to known methods."
+  },
+  {
+   "id": "pjgqggil05",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing persuasive text; no other facet named."
+  },
+  {
+   "id": "wvu9e4r2lk",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Arranging elements to design conventions; production work."
+  },
+  {
+   "id": "l0jwqadljy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on construction with materials."
+  },
+  {
+   "id": "xq9g4ouati",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transactional sales with no trust or relationship named, so not SP under rule 4."
+  },
+  {
+   "id": "zq3dwmyih3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing documents to a known format; framing the 'why' only implied."
+  },
+  {
+   "id": "aa2ix4mtc5",
+   "facet": "SP",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Reading and conveying meaning with people, using body and senses; guide doesn't settle this."
+  },
+  {
+   "id": "zva5cuwjey",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis with no cause or counterfactual named; rule 6."
+  },
+  {
+   "id": "nvodwxcih5",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on building materials."
+  },
+  {
+   "id": "wbm3a667jj",
+   "facet": "CC",
+   "facet2": "ES",
+   "conf": "H",
+   "note": "Diagnosing faults is troubleshooting; fixing machines is hands-on."
+  },
+  {
+   "id": "zuku9j3qd4",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Physically containing hazardous releases; hands-on procedures."
+  },
+  {
+   "id": "z65i1huof4",
+   "facet": "CC",
+   "facet2": "CD",
+   "conf": "L",
+   "note": "Estimating performance under shocks is counterfactual; involves organisations. PA possible too."
+  },
+  {
+   "id": "ctuf7ymnjc",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Engineering to known methods; installing and maintaining equipment is hands-on."
+  },
+  {
+   "id": "d8opmi1fio",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Finding the cause of a deviation is root-cause work; rule 6."
+  },
+  {
+   "id": "isam351nfh",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on surgical procedure on the body."
+  },
+  {
+   "id": "zhx1j34swl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Technical connection of systems to known methods; not institutional coordination."
+  },
+  {
+   "id": "cezarn1svy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on cleaning and polishing of a vehicle."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [
+     "code every id exactly once; missing ['aa2ix4mtc5', 'cezarn1svy', 'ctuf7ymnjc', 'd8opmi1fio', 'isam351nfh'], extra []"
+    ],
+    "seconds": 15.8,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.061507599999999996
+   },
+   {
+    "attempt": 2,
+    "errors": [],
+    "seconds": 14.1,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.060563599999999995
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

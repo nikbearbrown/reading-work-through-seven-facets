@@ -1,0 +1,199 @@
+{
+ "batch": 9,
+ "codes": [
+  {
+   "id": "tmgks8isxz",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Caring for and teaching particular young children; care and teaching are SP."
+  },
+  {
+   "id": "ag3vzgxdjd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing to known instructional and UX methods; building to method."
+  },
+  {
+   "id": "n5hfz8pq8g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional negotiation, no trust or ongoing relationship named; guide doesn't settle negotiation."
+  },
+  {
+   "id": "vzdpk860cj",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Therapy for particular people; could be PA as applying known protocols."
+  },
+  {
+   "id": "s14nnt0n9p",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on mounting and adjusting of machine equipment."
+  },
+  {
+   "id": "qrqmsx9knd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Planning space and equipment to known methods and domain rules."
+  },
+  {
+   "id": "kdr2xylcht",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Tool use for data analysis; no cause or experiment named."
+  },
+  {
+   "id": "vd34jqks0j",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Setting up, updating and supporting software using known tools and procedures."
+  },
+  {
+   "id": "pz26rmdqty",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Transcribing speech to text to a known method; translating between forms."
+  },
+  {
+   "id": "bbgdn40n5c",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on handling of materials and processes; also method knowledge."
+  },
+  {
+   "id": "pqt2ajoqzd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Classifying resumes against set requirements; screening not verification of work."
+  },
+  {
+   "id": "od5cjk5y0z",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles is ES."
+  },
+  {
+   "id": "rd9kj3ke0r",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on a body."
+  },
+  {
+   "id": "dm8qwd9j0u",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Auditing codes for accuracy and compliance is checking."
+  },
+  {
+   "id": "z3cpi1yc3f",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on welding of materials."
+  },
+  {
+   "id": "rwmcsu5aze",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Relationships with particular journalists carry the work; could be CD."
+  },
+  {
+   "id": "q9sf1w77ej",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Speaking up and sharing opportunities shapes group norms; could be EW values. Guide unclear."
+  },
+  {
+   "id": "vh41ol2rut",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known engineering methods and rules."
+  },
+  {
+   "id": "qyidg7zbc0",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing news reports to a known method and domain."
+  },
+  {
+   "id": "qg4095ukub",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software with known tools."
+  },
+  {
+   "id": "n43rtz8a5l",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Applying known regulations and standards; could be MS checking or CD governance."
+  },
+  {
+   "id": "dob6za2tys",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data plotting to method; no cause named."
+  },
+  {
+   "id": "x9n3rqkopo",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Supporting students' growth is coaching/care of particular people."
+  },
+  {
+   "id": "bq1135r6rn",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Audit of systems and controls is checking."
+  },
+  {
+   "id": "gjzaap79p3",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on fitting of fixtures."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 18.6,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0384618
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "batch": 6,
+ "codes": [
+  {
+   "id": "xghgcqr6jy",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on upkeep and repairs of buildings and equipment; physical procedures."
+  },
+  {
+   "id": "u7ui1qw5um",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "H",
+   "note": "Works out why something happened; diagnosis is causal."
+  },
+  {
+   "id": "ekmw83clz8",
+   "facet": "SP",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "De-escalation is SP; safe physical holds are a distinct hands-on capacity."
+  },
+  {
+   "id": "my2r15ngyp",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Cognitive ability to mentally manipulate space and time; no facet fits cleanly, PA best guess."
+  },
+  {
+   "id": "bd8wbhizin",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Judging accuracy and reliability of information is checking."
+  },
+  {
+   "id": "ri3r675sh1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on removal of excess material from parts."
+  },
+  {
+   "id": "fl8a6jfvsu",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Sales is transactional; rests on product and domain knowledge, no ongoing relationship named."
+  },
+  {
+   "id": "a29bj9y2xt",
+   "facet": "CC",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Finding fault causes is CC; hands-on repair is a distinct second capacity."
+  },
+  {
+   "id": "siozurm3lm",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Administering, configuring and tuning software to known methods; tool knowledge."
+  },
+  {
+   "id": "d5v0dwpx4c",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counselling and supervising particular young people to change behaviour."
+  },
+  {
+   "id": "w5pn5u48dh",
+   "facet": "ES",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Hands-on clinical care of patients, plus care for particular women."
+  },
+  {
+   "id": "mtmkw6b12m",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building and operating systems to known methods and tools."
+  },
+  {
+   "id": "kt2njukdr4",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing and managing ads to known methods."
+  },
+  {
+   "id": "rrzqh6zhic",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Trait of staying calm; names no act any facet carries."
+  },
+  {
+   "id": "csb2nac37h",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Collecting, storing, searching logs by method; analysis not tied to cause."
+  },
+  {
+   "id": "iar9iwxac2",
+   "facet": "SP",
+   "facet2": "CD",
+   "conf": "L",
+   "note": "Supporting particular employees, plus coordinating insurers and providers; judgment call."
+  },
+  {
+   "id": "r1y15eavgh",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching particular learners; teaching a person is SP."
+  },
+  {
+   "id": "no3tp66b0r",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "L",
+   "note": "Planning meals to known methods; food preparation is hands-on."
+  },
+  {
+   "id": "ali865tohc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Routine office tasks done to known methods."
+  },
+  {
+   "id": "m8l9rs4net",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Structuring terms balancing customer and company interests; decision under stakes. Could be PA."
+  },
+  {
+   "id": "y3zi3hsdf6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing documents to a set method; producing reports."
+  },
+  {
+   "id": "a9sbyr46z1",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on repair and installation on vehicles."
+  },
+  {
+   "id": "nna0x6ic9d",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Evaluating whether a curriculum works is review and checking."
+  },
+  {
+   "id": "ss273uzint",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing tests to a set method is PA, not checking."
+  },
+  {
+   "id": "v2xhut8qdl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Drafting legal statements to a known method; reviewing is secondary."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.5,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.0302778
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

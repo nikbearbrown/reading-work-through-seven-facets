@@ -1,0 +1,199 @@
+{
+ "batch": 10,
+ "codes": [
+  {
+   "id": "i2az7uj6oe",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and running quality checks so the product meets requirements; checking is MS."
+  },
+  {
+   "id": "an5f1wkslh",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Defining business strategy for digital customers; strategy-setting is EW under rule 8."
+  },
+  {
+   "id": "so9a2ryg3c",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Organisational change to shared norms and values; working through institutions is CD."
+  },
+  {
+   "id": "snkq2fzg6e",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Reviewing contract terms against needs or law is checking, so MS."
+  },
+  {
+   "id": "aciqe7t4nw",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "L",
+   "note": "Ethical duty of discretion; could be rule-following PA or a habit; guide doesn't settle it."
+  },
+  {
+   "id": "jnut7g5uci",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing email to known workplace conventions; nothing beyond PA is named."
+  },
+  {
+   "id": "hcxk1prurk",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on painting, papering and furnishing of physical spaces and items."
+  },
+  {
+   "id": "opqo30ewyl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical packaging procedure using heat on materials."
+  },
+  {
+   "id": "v313jsqx2s",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing promotion on a known platform with known tools."
+  },
+  {
+   "id": "e4v06p95c7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Building a risk plan to a known method; could be EW deciding; definition leans procedural."
+  },
+  {
+   "id": "bzumolh62w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building a software interface to known methods and conventions."
+  },
+  {
+   "id": "r7lpnxmxrl",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Preparing records to set method; reviewing them is a distinct checking capacity."
+  },
+  {
+   "id": "y5z1tl7euy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Creating and running ads with known tools and channels."
+  },
+  {
+   "id": "yj7kld6kci",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on servicing and repair of vehicles."
+  },
+  {
+   "id": "vvrl1yaqdd",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Calculation to a known method using activity data and factors."
+  },
+  {
+   "id": "zkolcng2pi",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Moving goods in refrigerated vehicles; operating vehicles/equipment is ES."
+  },
+  {
+   "id": "db9b71y3ro",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing documents with a known software tool."
+  },
+  {
+   "id": "xf09syrc3y",
+   "facet": "MS",
+   "facet2": "EW",
+   "conf": "L",
+   "note": "Identifying threats is noticing problems; controlling them involves consequential decisions; guide unclear which leads."
+  },
+  {
+   "id": "nwq0qkktaq",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Writing code to known secure practices; no checking or causal act named."
+  },
+  {
+   "id": "k4il6d3l0u",
+   "facet": "MS",
+   "facet2": "CD",
+   "conf": "M",
+   "note": "Ensuring legal compliance is checking; operates through organisational governance and norms."
+  },
+  {
+   "id": "y6nnymqmh6",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Driving an underground haulage vehicle; vehicle operation is ES."
+  },
+  {
+   "id": "fzmto408su",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising data with a known software feature."
+  },
+  {
+   "id": "kbm35o1ym2",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building software to known methods across front and back end."
+  },
+  {
+   "id": "joezeqt05u",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Martial art practice rests on bodily, sensorimotor skill."
+  },
+  {
+   "id": "ogt8lrbjfc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known tools and procedures to run APIs; monitoring is incidental."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 25.0,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.07775960000000001
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

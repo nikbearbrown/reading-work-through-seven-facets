@@ -1,0 +1,199 @@
+{
+ "batch": 14,
+ "codes": [
+  {
+   "id": "acez55e1cs",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on treating/storing of food materials (canning, drying); physical procedure on materials."
+  },
+  {
+   "id": "sa8c6ibu44",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on twisting and shaping of physical balloons."
+  },
+  {
+   "id": "jj1y0opj8n",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on garments (hemming, taking in)."
+  },
+  {
+   "id": "mzkgkg9ifg",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "H",
+   "note": "Governance: defining policies and approval conditions across an organisation."
+  },
+  {
+   "id": "bbof3wb8ob",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating vehicles/equipment; forklift operation is the guide's ES example."
+  },
+  {
+   "id": "t31z5bfk2b",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Diagnosis: identifying and naming a problem; rule 6 treats diagnosis as CC, though step is procedural."
+  },
+  {
+   "id": "m2oxlvpoy1",
+   "facet": "ES",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Physical sampling and measuring in the field; checking compliance against permit limits."
+  },
+  {
+   "id": "ws2h68hqic",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Overseeing staff, rooms, finances across a hotel; coordination through an organisation."
+  },
+  {
+   "id": "on40gkkbwj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known claims procedure; investigating is part but procedural handling dominates."
+  },
+  {
+   "id": "fs6373xpc6",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "H",
+   "note": "Counseling particular people over time to choose and keep work."
+  },
+  {
+   "id": "a9jtam6w1r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Selecting and arranging products to known methods; transactional, no named relationship."
+  },
+  {
+   "id": "pb9jup7p6r",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "M",
+   "note": "Strategy: deciding positioning, pricing and channels; strategy is EW under rule 8."
+  },
+  {
+   "id": "mh47qupg6x",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "L",
+   "note": "Advising individuals on habits toward goals; relationship not explicit, could be PA."
+  },
+  {
+   "id": "e7mr0f9vmv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Preparing or reading drawings to a known convention."
+  },
+  {
+   "id": "k99ngi7x73",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Compiling and designing maps from data to known methods."
+  },
+  {
+   "id": "k8wsre0m9r",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing written technical content to known methods."
+  },
+  {
+   "id": "crm3w31oq7",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Preference for cooperative teamwork; plain teamwork CD medium, but it is a trait-like preference."
+  },
+  {
+   "id": "kbdcdytq6a",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Interpreting drawings by known conventions; knowing domain notation."
+  },
+  {
+   "id": "e103dsfem0",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Operating camera hands-on with patients and specimens; physical presence."
+  },
+  {
+   "id": "acn72xigji",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing layouts to a known method."
+  },
+  {
+   "id": "wcem2h6zih",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical work on outdoor grounds."
+  },
+  {
+   "id": "cou13tvs4x",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on delivery of therapy with equipment on a patient's body."
+  },
+  {
+   "id": "noa3cr0ize",
+   "facet": "-",
+   "facet2": "",
+   "conf": "L",
+   "note": "Grab-bag of everyday abilities naming no single act; could be PA."
+  },
+  {
+   "id": "mnys3u3va3",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known analysis methods; reasoning about correctness is also checking, but method-based."
+  },
+  {
+   "id": "t1845bgn6q",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Running operations across staff, service and finances; organisational coordination."
+  }
+ ],
+ "_meta": {
+  "model": "claude-sonnet-5-5",
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 10.7,
+    "served_models": [
+     "claude-sonnet-5-5"
+    ],
+    "cost_usd_notional": 0.030795799999999998
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

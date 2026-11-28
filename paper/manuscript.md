@@ -12,7 +12,7 @@ The map has three layers:
 
 - **Phrases:** 102 phrase patterns for the six facets beyond Pattern & Association, which is the default.
 - **O\*NET:** a crosswalk of O\*NET's 52 abilities, 35 skills and 33 knowledge areas.
-- **The lexicon:** facet assignments for 3,051 of the 3,754 concepts in the Irreducibly Human Work Lexicon.
+- **The lexicon:** facet assignments for all 3,754 concepts in the Irreducibly Human Work Lexicon. The 703 that no rule settled were coded by two blind model coders, who agreed on 92% of them (κ 0.88).
 
 Mapped onto the facets, 47 of O\*NET's 52 abilities fall in the first two, and four facets receive none. Applied to 50,658 postings from a November 2026 snapshot, the phrase map placed 94% of them on at least one facet beyond Pattern & Association. Collaboration language alone reached 80%.
 
@@ -127,11 +127,11 @@ So a facet carried only by an adjective ("strategic thinker") is not counted as 
 
 ## 3. The facet map
 
-The map is public in the paper repository's [`facet-map/`](../facet-map/README.md) folder, version 0.1.0. Every assignment in it carries its basis: a phrase, a crosswalk row or a rule.
+The map is public in the paper repository's [`facet-map/`](../facet-map/README.md) folder, version 0.2.0. Every assignment in it carries its basis: a phrase, a crosswalk row or a rule.
 
 ### 3.1 Phrases from postings
 
-A **phrase** is a case-insensitive regular expression with a plain-language gloss, a facet, a source, a status and its evidence. Version 0.1.0 has 102 phrases:
+A **phrase** is a case-insensitive regular expression with a plain-language gloss, a facet, a source, a status and its evidence. Version 0.2.0 has 102 phrases:
 
 - **99 from the pilot's cue screen,** written from the facet definitions during the development round. Four of these detect human checking of machine output.
 - **3 added later** from plain-language examples ("investigate why …", "before it ships").
@@ -205,7 +205,7 @@ The other 24 are proposed here and marked as proposals [AUTHOR DECISION: accept 
   - professional licences (nursing, pharmacy, engineering, real estate, insurance) are Existential & Wisdom, under rule 6;
   - licences to drive or operate a vessel are Embodied & Sensorimotor;
   - vendor and course certifications are Pattern & Association.
-- **Not yet mapped:** 688 free-text skills and 15 non-O\*NET abilities, which need independent coding.
+- **Coded blind:** the 688 free-text skills and 15 non-O\*NET abilities that no rule settles were coded by two model coders (section 4.5). Where they agree, the concept takes that facet. Where they disagree, it is kept as contested, with both candidates.
 
 ### 3.3 How the map grows
 
@@ -272,7 +272,17 @@ Both are computed separately against each of the three coders. Per-phrase status
 
 The map was applied to every duty line the parser found in the 50,658 postings, recording for each posting the set of facets beyond Pattern & Association that its lines carry. Twelve random postings matched by the machine-output phrases, as first written, were read by hand. [NEEDS: date and method of that check in the supplement.]
 
-### 4.5 Syllabus extension
+### 4.5 Coding the lexicon concepts
+
+The 703 concepts that no crosswalk or rule placed (688 skills and 15 abilities, lexicon commit `5a2b44df`) were coded from a concept guide frozen before coding began [@concept-guide]. The guide keeps the coder guide's facet definitions and adds "-" for a trait that names no act. Its 12 rules carry invented examples only, none of them a lexicon concept.
+
+**Input.** Each concept came with its name, kind and the lexicon's short definition.
+
+**Batches.** The concepts were shuffled (seed 20261128) into 29 batches of 25. Claude Sonnet 5.5 and Claude Opus 5.5 each coded every batch in a fresh headless call, set up as in section 4.2. Neither saw the other's codes. One reply omitted five concepts and was retried once, with the errors attached.
+
+**Agreement.** Percent agreement and Cohen's κ on the primary facet, and κ per facet for presence as primary or secondary.
+
+### 4.6 Syllabus extension
 
 The same facets were applied to Fall 2026 syllabi for graduate courses in one university's engineering and information programmes [ASSUMPTION: describe the college and programme as the authors prefer], read from a private institutional collection. A separate guide adds codes for each unit:
 
@@ -303,7 +313,7 @@ Units can also be linked to the grading line that carries their weight. Units we
 
 **Caveats.** One syllabus was written by an author of this paper in the framework's vocabulary, and one passage was removed from it before coding [NEEDS: say what was removed and why]. [NEEDS: syllabus guide pinned at a public revision, or a statement that it remains private.]
 
-### 4.6 Data handling and ethics
+### 4.7 Data handling and ethics
 
 - **Posting text** belongs to the employers and is not redistributed. The map publishes patterns, glosses and counts only. Hand-ins quote cue words and stay private.
 - **Syllabi** come from a private institutional collection, so courses are described, not named [NEEDS: permission to report course-level results].
@@ -325,19 +335,32 @@ Units can also be linked to the grading line that carries their weight. Units we
 | Existential & Wisdom | 18 | 4 | 1 | 13 | 20,617 (41%) |
 | **All** | **102** | **13** | **7** | **82** | |
 
-**The concept layer.** It assigns a facet to 3,051 of the 3,754 lexicon concepts:
+**The concept layer.** It places all 3,754 lexicon concepts: 3,685 with a facet, 12 that both coders judged to name no act, and 57 contested.
 
-- **Pattern & Association** takes almost all of them: every knowledge area, tool, platform, library, language, standard and method, and 817 of the 859 credentials.
-- **Existential & Wisdom:** 36 professional licences. No skill reaches it.
-- **Embodied & Sensorimotor:** 6 vehicle and vessel licences, 33 abilities and 4 skills.
-- **Social & Personal:** 7 skills.
-- **Metacognitive & Supervisory:** 7 skills and 1 ability.
-- **Causal & Counterfactual:** 2 skills.
-- **Collective & Distributed:** none.
-- **No clean home:** 2 abilities and 1 skill.
-- **Contested:** 2 abilities.
+- **Pattern & Association:** 3,301. Every knowledge area, tool, platform, library, language, standard and method, 817 of the 859 credentials, and about half the skills (364 of 723).
+- **Embodied & Sensorimotor:** 184. These are 145 hands-on skills, the 33 physical, psychomotor and sensory abilities, and 6 vehicle and vessel licences.
+- **Existential & Wisdom:** 54 (36 professional licences and 18 skills).
+- **Metacognitive & Supervisory:** 49 (47 skills and 2 abilities).
+- **Social & Personal:** 44 skills.
+- **Collective & Distributed:** 32 skills.
+- **Causal & Counterfactual:** 18 (17 skills, and the ability "Causal reasoning").
+- **No clean home:** 3 (Time Management, Selective Attention, Time Sharing).
+- **No facet:** 12, mostly trait-like abilities such as Resilience and Self-starter.
+- **Contested:** 57 (53 skills and 4 abilities).
 
-Every assignment beyond Pattern & Association comes from O\*NET descriptors or credential rules. The lexicon's 688 free-text skills are the unmapped remainder.
+Of the 723 skills, 158 (22%) rest on one of the five facets beyond Pattern & Association and Embodied & Sensorimotor. Examples include youth mentoring and health coaching (SP), threat hunting and examining legal documents (MS), and strategic prioritisation (EW).
+
+**Agreement on the coded concepts** (703 concepts, Sonnet 5.5 against Opus 5.5):
+
+| Measure | Agreement | κ |
+|---|---|---|
+| Primary facet (nine values, including "-") | 648/703 (92.2%) | 0.88 |
+| A facet beyond Pattern & Association, or not | 665/703 (94.6%) | 0.89 |
+| Metacognitive & Supervisory present (Sonnet 50 concepts, Opus 86) | | 0.69 |
+| Existential & Wisdom present (20, 28) | | 0.78 |
+| Each other facet present | | 0.87–0.94 |
+
+When either coder rated a code H, they agreed every time: 294 of 294 for Sonnet and 339 of 339 for Opus. Agreement on L codes was 67–72%. The commonest disagreement, 15 of the 55, was Metacognitive & Supervisory against Pattern & Association, on concepts such as algorithm analysis and compliance work.
 
 ### 5.2 Placing postings on facets (RQ1)
 
@@ -532,7 +555,9 @@ O\*NET's abilities fall almost entirely in Pattern & Association and Embodied & 
 
 So a description of jobs built from named concepts will show mostly the first two facets. That is not because jobs lack the others: the other facets are mostly carried by verbs and outcomes, not by nouns. This is the main reason to read postings line by line.
 
-The 688 lexicon skills still unmapped are where named concepts could reach further. Negotiation, coaching and root-cause analysis are examples. They need the same independent coding the posting lines received.
+Coding the lexicon's free-text skills shows how far named concepts can reach. 22% of skills rest on one of the five facets beyond the first two, mostly care and coaching (SP), checking (MS) and coordination (CD).
+
+The supervisory facet is again where the coders split most (κ 0.69). The same happened with posting lines and syllabus units. That suggests the problem is the definition, not one coder.
 
 ### 6.4 Syllabi
 
@@ -554,7 +579,7 @@ This is not a matched comparison with postings, and a syllabus is a plan, not ev
 
 1. **Close round 2** with people and models from other providers, under unchanged instructions. Add its codes as phrase evidence.
 2. **Grow the phrases from coders' cue words.** Each coded line records the words that decided it. Draft patterns from them, and test each on lines it was not drawn from.
-3. **Code the 688 unmapped lexicon skills** and the 15 non-O\*NET abilities blind, as the posting lines were coded.
+3. **Have people code the 57 contested lexicon concepts,** and a random sample of agreed ones, to test the two model coders.
 4. **Test proposed rules 11–13 on new postings** against a held-out human reference panel, with the phrase map as the keyword baseline.
 5. **Compare listing-based facet profiles with O\*NET Tasks and Work Activities** per occupation, on a broad posting set already matched to O\*NET occupations [NEEDS: describe the 1.15M-posting US set and its access terms].
 
@@ -564,7 +589,7 @@ Job postings can be read for seven kinds of work, including kinds an abilities i
 
 ## Data, code and materials
 
-- **Facet map:** https://github.com/nikbearbrown/reading-work-through-seven-facets/tree/main/facet-map. The data is CC BY 4.0 and the scripts are MIT. It holds the phrases, the O\*NET crosswalk, the lexicon layer, the mapper and the build script.
+- **Facet map:** https://github.com/nikbearbrown/reading-work-through-seven-facets/tree/main/facet-map. The data is CC BY 4.0 and the scripts are MIT. It holds the phrases, the O\*NET crosswalk, the lexicon layer, the blind concept coding (guide, prompts, both coders' replies, agreement), the mapper and the build script.
 - **Coding kit:** https://github.com/nikbearbrown/irreducibly-human-facets, MIT, pinned for this paper at `f48fee6`.
 - **Withheld:** posting text, syllabus text and coder hand-ins [NEEDS: the access route for reviewers].
 
@@ -573,7 +598,7 @@ Job postings can be read for seven kinds of work, including kinds an abilities i
 Claude models did most of the work, under the author's direction:
 
 - **Claude Opus 5.5, through Claude Code:** first coder in both pilots; drafted both guides, the cue phrases, the proposed skill assignments, the analysis and map scripts, and this draft.
-- **Claude Sonnet 5.5 and Claude Opus 5.5:** blind coders.
+- **Claude Sonnet 5.5 and Claude Opus 5.5:** blind coders of posting lines, syllabus units and lexicon concepts.
 - **The earlier methods version:** prepared with adapted PaperOrchestra agents run through Codex, then reviewed with the Critique skill. This draft was written with Critique in silent mode.
 
 The authors are responsible for the content [AUTHOR DECISION: confirm the wording and the venue's AI-disclosure requirements].
@@ -594,6 +619,7 @@ Entries marked *carried* come from this paper's earlier methods version. Verify 
 - [@sostero-fernandez-macias] Sostero, M., & Fernández-Macías, E. JRC125917. https://publications.jrc.ec.europa.eu/repository/handle/JRC125917 [CITATION NEEDED: full title and year]
 - [@irreducibly-human] Brown, N. B. Irreducibly Human (curriculum framework). https://github.com/nikbearbrown/Irreducibly-Human/blob/aa9f9ff65bf710519be6496486a04f3197a6d22e/README.md#the-taxonomy
 - [@ihwl] Humanitarians AI. Irreducibly Human Work Lexicon. https://github.com/nikbearbrown/irreducibly-human-work-lexicon
+- [@concept-guide] Concept guide, version 1 (frozen 2026-11-28). `facet-map/lexicon-coding/CONCEPT-GUIDE.md` in this repository.
 - [@kit-guide] Coder guide, kit revision `f48fee6`. https://github.com/nikbearbrown/irreducibly-human-facets/blob/f48fee68639fec5d5f33adf8ca1c4e38ccad8d0e/CODER-GUIDE.md
 - O\*NET 30.2 database, USDOL/ETA, CC BY 4.0. https://www.onetcenter.org/database.html [NEEDS: the release-specific URL]
 - [CITATION NEEDED: Fleiss (1971); occupational AI-exposure studies; model-as-annotator reliability; syllabus and curriculum coding; studies comparing task profiles from ads and surveys, cited in section 2 of the methods version.]

@@ -1,0 +1,199 @@
+{
+ "batch": 18,
+ "codes": [
+  {
+   "id": "qq55sjjp3e",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Definition names building ongoing relationships with particular senior people; this is professional rather than care-based."
+  },
+  {
+   "id": "a19c10mi46",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Planning and running paid ads to known channel methods."
+  },
+  {
+   "id": "shp7k2eln7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Maintaining records to set procedures; accuracy alone does not name a review act."
+  },
+  {
+   "id": "w1jmbwuvdp",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "General management of staff and operations; guide does not settle it. Coordinating people within an organisation fits CD best."
+  },
+  {
+   "id": "d5pgaqwsxl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Promotion and sponsorship marketing using known methods; the field does not change the act."
+  },
+  {
+   "id": "yfwv4lzspx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Risk estimation through established analysis; no cause or counterfactual act is clearly named."
+  },
+  {
+   "id": "ce6c1rs0jk",
+   "facet": "-",
+   "facet2": "",
+   "conf": "H",
+   "note": "Temperament trait; names no act."
+  },
+  {
+   "id": "gdzh66chlx",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Definition names checking that work is accurate and complete, which is MS. Partly a trait."
+  },
+  {
+   "id": "j8wsdvaon1",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Writing and summarising a regulated document to a known format."
+  },
+  {
+   "id": "b0q75im0ta",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing written content to known structures and forms."
+  },
+  {
+   "id": "ty8an2d5rc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Route planning and scheduling to known methods; supervising drivers is incidental here."
+  },
+  {
+   "id": "gisypzf6gf",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "General conveying of information; no particular relationship or other facet act named."
+  },
+  {
+   "id": "t3qtfcj4cl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Designing and building secure systems to known engineering methods."
+  },
+  {
+   "id": "c2c1jv92du",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical procedure on bodies."
+  },
+  {
+   "id": "ikmthn4x72",
+   "facet": "CC",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Testing changes to see their effect on conversion is experimentation. Page design work itself is PA."
+  },
+  {
+   "id": "lbwvejax9o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Routine recording and routing of information."
+  },
+  {
+   "id": "vnsmbans4v",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "First-line support is transactional service that follows a known procedure; it is not SP."
+  },
+  {
+   "id": "oqjr6z2wak",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying protocols and managing certificates using known technical rules."
+  },
+  {
+   "id": "x5se053uo6",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating ambulances and emergency services across units; call-taking is procedural."
+  },
+  {
+   "id": "ur7un4m2hl",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on physical care, harvest and curing of plants."
+  },
+  {
+   "id": "ft7fc37o2d",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building models to a known method; no cause or counterfactual is named."
+  },
+  {
+   "id": "s3n5ds6s5q",
+   "facet": "PA",
+   "facet2": "MS",
+   "conf": "M",
+   "note": "Planning and improving processes is PA. Monitoring the process is a distinct checking act."
+  },
+  {
+   "id": "d6c47g3ckz",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Examining records and systems for accuracy and compliance is checking."
+  },
+  {
+   "id": "hq2g370jgj",
+   "facet": "-",
+   "facet2": "",
+   "conf": "M",
+   "note": "Initiative is a work habit that names no specific act."
+  },
+  {
+   "id": "r24n38tdtv",
+   "facet": "ES",
+   "facet2": "PA",
+   "conf": "L",
+   "note": "Physically sorting and delivering items. Sorting is also classification; the guide doesn't clearly settle which leads."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 27.1,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.08814759999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

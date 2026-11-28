@@ -1,0 +1,199 @@
+{
+ "batch": 25,
+ "codes": [
+  {
+   "id": "wbofx399g8",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Playing an instrument is hands-on, sensorimotor work."
+  },
+  {
+   "id": "y7r5n6cczl",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Investigating reconstructs how trafficking happened. Surveillance and evidence gathering serve that reconstruction."
+  },
+  {
+   "id": "h8tb04y8ia",
+   "facet": "CD",
+   "facet2": "SP",
+   "conf": "M",
+   "note": "Working through government institutions to inform policy. Building relationships with officials is a distinct second capacity."
+  },
+  {
+   "id": "rtmy2yzpq1",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "L",
+   "note": "Coordinating a group of lenders is cross-institution work. It could also be a known financial procedure (PA)."
+  },
+  {
+   "id": "xu2crck16y",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual assets using known methods and tools."
+  },
+  {
+   "id": "bd1njmfufc",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing technical drawings to known standards."
+  },
+  {
+   "id": "c8wpsdiotb",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Classifying records into codes. A clinical setting doesn't change the act."
+  },
+  {
+   "id": "rd3adykyyr",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Applying known security methods and tools. The definition doesn't name any checking or diagnosis."
+  },
+  {
+   "id": "qdp11s2pja",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing and promoting messaging using known marketing methods."
+  },
+  {
+   "id": "pgdna467wt",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Deciding whether someone meets set standards is checking. A physical examination is the hands-on second capacity."
+  },
+  {
+   "id": "v6zacfwhge",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "M",
+   "note": "Examining quality and performance to judge fitness is an act of evaluation and checking."
+  },
+  {
+   "id": "zcduq1duac",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on building and installation with materials."
+  },
+  {
+   "id": "xa9fefssz7",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Watching for anomalies that automated tools missed: noticing something is wrong."
+  },
+  {
+   "id": "xbnzpi95t0",
+   "facet": "SP",
+   "facet2": "",
+   "conf": "M",
+   "note": "Teaching learners counts as SP under rule 4. Particular people are implied, not stated."
+  },
+  {
+   "id": "bt632lzc9o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Advising on design choices applies domain knowledge. No trust or ongoing relationship is named."
+  },
+  {
+   "id": "zh5hk9g8gz",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "A physical procedure on materials."
+  },
+  {
+   "id": "pe7v46ydhy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Producing a broadcast with known tools. The definition names no relationship or physical skill."
+  },
+  {
+   "id": "q12fvgzu4o",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Thematic analysis is classifying and summarising. No cause or experiment is named."
+  },
+  {
+   "id": "vvi21j5xkg",
+   "facet": "CD",
+   "facet2": "",
+   "conf": "M",
+   "note": "Coordinating services and information across a care team."
+  },
+  {
+   "id": "u7uo9jl0hd",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on handling of instruments, materials and patients."
+  },
+  {
+   "id": "om33zxs7ew",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing promotional content using known platform methods."
+  },
+  {
+   "id": "ii8017l1zt",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing consistent content to a known method."
+  },
+  {
+   "id": "xes1w8d3wv",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying computational methods and tools. No counterfactual or cause is explicitly named."
+  },
+  {
+   "id": "v1596zg3wx",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual materials using known design methods."
+  },
+  {
+   "id": "i8582a4ibj",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Improving metrics using known techniques. No diagnosis or experiment is named."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 21.2,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.07671159999999999
+   }
+  ],
+  "unresolved_errors": []
+ }
+}

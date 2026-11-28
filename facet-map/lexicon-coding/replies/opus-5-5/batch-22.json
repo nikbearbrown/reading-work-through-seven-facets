@@ -1,0 +1,199 @@
+{
+ "batch": 22,
+ "codes": [
+  {
+   "id": "ky1xl14a44",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Lab measurement to a known method; diagnosis is the purpose, not the act."
+  },
+  {
+   "id": "k1k1pijmlc",
+   "facet": "EW",
+   "facet2": "",
+   "conf": "H",
+   "note": "Strategic ranking of what is worth doing for long-term aims."
+  },
+  {
+   "id": "j00qlfnypq",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Operating a vehicle."
+  },
+  {
+   "id": "qrp6flp31z",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building automated processes with software tools to known methods."
+  },
+  {
+   "id": "qbsb11tob5",
+   "facet": "MS",
+   "facet2": "CD",
+   "conf": "L",
+   "note": "Spotting and controlling rule-breaking risk is checking; it also touches institutional governance. Rules don't fully settle this."
+  },
+  {
+   "id": "aye5u0w6at",
+   "facet": "ES",
+   "facet2": "PA",
+   "conf": "M",
+   "note": "Hands-on planting and maintenance; design is a distinct second capacity."
+  },
+  {
+   "id": "cuus4vfi89",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Summarising and combining information."
+  },
+  {
+   "id": "k2u2agjae6",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Brand-to-consumer interaction, not particular people; marketing method."
+  },
+  {
+   "id": "tmgkousng8",
+   "facet": "MS",
+   "facet2": "",
+   "conf": "H",
+   "note": "Watching for anomalies and suspicious activity."
+  },
+  {
+   "id": "i4vule328g",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing visual content to known design methods."
+  },
+  {
+   "id": "l15oar8hr9",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Hands-on physical handling of materials."
+  },
+  {
+   "id": "mqvz3eew6h",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Producing and distributing content in known formats."
+  },
+  {
+   "id": "ez5yl3a053",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Determining properties in order to classify; known testing methods."
+  },
+  {
+   "id": "qxmxb2pd9w",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Building digital products to known design methods."
+  },
+  {
+   "id": "ipnoi8cnbl",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Data analysis that feeds decisions without owning them; no cause named."
+  },
+  {
+   "id": "qh2ipycdo7",
+   "facet": "CC",
+   "facet2": "",
+   "conf": "M",
+   "note": "Working out how malicious code works and what it causes."
+  },
+  {
+   "id": "j9h80du45m",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "M",
+   "note": "Hands-on clinical procedure on a patient's body."
+  },
+  {
+   "id": "fdlki9ovdk",
+   "facet": "MS",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Screening and inspecting for hidden threats; operating detection equipment and dogs."
+  },
+  {
+   "id": "ibcb5hcegy",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "H",
+   "note": "Applying known pricing models."
+  },
+  {
+   "id": "v9eefyu589",
+   "facet": "ES",
+   "facet2": "",
+   "conf": "H",
+   "note": "Physical performance of the body."
+  },
+  {
+   "id": "ygv0c1sw96",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Modelling from past data; no change or counterfactual named."
+  },
+  {
+   "id": "zm7sxsrys1",
+   "facet": "PA",
+   "facet2": "ES",
+   "conf": "M",
+   "note": "Documentation and preservation procedures; physical evidence handling is a second capacity."
+  },
+  {
+   "id": "sg1xfslxld",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Taking in and applying new methods; close to a trait, but it names an act."
+  },
+  {
+   "id": "rhsdk9dz6z",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "M",
+   "note": "Finding patterns in data; no causal reasoning named."
+  },
+  {
+   "id": "sp5rc8npa7",
+   "facet": "PA",
+   "facet2": "",
+   "conf": "L",
+   "note": "Transactional service with no trust or relationship named (rule 4); SP is a close alternative."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "served_models": [
+   "claude-opus-5-5"
+  ],
+  "effort": "high",
+  "attempts": [
+   {
+    "attempt": 1,
+    "errors": [],
+    "seconds": 24.0,
+    "served_models": [
+     "claude-opus-5-5"
+    ],
+    "cost_usd_notional": 0.0844116
+   }
+  ],
+  "unresolved_errors": []
+ }
+}
